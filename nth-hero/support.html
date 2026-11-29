@@ -10,8 +10,11 @@
   (Q1021, Q1053, backlog P5-16), then use that address as the App Store Support URL.
   Self-contained: no scripts, no fonts, no trackers, no external files. Same look as privacy.html. The contact is the
   Q1053 public address; no other address is used. The Korean and Japanese sections are drafts to review.
-  True for the store build with PurchaseGate and NetGate off (offline, no purchases, no ads, no account, no leaderboards).
-  Replace this page BEFORE any build that adds purchases, ads, accounts, cloud backup, leaderboards or online mail.
+  True for the store build with PurchaseGate and NetGate off and rewarded ads on (build 4, Q1473: offline, no purchases, optional
+  AdMob ads, no account, no leaderboards). Replace this page BEFORE any build that adds purchases, accounts, cloud backup,
+  leaderboards or online mail.
+  The "ads" section is where Settings > Account > Report an ad leads (SettingsRules.ReportAdUrl,
+  App Store 2.5.18; SettingsLinksTests checks the anchor).
   Spoiler rule (CLAUDE.md rule 7): no hidden place, monster, quest or hint on this page.
 -->
 <style>
@@ -35,8 +38,8 @@
 <body>
 <main>
 <h1>Support: The Nth Hero</h1>
-<p class="meta">App: The Nth Hero: Loot RPG (Android and iOS, <code>com.tonyworks.nthhero</code>) · Developer: Tony Works · Contact: <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> · Last updated: 28 November 2026</p>
-<nav><a href="#faq">FAQ</a><a href="#ko" lang="ko">한국어</a><a href="#ja" lang="ja">日本語</a><a href="privacy.html">Privacy policy</a><a href="credits.html">Credits</a></nav>
+<p class="meta">App: The Nth Hero: Loot RPG (Android and iOS, <code>com.tonyworks.nthhero</code>) · Developer: Tony Works · Contact: <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> · Last updated: 29 November 2026</p>
+<nav><a href="#faq">FAQ</a><a href="#ads">Report an ad</a><a href="#ko" lang="ko">한국어</a><a href="#ja" lang="ja">日本語</a><a href="privacy.html">Privacy policy</a><a href="credits.html">Credits</a></nav>
 
 <h2 id="contact">1. Contact us</h2>
 <p class="summary">For help, bug reports or questions, email Tony Works at <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>. English, Korean and Japanese are all fine.</p>
@@ -47,15 +50,15 @@
 <li>what you did, what you expected and what happened instead;</li>
 <li>a screenshot or screen recording, if you can.</li>
 </ul>
-<p>We use your email address and message only to answer you (see section 5 of the <a href="privacy.html">privacy policy</a>).</p>
+<p>We use your email address and message only to answer you (see section 6 of the <a href="privacy.html">privacy policy</a>).</p>
 
 <h2 id="faq">2. Frequently asked questions</h2>
 
 <h3 id="offline">Do I need an internet connection?</h3>
-<p>No. The Nth Hero plays fully offline, also in airplane mode. The game makes no network connections.</p>
+<p>No. The Nth Hero plays offline, also in airplane mode. The only thing that uses the internet is the optional rewarded ads (Google AdMob): without a connection, no ad is offered and everything else works the same.</p>
 
 <h3 id="purchases">Are there in-app purchases, ads or an account?</h3>
-<p>No. There are no in-app purchases, no ads and no account or sign-in. Everything in the game is reached by playing.</p>
+<p>There are no in-app purchases and no account or sign-in. There are <strong>optional rewarded ads</strong>: you can watch one for a small bonus (for example +5 Stamina or a revive), but you never have to. Everything in the game is reached by playing. How the ads use data: section 3 of the <a href="privacy.html">privacy policy</a>.</p>
 
 <h3 id="save">Where is my progress saved?</h3>
 <p>Only on your own device, in the game's private app storage: one save file and a backup copy of it, which protects against a damaged save. The game saves by itself as you play. The <strong>Saves</strong> screen holds up to five save slots, each with its own line of heroes. We never receive a copy of your save.</p>
@@ -65,7 +68,7 @@
 <p>To delete a single save and keep the app, use <strong>Settings &gt; Account &gt; Delete save</strong>.</p>
 
 <h3 id="new-phone">Can I move my progress to a new phone?</h3>
-<p>The game has no account and no cloud save, so it cannot move a save by itself, and there is no transfer code. A save cannot be moved between iPhone and Android. If you set up a new device of the same kind from a backup of the old one (for example an iPhone restored from iCloud Backup or set up with Quick Start, or an Android phone restored from your Google backup), the game's save may come along, but this depends on your device and its backup settings, and we cannot restore it for you.</p>
+<p>The game has no account and no cloud save, so it cannot move a save by itself, and there is no transfer code. Moving a game between iPhone and Android is not supported. If you set up a new device of the same kind from a backup of the old one (for example an iPhone restored from iCloud Backup or set up with Quick Start, or an Android phone restored from your Google backup), the game's save may come along, but this depends on your device and its backup settings, and we cannot restore it for you.</p>
 
 <h3 id="fell">My hero fell. Did I lose my progress?</h3>
 <p>No. Falling is part of the game. When Stamina runs out, the next hero of your line rises in town and keeps the Hero level, gear and skills. Run levels start fresh with each hero, and fallen heroes rest in the Hall of Heroes.</p>
@@ -80,52 +83,65 @@
 <p>The game uses pixel art, sound and a font made by other artists and shared under open licences. Every one of them is named on the <a href="credits.html">credits page</a>, and in the game under <strong>Settings &gt; Credits</strong>.</p>
 
 <h3 id="privacy">Does the game collect my data?</h3>
-<p>No. The game does not collect, send or share any personal data. The full text is in the <a href="privacy.html">privacy policy</a>.</p>
+<p>We do not: the game sends us nothing. Google AdMob, which serves the optional rewarded ads, collects device and ad data such as the advertising ID and an approximate location from the IP address, with the consent choices your region requires (on iPhone, ads are personalised only if you allow tracking). The full text is in the <a href="privacy.html">privacy policy</a>.</p>
 
-<h2 id="ko" lang="ko">3. 한국어: 고객 지원</h2>
+<h2 id="ads">3. Report an ad</h2>
+<p class="summary">If an ad in the game is offensive, misleading or not suitable for the game's age rating, please tell us: email <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> (or tap <strong>Settings &gt; Account &gt; Report an ad</strong>, which opens this section).</p>
+<ul>
+<li>what the ad showed or advertised (a screenshot or the advertiser's name helps most);</li>
+<li>when you saw it (date and roughly the time) and your country;</li>
+<li>where in the game it played (extra Stamina, a revive, or the Journey).</li>
+</ul>
+<p>We report it to Google and block that advertiser in the game's ad settings. Inside an ad you can also tap its small info or AdChoices icon to see why it was shown and to give feedback to Google directly.</p>
+
+<h2 id="ko" lang="ko">4. 한국어: 고객 지원</h2>
 <div lang="ko">
-<p class="summary">N번째 용사(The Nth Hero)에 관한 문의, 버그 신고, 질문은 Tony Works <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>으로 이메일을 보내 주세요. 한국어, 영어, 일본어 모두 괜찮습니다. 게임 버전(<strong>설정 &gt; 일반</strong> 아래쪽의 "The Nth Hero v…"), 기기 모델과 OS 버전, 어떤 상황에서 무엇이 일어났는지, 가능하면 스크린샷을 함께 보내 주시면 빠르게 확인할 수 있습니다.</p>
+<p class="summary">N번째 영웅(The Nth Hero)에 관한 문의, 버그 신고, 질문은 Tony Works <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>으로 이메일을 보내 주세요. 한국어, 영어, 일본어 모두 괜찮습니다. 게임 버전(<strong>설정 &gt; 일반</strong> 아래쪽의 "The Nth Hero v…"), 기기 모델과 OS 버전, 어떤 상황에서 무엇이 일어났는지, 가능하면 스크린샷을 함께 보내 주시면 빠르게 확인할 수 있습니다.</p>
 <h3>인터넷 연결이 필요한가요?</h3>
-<p>아니요. 완전히 오프라인으로 플레이할 수 있으며 비행기 모드에서도 동작합니다. 게임은 네트워크에 연결하지 않습니다.</p>
+<p>아니요. 오프라인으로 플레이할 수 있으며 비행기 모드에서도 동작합니다. 인터넷을 쓰는 것은 선택형 보상 광고(Google AdMob)뿐이며, 연결이 없으면 광고가 나오지 않을 뿐 나머지는 똑같이 동작합니다.</p>
 <h3>인앱 결제, 광고, 계정이 있나요?</h3>
-<p>없습니다. 인앱 결제, 광고, 계정이나 로그인이 없습니다. 게임 안의 모든 것은 플레이로 얻습니다.</p>
+<p>인앱 결제와 계정·로그인은 없습니다. <strong>선택형 보상 광고</strong>가 있어 원할 때 광고를 보고 작은 보너스(예: 스태미나 +5, 부활)를 받을 수 있지만, 꼭 볼 필요는 없습니다. 게임 안의 모든 것은 플레이로 얻습니다. 광고의 데이터 이용은 <a href="privacy.html">개인정보처리방침</a> 3절에 있습니다.</p>
 <h3>진행 상황은 어디에 저장되나요?</h3>
-<p>사용자의 기기에만, 앱 전용 저장 공간에 저장됩니다. 세이브 파일 하나와 손상에 대비한 백업 사본 하나가 있으며, 플레이하는 동안 자동으로 저장됩니다. <strong>세이브</strong> 화면에는 세이브 슬롯이 최대 5개 있고, 슬롯마다 각자의 용사 가문이 있습니다. 개발자는 세이브 사본을 받지 않습니다.</p>
+<p>사용자의 기기에만, 앱 전용 저장 공간에 저장됩니다. 세이브 파일 하나와 손상에 대비한 백업 사본 하나가 있으며, 플레이하는 동안 자동으로 저장됩니다. <strong>세이브</strong> 화면에는 세이브 슬롯이 최대 5개 있고, 슬롯마다 각자의 영웅 가문이 있습니다. 개발자는 세이브 사본을 받지 않습니다.</p>
 <h3>앱을 삭제하면 어떻게 되나요?</h3>
 <p>앱을 삭제하거나 기기 설정에서 앱 데이터를 지우면 기기의 모든 세이브가 삭제되며, 개발자는 사본이 없어 복구할 수 없습니다. 기기의 자체 백업(iCloud 백업, Google 백업)을 켠 경우 시스템이 게임 데이터의 사본을 가지고 있을 수 있으며, 복원은 Apple 또는 Google이 처리합니다. 앱은 그대로 두고 세이브 하나만 지우려면 <strong>설정 &gt; 계정 &gt; 세이브 삭제</strong>를 사용하세요.</p>
 <h3>새 휴대폰으로 진행 상황을 옮길 수 있나요?</h3>
-<p>게임에는 계정과 클라우드 저장이 없어 게임 스스로 세이브를 옮길 수 없고, 이전 코드도 없습니다. iPhone과 Android 사이에서는 세이브를 옮길 수 없습니다. 같은 종류의 새 기기를 이전 기기의 백업으로 설정하면(예: iCloud 백업이나 빠른 시작으로 설정한 iPhone, Google 백업으로 복원한 Android) 세이브가 함께 옮겨질 수 있지만, 기기와 백업 설정에 따라 다르며 개발자가 대신 복원해 드릴 수는 없습니다.</p>
-<h3>용사가 쓰러졌어요. 진행 상황을 잃었나요?</h3>
-<p>아니요. 쓰러지는 것도 게임의 일부입니다. 스태미나가 바닥나면 가문의 다음 용사가 마을에서 일어나며, 영웅 레벨, 장비, 스킬은 그대로 이어집니다. 런 레벨은 용사마다 새로 시작하고, 쓰러진 용사는 영웅의 전당에 남습니다.</p>
+<p>게임에는 계정과 클라우드 저장이 없어 게임 스스로 세이브를 옮길 수 없고, 이전 코드도 없습니다. iPhone과 Android 사이에서 게임을 옮기는 것은 지원하지 않습니다. 같은 종류의 새 기기를 이전 기기의 백업으로 설정하면(예: iCloud 백업이나 빠른 시작으로 설정한 iPhone, Google 백업으로 복원한 Android) 세이브가 함께 옮겨질 수 있지만, 기기와 백업 설정에 따라 다르며 개발자가 대신 복원해 드릴 수는 없습니다.</p>
+<h3>영웅이 쓰러졌어요. 진행 상황을 잃었나요?</h3>
+<p>아니요. 쓰러지는 것도 게임의 일부입니다. 스태미나가 바닥나면 가문의 다음 영웅이 마을에서 일어나며, 영웅 레벨, 장비, 스킬은 그대로 이어집니다. 런 레벨은 영웅마다 새로 시작하고, 쓰러진 영웅은 영웅의 전당에 남습니다.</p>
 <h3>어떤 언어를 지원하나요?</h3>
 <p>English, 한국어, 日本語를 지원합니다. <strong>설정 &gt; 일반 &gt; 언어</strong>에서 바꿀 수 있으며, 새 언어는 다음 실행부터 적용됩니다.</p>
 <h3>버그는 어떻게 신고하나요?</h3>
 <p>위의 내용을 담아 <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>으로 이메일을 보내 주세요.</p>
 <h3>크레딧과 개인정보처리방침</h3>
-<p>그림, 음악, 글꼴을 만든 분들은 <a href="credits.html">크레딧 페이지</a>와 게임의 <strong>설정 &gt; 크레딧</strong>에 모두 적혀 있습니다. 게임은 개인정보를 수집, 전송, 공유하지 않습니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 참고하세요.</p>
+<p>그림, 음악, 글꼴을 만든 분들은 <a href="credits.html">크레딧 페이지</a>와 게임의 <strong>설정 &gt; 크레딧</strong>에 모두 적혀 있습니다. 개발자는 게임에서 개인정보를 받지 않으며, 선택형 보상 광고를 제공하는 Google AdMob이 광고 ID, IP 주소로 추정한 대략적인 위치 등 기기·광고 정보를 수집합니다(iPhone에서는 추적을 허용한 경우에만 맞춤 광고). 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 참고하세요.</p>
+<h3 id="ko-ads">광고 신고</h3>
+<p>게임 속 광고가 불쾌하거나, 오해를 부르거나, 게임의 연령 등급에 맞지 않으면 <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>으로 알려 주세요(<strong>설정 &gt; 계정 &gt; 광고 신고</strong>를 누르면 이 페이지가 열립니다). 광고 내용이나 광고주(스크린샷이 가장 좋습니다), 본 날짜와 대략의 시간, 국가, 게임의 어느 순간(스태미나, 부활, 여정)에 나왔는지를 적어 주시면 Google에 신고하고 해당 광고주를 차단합니다. 광고 안의 정보(AdChoices) 아이콘으로 광고가 표시된 이유를 보고 Google에 직접 의견을 보낼 수도 있습니다.</p>
 </div>
 
-<h2 id="ja" lang="ja">4. 日本語：サポート</h2>
+<h2 id="ja" lang="ja">5. 日本語：サポート</h2>
 <div lang="ja">
-<p class="summary">『N番目の勇者』（The Nth Hero）についてのお問い合わせ、不具合の報告、ご質問は、Tony Works <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> までメールでお送りください。日本語、英語、韓国語のどれでも大丈夫です。ゲームのバージョン（<strong>設定 &gt; 一般</strong> の下にある「The Nth Hero v…」）、端末の機種とOSのバージョン、何をして何が起きたか、できればスクリーンショットを添えていただくと、早く確認できます。</p>
+<p class="summary">『N番目の英雄』（The Nth Hero）についてのお問い合わせ、不具合の報告、ご質問は、Tony Works <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> までメールでお送りください。日本語、英語、韓国語のどれでも大丈夫です。ゲームのバージョン（<strong>設定 &gt; 一般</strong> の下にある「The Nth Hero v…」）、端末の機種とOSのバージョン、何をして何が起きたか、できればスクリーンショットを添えていただくと、早く確認できます。</p>
 <h3>インターネット接続は必要ですか？</h3>
-<p>いいえ。完全オフラインで遊べて、機内モードでも動きます。ゲームはネットワークに接続しません。</p>
+<p>いいえ。オフラインで遊べて、機内モードでも動きます。インターネットを使うのは任意のリワード広告（Google AdMob）だけで、接続がなければ広告が出ないだけで、ほかは同じように動きます。</p>
 <h3>アプリ内課金、広告、アカウントはありますか？</h3>
-<p>ありません。アプリ内課金、広告、アカウントやログインはありません。ゲーム内のものはすべて遊んで手に入ります。</p>
+<p>アプリ内課金とアカウント・ログインはありません。<strong>任意のリワード広告</strong>があり、見たいときに広告を見て小さなボーナス（例：スタミナ+5、復活）をもらえますが、見なくてもかまいません。ゲーム内のものはすべて遊んで手に入ります。広告のデータの扱いは<a href="privacy.html">プライバシーポリシー</a>の3をご覧ください。</p>
 <h3>進行状況はどこに保存されますか？</h3>
-<p>お使いの端末のアプリ専用の保存領域にのみ保存されます。セーブファイルが1つと、破損に備えたバックアップが1つあり、遊んでいる間に自動で保存されます。<strong>セーブ</strong>画面にはセーブ枠が最大5つあり、枠ごとに別の勇者の家系があります。開発者がセーブのコピーを受け取ることはありません。</p>
+<p>お使いの端末のアプリ専用の保存領域にのみ保存されます。セーブファイルが1つと、破損に備えたバックアップが1つあり、遊んでいる間に自動で保存されます。<strong>セーブ</strong>画面にはセーブ枠が最大5つあり、枠ごとに別の英雄の家系があります。開発者がセーブのコピーを受け取ることはありません。</p>
 <h3>アプリを削除するとどうなりますか？</h3>
 <p>アプリを削除するか、端末の設定でアプリデータを消去すると、端末内のすべてのセーブが削除されます。開発者はコピーを持っていないため、復元できません。端末のバックアップ（iCloudバックアップ、Googleバックアップ）を有効にしている場合、システムがゲームのデータのコピーを持っていることがあり、その復元はAppleまたはGoogleが扱います。アプリを残してセーブを1つだけ消すには、<strong>設定 &gt; アカウント &gt; セーブ削除</strong>を使ってください。</p>
 <h3>新しいスマートフォンに進行状況を移せますか？</h3>
-<p>ゲームにはアカウントもクラウドセーブもないため、ゲーム自体でセーブを移すことはできず、引き継ぎコードもありません。iPhoneとAndroidの間ではセーブを移せません。同じ種類の新しい端末を古い端末のバックアップから設定した場合（例：iCloudバックアップやクイックスタートで設定したiPhone、Googleバックアップから復元したAndroid）、セーブも一緒に移ることがありますが、端末やバックアップの設定によって異なり、開発者が代わりに復元することはできません。</p>
-<h3>勇者が倒れました。進行状況は失われましたか？</h3>
-<p>いいえ。倒れることもゲームの一部です。スタミナが尽きると、家系の次の勇者が町で立ち上がり、英雄Lv、装備、スキルは引き継がれます。ランLvは勇者ごとに最初からで、倒れた勇者は英雄の殿堂に残ります。</p>
+<p>ゲームにはアカウントもクラウドセーブもないため、ゲーム自体でセーブを移すことはできず、引き継ぎコードもありません。iPhoneとAndroidの間でゲームを移すことには対応していません。同じ種類の新しい端末を古い端末のバックアップから設定した場合（例：iCloudバックアップやクイックスタートで設定したiPhone、Googleバックアップから復元したAndroid）、セーブも一緒に移ることがありますが、端末やバックアップの設定によって異なり、開発者が代わりに復元することはできません。</p>
+<h3>英雄が倒れました。進行状況は失われましたか？</h3>
+<p>いいえ。倒れることもゲームの一部です。スタミナが尽きると、家系の次の英雄が町で立ち上がり、英雄Lv、装備、スキルは引き継がれます。ランLvは英雄ごとに最初からで、倒れた英雄は英雄の殿堂に残ります。</p>
 <h3>どの言語に対応していますか？</h3>
 <p>English、한국어、日本語に対応しています。<strong>設定 &gt; 一般 &gt; 言語</strong>で変更でき、新しい言語は次回の起動から使われます。</p>
 <h3>不具合はどう報告すればいいですか？</h3>
 <p>上の内容を添えて <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> までメールでお送りください。</p>
 <h3>クレジットとプライバシーポリシー</h3>
-<p>絵、音楽、フォントを作った方々は、<a href="credits.html">クレジットページ</a>とゲームの<strong>設定 &gt; クレジット</strong>にすべて載っています。ゲームは個人情報を収集・送信・共有しません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<p>絵、音楽、フォントを作った方々は、<a href="credits.html">クレジットページ</a>とゲームの<strong>設定 &gt; クレジット</strong>にすべて載っています。開発者がゲームから個人情報を受け取ることはありません。任意のリワード広告を配信するGoogle AdMobが、広告ID、IPアドレスから推定したおおよその位置などの端末・広告の情報を収集します（iPhoneではトラッキングを許可した場合のみパーソナライズ広告）。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<h3 id="ja-ads">広告の報告</h3>
+<p>ゲーム内の広告が不快なもの、誤解を招くもの、ゲームの年齢区分に合わないものだった場合は、<a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> までお知らせください（<strong>設定 &gt; アカウント &gt; 広告を報告</strong>でこのページが開きます）。広告の内容や広告主（スクリーンショットが一番助かります）、見た日付とおおよその時刻、国、ゲームのどの場面（スタミナ、復活、旅）で流れたかを添えていただければ、Googleに報告し、その広告主をブロックします。広告内の情報（AdChoices）アイコンから、表示された理由を確認し、Googleに直接フィードバックすることもできます。</p>
 </div>
 </main>
 </body>
