@@ -4,13 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy – The Nth Hero</title>
-<meta name="description" content="Privacy policy for The Nth Hero: Loot RPG by Tony Works. The game plays offline; optional rewarded ads are served by Google AdMob.">
+<meta name="description" content="Privacy policy for The Nth Hero: Loot RPG by Tony Works: accounts, cloud save, in-app purchases, leaderboards, gameplay statistics and crash reports, ads and account deletion.">
 <!--
-  Owner: replace every 29 November 2026 (search and replace; the contact email is filled in, Q1053), then host this one file at a public URL,
-  next to credits.html (tools/credits.py; Q1021: tonyworks.co.kr, beside Mossy Tale's privacy page).
-  Self-contained: no scripts, no fonts, no trackers, no external files. Same text as docs/store/PRIVACY_POLICY.md; the Korean and Japanese summaries are drafts to review.
-  Build 4 and later offline builds with rewarded ads (Q1472 / Q1473): upload it BEFORE build 4 reaches testers.
-  Replace it again BEFORE any build that adds purchases, accounts, cloud backup, leaderboards, analytics or crash reports (launch/privacy.html).
+  2.0.0 DRAFT (Q1531, path B: purchases and the online game; docs/store/v2/PRIVACY_CHANGES_2_0_0.md lists every change). NOT LIVE.
+  Made from docs/store/launch/privacy.html (P4-34, left as it is) for the build that 2.0.0 really is: Firebase Analytics and
+  Crashlytics in the v2 build (Q1651: TelemetryGate on for the v2 / v2test profiles, the Firebase Unity SDK, docs/FIREBASE_SETUP.md;
+  after consent, with a Settings switch), a section of its own on
+  in-app purchases (in section 2), the Google sign-in token's name and e-mail (read, never kept), the account codes the stores
+  receive with a purchase, and the true history (version 1 had rewarded ads). Upload it over privacy.html at the same URL
+  (tonyworks.co.kr/nth-hero/privacy.html, Q1021) BEFORE 2.0.0 is released; version 1 keeps docs/store/privacy.html until then.
+  Owner, before upload: fill 1 December 2026 (the day it goes up) and 5 years (Backend/API.md open question 2,
+  e.g. "5 years"); Claude's proposed values and reasons: docs/store/v2/OWNER_STEPS_2_0_0.md section 0. The contact is Q1053's
+  public address; the deletion page is support.html#delete-account (V2_PURCHASES_STEPS 2.1).
+  Every statement matches the code on claude/loot-loop-sequel-planning-1uxbv2 (Backend/API.md section 6, Store/Billing.cs, the
+  sign-in verifier Backend/src/verify/signin.mjs, Telemetry/ and Runtime/Telemetry/Firebase/); re-check it against the build that
+  ships. If a build ships without Firebase after all, take its rows out again first. Self-contained: no scripts, fonts, trackers
+  or external files.
+  The Korean and Japanese summaries are drafts to review.
 -->
 <style>
   :root { --bg: #f7f5ef; --fg: #1f1d1a; --muted: #5e5a52; --line: #dcd6c8; --card: #ffffff; --accent: #2f6b3a; }
@@ -22,6 +32,7 @@
   main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
   h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 8px; }
   h2 { font-size: 1.15rem; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1rem; margin: 20px 0 6px; }
   p, li { overflow-wrap: anywhere; }
   .meta { color: var(--muted); margin: 0 0 24px; }
   .summary { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 16px; }
@@ -40,85 +51,97 @@
 <body>
 <main>
 <h1>Privacy Policy: The Nth Hero</h1>
-<p class="meta">App: The Nth Hero: Loot RPG (Android and iOS, <code>com.tonyworks.nthhero</code>) · Developer: Tony Works · Contact: <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> · Last updated: 29 November 2026</p>
-<nav><a href="#ko" lang="ko">한국어 요약</a><a href="#ja" lang="ja">日本語の概要</a><a href="credits.html">Credits</a></nav>
+<p class="meta">App: The Nth Hero: Loot RPG (Android and iOS, <code>com.tonyworks.nthhero</code>) · Developer: Tony Works · Contact: <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> · Effective: 1 December 2026</p>
+<nav><a href="#ko" lang="ko">한국어 요약</a><a href="#ja" lang="ja">日本語の概要</a><a href="#purchases">In-app purchases</a><a href="#delete">Delete your account</a><a href="credits.html">Credits</a></nav>
 
 <h2 id="summary">1. Summary</h2>
-<p class="summary">The Nth Hero plays <strong>offline</strong>. It has no account or login, no in-app purchases, no analytics and no crash reporting service, and your game progress is saved <strong>only on your own device</strong>. <strong>We (Tony Works) do not receive any personal data from the app.</strong> The game offers <strong>optional rewarded ads</strong> from <strong>Google AdMob</strong>: to show and measure them, Google's advertising software in the app collects some device and usage data and sends it to Google (section 3), with the consent choices your region requires (section 4).</p>
+<p class="summary">You can play as a <strong>guest</strong>: the game makes a random account for your device, with no name, e-mail or phone number. Our server keeps that account's game data: your <strong>cloud save</strong>, your <strong>purchases</strong> (as Apple or Google report them; we never see payment details; see "In-app purchases"), your <strong>leaderboard</strong> entries (the hero line name you chose, shown to other players) and your mailbox and game currency. Linking Apple or Google is optional and stores only a one-way code. The game uses <strong>Google Firebase</strong> for gameplay statistics and crash reports (no name, no account id, no advertising id; not used for ads or tracking; you can turn them off in Settings), and <strong>Google AdMob</strong> for optional rewarded ads, with the consent choices your region requires. We do not sell your data. You can <strong>delete your account</strong> in the game (Settings &gt; Account &gt; Delete account) or from the web page in section 8.</p>
 
-<h2 id="stored">2. What the game stores on your device</h2>
-<p>To let you continue where you left off, the game keeps a few files in its private app storage on your phone or tablet. Other apps cannot read them, and the game never sends them anywhere.</p>
+<h2 id="collect">2. What we collect and why</h2>
 <table>
-<thead><tr><th>What</th><th>Why</th></tr></thead>
+<thead><tr><th>Data</th><th>Why</th><th>Kept</th></tr></thead>
 <tbody>
-<tr><td>Your save file and one backup copy of it: your heroes' line name (the name you type, for example "Ash"), hero number, levels, items, progress, a random save ID made on your device, and game settings (sound volume, language, display options)</td><td>So your game is there next time. The backup copy protects against a damaged save. The random ID only tells save slots apart inside the file; it is not linked to you or to your device.</td></tr>
-<tr><td>Small game preferences (for example graphics and speed switches) and your ad privacy choices (Google's consent answer, kept by Google's consent software on the device)</td><td>To remember your choices.</td></tr>
-<tr><td>Technical messages written by the game engine to the device's own log</td><td>To help the device run the app. They stay on the device.</td></tr>
+<tr><td><strong>Game account</strong>: a random account id, and a random device key the game makes and keeps in your phone's secure storage (the server keeps the key to check that requests come from your device)</td><td>To run your account: sign each request, restore it on the same device, protect against cheating and replayed requests</td><td>Until the account is deleted</td></tr>
+<tr><td><strong>Apple or Google link</strong> (optional): only a one-way code made from the anonymous id Apple or Google gives us. Apple's sign-in sends no name or e-mail (the game asks for none). Google's sign-in token also carries your Google account's name and e-mail address: the server checks the token, reads only the anonymous id and keeps neither the name, the e-mail nor the token</td><td>To restore your account on a new device</td><td>Until you delete the account</td></tr>
+<tr><td><strong>Cloud save</strong>: a copy of your save file (heroes, the line names you typed, levels, items, progress, settings, a random save id)</td><td>Backup and restore on another device; to warn you before one device's save replaces another's</td><td>The newest copy only, until the account is deleted</td></tr>
+<tr><td><strong>Purchases</strong> (details under "In-app purchases" below): the store's transaction id, the product, the store environment, the time, and the country of your store account and price when the store signs them into the receipt; the Monthly Lutti Pouch's period and renewal state; refunds. For Google, a one-way code of the purchase token</td><td>To give you what you bought exactly once, restore purchases, handle refunds, and apply the paid-item rules of your store country</td><td>With the account; after deletion the purchase record is kept <strong>without</strong> your account id for refunds, store disputes and tax law (5 years)</td></tr>
+<tr><td><strong>Game state on the server</strong>: game currency (lutti) and its history, journey energy, mailbox (gifts and purchase mail), the time zone offset of your phone, paid rune results (with the random seed), line renames</td><td>So bought or earned things cannot be lost or copied, and the daily reset follows your time zone</td><td>Until the account is deleted (free mail expires after 30 days)</td></tr>
+<tr><td><strong>Leaderboards</strong>: the hero line name you chose, hero number, class and path, levels, power, journey floor, bestiary %, spirits and the ids of your hero's look and equipment, and whether you play on iOS or Android</td><td>To show rankings and a profile to <strong>other players</strong> (this is public by design)</td><td>All-time rows until the account is deleted; weekly rows 8 weeks</td></tr>
+<tr><td><strong>Reports</strong>: when you tap "Report name", the reported name and the time, with a one-way code of the reporter (never your account id)</td><td>To review offensive names (the name may be changed to "Hero")</td><td>Until the report is resolved</td></tr>
+<tr><td><strong>Server logs</strong>: short technical lines (an error code, the request type, a time, a 12-character one-way code of the account). No request bodies, no IP address, no receipts</td><td>To keep the service running and secure</td><td>30 days; the purchase log (product, price, store country, the one-way code; no account id) 10 years for accounting</td></tr>
+<tr><td><strong>Ads</strong> (Google AdMob, only when you choose to watch a rewarded ad): your device's advertising id (on iPhone only if you allow tracking), IP address, device and app information and ad interactions, processed by Google</td><td>To show and pay for the ad you chose, limit how often ads show, and prevent fraud; personalised ads only with your consent (section 5)</td><td>By Google under its own policy</td></tr>
+<tr><td><strong>Gameplay statistics</strong> (Google Firebase Analytics): about 30 kinds of game events (for example a level reached, a run or journey ended, a boss fought, a store screen opened) with game values, plus what Firebase adds: a random app instance id, device model, OS and app version, language and an approximate country from the IP address (Firebase does not keep the IP address). No account id (also when you are signed in), line names, anything you typed or advertising id. Hidden places and secrets are sent only as codes</td><td>To balance the game, find where players get stuck, and keep it smooth. Not used for ads or tracking, and not joined with your account</td><td>2 months</td></tr>
+<tr><td><strong>Crash reports</strong> (Google Firebase Crashlytics): when the game crashes or hits an error, the stack trace and the error's message, device model, OS and app version, free memory and disk, and a random Crashlytics install id</td><td>To find and fix crashes</td><td>90 days</td></tr>
 </tbody>
 </table>
-<p>You can delete all of this at any time by uninstalling the app or by clearing the app's data in your device settings. We cannot recover a deleted save, because we never have a copy.</p>
+<p>We do <strong>not</strong> keep your name or e-mail address (unless you write to us), phone number, contacts, photos, precise location or payment card details. Gameplay statistics and crash reports are sent only with your consent where the law asks for it (section 5), and you can turn both off at any time in Settings &gt; Account &gt; Gameplay statistics. The players you block on the leaderboards ("Block player") are kept only on your phone and are never sent to us.</p>
 
-<h2 id="collect">3. What is collected, and by whom</h2>
-<p><strong>By us: nothing.</strong> The game's own code does not connect to our servers or to any analytics service, and we do not receive your name, email, location, device identifiers, contacts, photos or any other information from the app.</p>
-<p><strong>By Google AdMob (rewarded ads).</strong> The app includes Google's Mobile Ads SDK and Google's User Messaging Platform (the consent form). They send data directly to Google, which processes it under its own privacy policy:</p>
-<table>
-<thead><tr><th>Data</th><th>Why Google uses it</th><th>How long</th></tr></thead>
-<tbody>
-<tr><td>Your device's advertising ID (on iPhone and iPad only if you allow tracking; Android lets you reset or delete it) and other app-specific device identifiers</td><td>To show the ad you chose, count it, limit how often ads show, and prevent fraud; personalised ads only with your consent</td><td>Under Google's own policy</td></tr>
-<tr><td>Your IP address, from which Google derives an approximate location (country or city level)</td><td>Ad delivery, measurement and fraud prevention; consent rules for your region</td><td>Under Google's own policy</td></tr>
-<tr><td>Device and app information (device model, operating system and version, app version, language) and the ad's interactions (the ad shown, whether you watched it to the end)</td><td>To serve and pay out the rewarded ad, and to measure ads</td><td>Under Google's own policy</td></tr>
-<tr><td>Diagnostic data of Google's ad software (errors, crash logs, timings)</td><td>To keep the ad software working</td><td>Under Google's own policy</td></tr>
-</tbody>
-</table>
-<p>Google's policies: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Google may process this data in other countries (for example the United States) under its safeguards for international transfers.</p>
-
-<h2 id="choices">4. Your choices about ads and tracking</h2>
+<h3 id="purchases">In-app purchases</h3>
 <ul>
-<li><strong>Rewarded ads are optional.</strong> No ad plays unless you tap to watch one, and the game can be played without ever watching one.</li>
-<li><strong>iPhone and iPad:</strong> the game asks for permission to track (Apple's App Tracking Transparency) once, before any ad. If you choose "Ask App Not to Track", AdMob shows only non-personalised ads and does not receive your advertising ID. You can change this later in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
-<li><strong>European Economic Area, United Kingdom and Switzerland</strong> (and other places where the law asks for it): Google's consent form asks you first. You can change your choice any time in the game's Settings (Privacy choices).</li>
-<li><strong>Android:</strong> you can reset or delete your advertising ID in your device's Settings &gt; Privacy &gt; Ads.</li>
-<li>Every ad is limited to content suitable for a general audience (rated PG at most).</li>
+<li><strong>Who takes the payment:</strong> every purchase (lutti, packs, boosts, QoL items, characters and the Monthly Lutti Pouch) is paid through Apple's App Store or Google Play, under your store account and their terms. We never receive your card or bank details, your billing address, or your store account's name or e-mail.</li>
+<li><strong>What the store tells us, and we keep:</strong> that a purchase is valid, its transaction (order) id, the product, the time, whether it was a test (sandbox) purchase, the country of your store account and the price when the store signs them into the receipt. For Google, a one-way code of the purchase token instead of the token.</li>
+<li><strong>What the store receives from us:</strong> with each purchase the game gives Apple or Google a one-way code made from your game account id (Apple's app account token, Google's obfuscated account id), so a purchase can only be added to the account that made it. It contains no name or contact detail and cannot be turned back into the account id.</li>
+<li><strong>The Monthly Lutti Pouch</strong> (an auto-renewing subscription): Apple's and Google's notices about it (started, renewed, expired, cancelled, refunded) and what it has given: the end of the current period, whether it renews, and the days of lutti given. You cancel it in your store account (iPhone: Settings &gt; your name &gt; Subscriptions; Android: Google Play &gt; Payments &amp; subscriptions); deleting the game account does not cancel it.</li>
+<li><strong>Refunds:</strong> when Apple or Google tells us a purchase was refunded or revoked, we take back what it gave (lutti never goes below 0) and keep the refund with the purchase record.</li>
+<li><strong>Restore purchases</strong> asks your store for your purchases again; the game sends nothing else.</li>
+<li><strong>Paid random items</strong> (runes, also in the Starter Pack): each roll's result, its random seed and the odds version, so a result can be checked and a dispute answered (the last 50 rolls). The odds are shown before you buy, in the game and on our <a href="odds.html">odds page</a>. In Belgium and Brazil (read from your store account's country) none are sold.</li>
+<li><strong>How long:</strong> with the account. After the account is deleted, purchase records are kept <strong>without</strong> your account id for refunds, store disputes and tax law (5 years), and the purchase log (product, price, store country, a one-way code; no account id) for 10 years for accounting.</li>
+<li>Purchase data is not used for advertising and is not given to AdMob or anyone else beyond the processors in section 3.</li>
 </ul>
 
-<h2 id="sharing">5. Sharing and selling</h2>
-<p>We do not sell data, and we do not share any data ourselves, because we do not collect any. The data in section 3 goes from Google's software in the app directly to Google. Google, as the only third party that receives data through the app, is bound by its own privacy terms and the Google Ads data protection terms to give that data the same or equal protection as this policy (<a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://business.safety.google/adsprocessorterms/">Google Ads data protection terms</a>).</p>
-
-<h2 id="backups">6. Device backups and app stores</h2>
+<h2 id="processors">3. Who processes it</h2>
 <ul>
-<li><strong>Device backups.</strong> If you have turned on your device's own backup (for example Android backup to your Google account, or iCloud Backup on iPhone and iPad), your operating system may include the game's save in that backup. This is handled by Google or Apple under your own account and their privacy policies. We cannot see or access it.</li>
-<li><strong>App stores and test programmes.</strong> Google Play and Apple (including TestFlight) handle downloads, store accounts and, if you choose to send them, crash reports, screenshots and feedback under their own privacy policies. If you take part in a test and send feedback through Google Play or TestFlight, the store passes your feedback, and any details you choose to include, to us so we can fix the game. If you email us, we receive your email address and message and use them only to answer you; we delete them when they are no longer needed.</li>
+<li><strong>Amazon Web Services</strong> hosts our server and its database in the Seoul region (South Korea), encrypted at rest. AWS processes the data only for us.</li>
+<li><strong>Apple</strong> and <strong>Google</strong> run the app stores, payments and the optional sign-in; they tell us that a purchase or sign-in is valid and what "In-app purchases" (section 2) lists. Their own privacy policies apply to your store account.</li>
+<li><strong>Google</strong> also runs Firebase Analytics and Firebase Crashlytics (for us, as our processor) and AdMob, which may process data in other countries (for example the United States) under Google's safeguards for international transfers.</li>
 </ul>
+<p>Each of these third parties is bound by its contract with us or its own privacy and data protection terms to give the data it receives through the game the same or equal protection as this policy (<a href="https://aws.amazon.com/compliance/data-privacy/">AWS data privacy</a>, <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing terms</a>, <a href="https://business.safety.google/adsprocessorterms/">Google Ads data protection terms</a>, <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>).</p>
+
+<h2 id="sharing">4. Sharing and selling</h2>
+<p>We do not sell personal data. We do not share it with anyone except the processors in section 3, and when the law requires it. Your leaderboard entries are shown to other players because that is what a leaderboard is.</p>
+
+<h2 id="choices">5. Your choices about statistics, ads and tracking</h2>
+<ul>
+<li><strong>Gameplay statistics and crash reports:</strong> Settings &gt; Account &gt; Gameplay statistics turns both off on that device at once, and clears the device's statistics id, so anything sent later is not linked to what was sent before. In the European Economic Area, the United Kingdom and Switzerland nothing is sent until you agree in Google's consent form (on iPhone that form appears only if you allow tracking; if you do not, statistics stay off). Elsewhere they are on until you turn them off. They never use your advertising id and are not used for ads or tracking.</li>
+<li><strong>Rewarded ads are optional.</strong> No ad plays unless you tap to watch one.</li>
+<li><strong>iPhone and iPad:</strong> the game asks for permission to track (Apple's App Tracking Transparency) before any ad. If you choose "Ask App Not to Track", AdMob shows only non-personalised ads and does not receive your advertising id. You can change this later in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+<li><strong>European Economic Area, United Kingdom and Switzerland</strong> (and other places where the law asks for it): Google's consent form asks you first, and you can change your choice any time in the game's Settings (Privacy choices).</li>
+<li><strong>Android:</strong> you can reset or delete your advertising id in your device's Settings &gt; Privacy &gt; Ads.</li>
+<li>You can play as a guest; linking Apple or Google is never required.</li>
+</ul>
+
+<h2 id="security">6. Security</h2>
+<p>All connections use HTTPS. Every request is signed with your device's key, and a captured request cannot be replayed. The database is encrypted at rest and access to it is limited to the server itself.</p>
 
 <h2 id="children">7. Children</h2>
-<p>The Nth Hero is a fantasy adventure game for a general audience aged 13 and over; it is not directed at children. We do not knowingly collect personal information from children under 13 (or the minimum age in your country), and the ads are set up for a general audience, not for children. If you believe a child has sent us personal information by email, contact us and we will delete it.</p>
+<p>The Nth Hero is a fantasy adventure game for ages 13 and over; it is not directed at children. We do not knowingly collect personal data from children under 13 (or the minimum age in your country). If you believe a child has used the game's online features, contact us and we will delete the account.</p>
 
-<h2 id="rights">8. Your rights</h2>
-<p>We hold no personal data from the app, so there is nothing of yours held by us to access, correct or delete. Your save lives only on your device and is fully under your control (section 2). For the ad data in section 3, use the choices in section 4 or Google's own tools (<a href="https://myadcenter.google.com">My Ad Center</a>); depending on where you live (for example the EU / UK GDPR or Korea's Personal Information Protection Act) you also have rights against Google as described in its policy. The legal basis for personalised ads in the EEA, UK and Switzerland is your consent. If you have emailed us, you can ask us to delete your messages at <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>. You can also complain to your data protection authority.</p>
-
-<h2 id="changes">9. Changes to this policy</h2>
-<p>If a future version of the game changes what is described here, we will update this policy <strong>before</strong> that version is released, change the "Last updated" date, and describe the change in the app's release notes. The earlier offline version of the game (policy of 28 November 2026) collected nothing.</p>
-
-<h2 id="later">10. Features planned for later versions (not in the current version)</h2>
-<p>Later versions of The Nth Hero are planned to add features that work differently. <strong>None of them is in the current version.</strong> When one arrives, this policy will be updated before release to describe exactly what is collected, why, which companies process it, how long it is kept, and how to delete it. For example:</p>
+<h2 id="delete">8. Delete your account</h2>
 <ul>
-<li><strong>Account and cloud backup:</strong> an optional sign-in (Apple or Google) to back up saves and restore them on another device; an in-app way to delete the account and its data.</li>
-<li><strong>Leaderboards:</strong> your line name, level and hero's look and equipment shown to other players.</li>
-<li><strong>In-app purchases:</strong> purchase records verified with Apple or Google; we would never see your payment details.</li>
-<li><strong>Analytics and crash reports:</strong> gameplay statistics and crash reports to improve the game.</li>
+<li><strong>In the game:</strong> Settings &gt; Account &gt; Delete account. Type DELETE and confirm. The account is removed <strong>7 days</strong> later; logging in during those 7 days cancels the deletion.</li>
+<li><strong>Without the game</strong> (for example you no longer have the phone): use <a href="https://tonyworks.co.kr/nth-hero/support.html#delete-account">https://tonyworks.co.kr/nth-hero/support.html#delete-account</a>, or e-mail <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> with your account id (shown in Settings &gt; Account). We delete it within 30 days and tell you when it is done.</li>
+<li><strong>What is erased:</strong> the cloud save, leaderboard entries and line records, the Apple / Google link, device keys, game currency, mailbox and game state. A short record that the account was deleted stays, so an old phone cannot bring back someone's data.</li>
+<li><strong>What is kept:</strong> purchase records without your account id and the 10-year purchase log (no account id) (section 2), and gameplay statistics and crash reports until they expire (2 months and 90 days; they were never tied to the account). Purchases you made stay tied to your Apple or Google account; deleting the game account does not refund them or cancel the Monthly Lutti Pouch (cancel it in your store account).</li>
+<li>Uninstalling the app does <strong>not</strong> delete the server account; use one of the ways above.</li>
 </ul>
 
+<h2 id="rights">9. Your rights</h2>
+<p>Depending on where you live (for example the EU / UK GDPR, Korea's Personal Information Protection Act, California's CCPA), you can ask to access, correct, export or delete your data, and to object to or restrict its use. Write to <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> with your account id; we answer within 30 days. The legal basis for running your account, cloud save, purchases and leaderboards is the contract with you (the game you play); for server logs and cheat protection our legitimate interest in a working, fair game; for gameplay statistics and crash reports your consent in the European Economic Area, the United Kingdom and Switzerland, and elsewhere our legitimate interest in a working, fair game (you can object with the Settings switch); for personalised ads your consent. You can also complain to your data protection authority.</p>
+
+<h2 id="changes">10. Changes to this policy</h2>
+<p>If a version of the game changes what is described here, we update this policy <strong>before</strong> that version is released, change the date at the top, and mention it in the release notes. Version 1 of the game played offline, with Google AdMob's rewarded ads as the only data that left the device; its policy said so.</p>
+
 <h2 id="contact">11. Contact</h2>
-<p>Tony Works: <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a></p>
+<p>Tony Works (privacy officer for The Nth Hero): <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a></p>
 
 <h2 id="ko" lang="ko">12. 한국어 요약</h2>
 <div lang="ko">
-<p>N번째 영웅(The Nth Hero)은 <strong>오프라인으로 플레이</strong>하며, 계정, 인앱 결제, 분석 도구, 오류 보고 서비스가 없습니다. 게임 진행 상황(직접 입력한 영웅 가문 이름, 레벨, 아이템, 설정, 기기에서 만든 무작위 저장 ID)은 <strong>사용자의 기기에만</strong> 저장되며, 앱을 삭제하거나 앱 데이터를 지우면 모두 삭제됩니다. <strong>개발자(Tony Works)는 앱에서 어떠한 개인정보도 받지 않습니다.</strong> 게임에는 원할 때만 보는 <strong>선택형 보상 광고(Google AdMob)</strong>가 있으며, 광고를 보여 주고 측정하기 위해 앱에 포함된 Google의 광고 SDK가 광고 ID(iPhone에서는 추적을 허용한 경우에만), IP 주소(대략적인 위치), 기기·앱 정보, 광고 시청 기록, 광고 SDK의 진단 정보를 Google에 직접 전송합니다. <strong>국외 이전:</strong> 이 정보는 Google LLC(미국 등)로 전송되어 Google의 개인정보처리방침에 따라 처리·보관됩니다(앱 이용 중 네트워크로 전송, 보유 기간은 Google 정책에 따름). iPhone에서는 광고 전에 추적 허용을 한 번 묻고, 허용하지 않으면 비개인화 광고만 표시합니다. 유럽(EEA)·영국·스위스에서는 Google의 동의 양식이 먼저 표시되며, 게임의 설정 &gt; 개인정보 선택에서 언제든 바꿀 수 있습니다. Android에서는 설정 &gt; 개인정보 보호 &gt; 광고에서 광고 ID를 재설정하거나 삭제할 수 있습니다. 앞으로 계정, 클라우드 저장, 리더보드, 결제, 분석 기능이 추가되면 출시 전에 이 방침을 먼저 갱신합니다. 문의: <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> 앱을 통해 데이터를 받는 유일한 제3자인 Google은 자체 개인정보처리방침과 Google 광고 데이터 보호 약관에 따라 이 방침과 같거나 동등한 수준으로 데이터를 보호해야 합니다.</p>
+<p>N번째 영웅(The Nth Hero)은 <strong>게스트</strong>로 플레이할 수 있으며, 기기마다 이름·이메일·전화번호 없는 무작위 계정이 만들어집니다. 서버에는 이 계정의 <strong>클라우드 저장</strong>, <strong>결제 기록</strong>(Apple·Google이 알려 주는 거래 정보만, 결제 수단 정보는 받지 않음), <strong>리더보드</strong> 항목(직접 정한 영웅 가문 이름이 다른 플레이어에게 공개됨), 우편함과 게임 재화가 저장됩니다(서울 리전의 AWS, 저장 시 암호화). Apple·Google 연동은 선택이며 단방향 코드만 저장합니다(Google 로그인 토큰에 담긴 이름·이메일은 저장하지 않음). <strong>인앱 결제</strong>는 모두 App Store·Google Play가 처리하며, 저희는 거래 ID·상품·시각·스토어 국가만 받고, 같은 계정에만 지급되도록 계정 ID의 단방향 코드를 스토어에 전달합니다. 환불되면 지급한 것을 회수하고, 월간 루띠 주머니는 스토어 계정에서 해지합니다(계정을 삭제해도 구독은 해지되지 않음). 확률형 아이템(룬)의 확률은 구매 전에 게임과 <a href="odds.html">확률 페이지</a>에 표시됩니다. 게임 통계와 오류 보고에는 <strong>Google Firebase</strong>(이름·계정 ID·광고 ID 없음, 광고·추적에 쓰지 않음, 통계 2개월·오류 보고 90일 보관)를 사용하며, 설정 &gt; 계정 &gt; 게임 플레이 통계에서 언제든 끌 수 있습니다. 유럽 경제 지역·영국·스위스에서는 Google 동의 양식에서 동의한 뒤에만 보냅니다. 선택형 보상 광고에는 <strong>Google AdMob</strong>을 사용하며, iPhone에서는 추적 허용을 묻고 허용하지 않으면 비개인화 광고만 표시합니다. 이 업체들은 계약이나 각자의 개인정보·데이터 보호 약관에 따라 게임을 통해 받은 데이터를 이 방침과 같거나 동등한 수준으로 보호해야 합니다. 랭킹에서 차단한 플레이어 목록은 기기에만 저장되며 서버로 보내지 않습니다. 개인정보를 판매하지 않습니다. <strong>계정 삭제</strong>: 설정 &gt; 계정 &gt; 계정 삭제에서 DELETE를 입력하면 7일 후 삭제되며, 그 사이에 로그인하면 취소됩니다. 게임이 없을 때는 <a href="https://tonyworks.co.kr/nth-hero/support.html#delete-account">https://tonyworks.co.kr/nth-hero/support.html#delete-account</a> 또는 이메일로 요청할 수 있습니다. 결제 기록은 환불·세법 때문에 계정 ID 없이 보관됩니다. 문의(개인정보 보호책임자): <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a></p>
 </div>
 
 <h2 id="ja" lang="ja">13. 日本語の概要</h2>
 <div lang="ja">
-<p>『N番目の英雄』（The Nth Hero）は<strong>オフラインで遊べる</strong>ゲームで、アカウント、アプリ内課金、分析ツール、クラッシュレポートサービスはありません。進行状況（入力した英雄の家系の名前、レベル、アイテム、設定、端末で作成されたランダムなセーブID）は<strong>お使いの端末にのみ</strong>保存され、アプリの削除またはアプリデータの消去ですべて削除されます。<strong>開発者（Tony Works）がアプリから個人情報を受け取ることはありません。</strong>ゲームには、見たいときだけ見る<strong>任意のリワード広告（Google AdMob）</strong>があり、広告の表示と測定のため、アプリに含まれるGoogleの広告SDKが広告ID（iPhoneではトラッキングを許可した場合のみ）、IPアドレス（おおよその位置）、端末・アプリの情報、広告の視聴記録、広告SDKの診断情報をGoogleに直接送信します。これらはGoogle LLC（米国など）に送られ、Googleのプライバシーポリシーに従って処理・保存されます。アプリを通じてデータを受け取る唯一の第三者であるGoogleは、自社のプライバシーポリシーとGoogle広告のデータ保護規約により、本ポリシーと同等以上の保護をデータに与える義務を負います。iPhoneでは広告の前にトラッキングの許可を一度だけ確認し、許可しない場合はパーソナライズされていない広告のみ表示します。欧州経済領域・英国・スイスではGoogleの同意フォームが先に表示され、ゲームの設定 &gt; プライバシーの選択からいつでも変更できます。Androidでは設定 &gt; プライバシー &gt; 広告で広告IDをリセットまたは削除できます。今後、アカウント、クラウドセーブ、ランキング、課金、分析機能を追加する場合は、リリース前に本ポリシーを更新します。お問い合わせ：<a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a></p>
+<p>『N番目の英雄』（The Nth Hero）は<strong>ゲスト</strong>として遊べます。端末ごとに、名前・メールアドレス・電話番号のないランダムなアカウントが作られます。サーバーには、このアカウントの<strong>クラウドセーブ</strong>、<strong>購入記録</strong>（Apple・Googleが伝える取引情報のみ。支払い情報は受け取りません）、<strong>ランキング</strong>（自分で決めた英雄の家系の名前が他のプレイヤーに公開されます）、メールボックスとゲーム内通貨が保存されます（ソウルリージョンのAWS、保存時に暗号化）。Apple・Google連携は任意で、一方向のコードのみ保存します（Googleログインのトークンに含まれる名前・メールアドレスは保存しません）。<strong>アプリ内課金</strong>はすべてApp Store・Google Playが処理し、当方が受け取るのは取引ID・商品・日時・ストアの国のみです。同じアカウントにだけ付与されるよう、アカウントIDの一方向コードをストアに渡します。返金された場合は付与した物を回収します。月間ルッティ袋はストアのアカウントで解約してください（アカウントを削除しても解約されません）。確率型アイテム（ルーン）の確率は、購入前にゲーム内と<a href="odds.html">確率ページ</a>で表示されます。ゲーム統計とクラッシュレポートには<strong>Google Firebase</strong>（名前・アカウントID・広告IDなし、広告やトラッキングには使いません。統計は2か月、クラッシュレポートは90日保存）を使い、設定 &gt; アカウント &gt; ゲームプレイ統計でいつでもオフにできます。欧州経済領域・英国・スイスでは、Googleの同意フォームで同意した後にのみ送信します。任意のリワード広告には<strong>Google AdMob</strong>を使います。iPhoneではトラッキングの許可を確認し、許可しない場合はパーソナライズされていない広告のみ表示します。これらの事業者は、契約またはそれぞれのプライバシー・データ保護の規約により、ゲームを通じて受け取ったデータをこのポリシーと同等以上に保護する義務を負います。ランキングでブロックしたプレイヤーの一覧は端末にのみ保存され、サーバーには送られません。個人情報は販売しません。<strong>アカウント削除</strong>：設定 &gt; アカウント &gt; アカウント削除でDELETEと入力すると7日後に削除され、その間にログインすると取り消されます。ゲームがない場合は<a href="https://tonyworks.co.kr/nth-hero/support.html#delete-account">https://tonyworks.co.kr/nth-hero/support.html#delete-account</a>またはメールで依頼できます。購入記録は返金・税法のためアカウントIDなしで保存されます。お問い合わせ：<a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a></p>
 </div>
 </main>
 </body>

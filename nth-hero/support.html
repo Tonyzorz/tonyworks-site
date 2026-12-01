@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support – The Nth Hero</title>
-<meta name="description" content="Support and frequently asked questions for The Nth Hero: Loot RPG by Tony Works. Contact: tonyzorz@naver.com.">
+<meta name="description" content="Support and frequently asked questions for The Nth Hero: Loot RPG by Tony Works: account, purchases, leaderboards, ads. Contact: tonyzorz@naver.com.">
 <!--
-  Owner: host this one file at https://tonyworks.co.kr/nth-hero/support.html, next to privacy.html and credits.html
-  (Q1021, Q1053, backlog P5-16), then use that address as the App Store Support URL.
-  Self-contained: no scripts, no fonts, no trackers, no external files. Same look as privacy.html. The contact is the
-  Q1053 public address; no other address is used. The Korean and Japanese sections are drafts to review.
-  True for the store build with PurchaseGate and NetGate off and rewarded ads on (build 4, Q1473: offline, no purchases, optional
-  AdMob ads, no account, no leaderboards). Replace this page BEFORE any build that adds purchases, accounts, cloud backup,
-  leaderboards or online mail.
-  The "ads" section is where Settings > Account > Report an ad leads (SettingsRules.ReportAdUrl,
-  App Store 2.5.18; SettingsLinksTests checks the anchor).
+  2.0.0 DRAFT (path B: accounts, cloud save, purchases, the monthly pouch, leaderboards, rewarded ads). NOT LIVE.
+  docs/store/support.html stays the page while the shipped build is offline (path A). When the first online build is submitted,
+  upload THIS file in its place at https://tonyworks.co.kr/nth-hero/support.html (the same address: Settings and the App Store
+  Support URL already use it), together with docs/store/launch/privacy.html as privacy.html. Checklist gap G9.
+  Section anchors the game opens: "ads" (Settings > Account > Report an ad, SettingsRules.ReportAdUrl; SettingsLinksTests and
+  AppStorePathBTests check it). "delete-account" can serve as Play's account deletion URL (the privacy page's DELETION_URL placeholder,
+  owner's choice).
+  Every path named here was checked against the code on 2026-11-29 (Settings > Account rows: Core SettingsRules; Block player:
+  Core BoardBlocks; odds: Core RuneOddsPage). The contact is the Q1053 public address. The Korean and Japanese sections are drafts.
   Spoiler rule (CLAUDE.md rule 7): no hidden place, monster, quest or hint on this page.
 -->
 <style>
@@ -39,36 +39,29 @@
 <main>
 <h1>Support: The Nth Hero</h1>
 <p class="meta">App: The Nth Hero: Loot RPG (Android and iOS, <code>com.tonyworks.nthhero</code>) · Developer: Tony Works · Contact: <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> · Last updated: 29 November 2026</p>
-<nav><a href="#faq">FAQ</a><a href="#ads">Report an ad</a><a href="#ko" lang="ko">한국어</a><a href="#ja" lang="ja">日本語</a><a href="privacy.html">Privacy policy</a><a href="credits.html">Credits</a></nav>
+<nav><a href="#faq">FAQ</a><a href="#purchases">Purchases</a><a href="#delete-account">Delete account</a><a href="#names">Names and blocking</a><a href="#ads">Report an ad</a><a href="#ko" lang="ko">한국어</a><a href="#ja" lang="ja">日本語</a><a href="privacy.html">Privacy policy</a><a href="odds.html">Odds</a><a href="credits.html">Credits</a></nav>
 
 <h2 id="contact">1. Contact us</h2>
-<p class="summary">For help, bug reports or questions, email Tony Works at <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>. English, Korean and Japanese are all fine.</p>
+<p class="summary">For help, bug reports, purchase problems or questions, email Tony Works at <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>. English, Korean and Japanese are all fine.</p>
 <p>To help us find a problem quickly, please include:</p>
 <ul>
 <li>the game version, shown at the bottom of <strong>Settings &gt; General</strong> ("The Nth Hero v…");</li>
-<li>your phone or tablet model and its system version (for example "iPhone 15, iOS 26" or "Galaxy S24, Android 15");</li>
-<li>what you did, what you expected and what happened instead;</li>
-<li>a screenshot or screen recording, if you can.</li>
+<li>your phone model and its system version (for example "iPhone 15, iOS 26" or "Galaxy S24, Android 15");</li>
+<li>what you did, what you expected and what happened instead, and a screenshot if you can;</li>
+<li>for a purchase: the product, the date, and the order number from Apple's or Google's receipt e-mail (never your password or card details).</li>
 </ul>
-<p>We use your email address and message only to answer you (see section 6 of the <a href="privacy.html">privacy policy</a>).</p>
+<p>We use your email address and message only to answer you (see the <a href="privacy.html">privacy policy</a>).</p>
 
 <h2 id="faq">2. Frequently asked questions</h2>
 
-<h3 id="offline">Do I need an internet connection?</h3>
-<p>No. The Nth Hero plays offline, also in airplane mode. The only thing that uses the internet is the optional rewarded ads (Google AdMob): without a connection, no ad is offered and everything else works the same.</p>
+<h3 id="account">Do I need an account?</h3>
+<p>No sign-in is needed. The first time the game connects, it makes a <strong>guest account</strong> for your phone by itself, with no name, e-mail or password. Your game is backed up to it. To keep your game safe if you lose or replace your phone, link it in <strong>Settings &gt; Account &gt; Account link</strong>: <strong>Sign in with Apple</strong> on iPhone, <strong>Google</strong> on Android. Linking is optional; the game asks for no name or e-mail.</p>
 
-<h3 id="purchases">Are there in-app purchases, ads or an account?</h3>
-<p>There are no in-app purchases and no account or sign-in. There are <strong>optional rewarded ads</strong>: you can watch one for a small bonus (for example +5 Stamina or a revive), but you never have to. Everything in the game is reached by playing. How the ads use data: section 3 of the <a href="privacy.html">privacy policy</a>.</p>
+<h3 id="online">Do I need an internet connection?</h3>
+<p>You can play offline; the game saves on your phone as you play. Purchases, the leaderboards, mail, the cloud backup and the optional rewarded ads need a connection, and the game catches up the next time it connects.</p>
 
-<h3 id="save">Where is my progress saved?</h3>
-<p>Only on your own device, in the game's private app storage: one save file and a backup copy of it, which protects against a damaged save. The game saves by itself as you play. The <strong>Saves</strong> screen holds up to five save slots, each with its own line of heroes. We never receive a copy of your save.</p>
-
-<h3 id="delete-app">What happens if I delete the app?</h3>
-<p>Deleting the app, or clearing its data in your device settings, removes every save from the device. We cannot recover a deleted save, because we never have a copy. If your device's own backup is on (iCloud Backup on iPhone and iPad, or Android backup to your Google account), the system may hold a copy of the game's data; restoring it is handled by Apple or Google, not by the game.</p>
-<p>To delete a single save and keep the app, use <strong>Settings &gt; Account &gt; Delete save</strong>.</p>
-
-<h3 id="new-phone">Can I move my progress to a new phone?</h3>
-<p>The game has no account and no cloud save, so it cannot move a save by itself, and there is no transfer code. Moving a game between iPhone and Android is not supported. If you set up a new device of the same kind from a backup of the old one (for example an iPhone restored from iCloud Backup or set up with Quick Start, or an Android phone restored from your Google backup), the game's save may come along, but this depends on your device and its backup settings, and we cannot restore it for you.</p>
+<h3 id="new-phone">How do I move my game to a new phone?</h3>
+<p>On the old phone, link your game (Settings &gt; Account &gt; Account link). On the new phone, open the game and tap <strong>Recover my game</strong> on the title screen, then sign in with the same Apple or Google account. Your game, lutti and purchases come with it. The game tells you first if the new phone already has a game of its own, which would be left behind. Moving between iPhone and Android is not supported (iPhone signs in with Apple, Android with Google).</p>
 
 <h3 id="fell">My hero fell. Did I lose my progress?</h3>
 <p>No. Falling is part of the game. When Stamina runs out, the next hero of your line rises in town and keeps the Hero level, gear and skills. Run levels start fresh with each hero, and fallen heroes rest in the Hall of Heroes.</p>
@@ -76,17 +69,37 @@
 <h3 id="languages">Which languages does the game have?</h3>
 <p>English, Korean (한국어) and Japanese (日本語). Change it in <strong>Settings &gt; General &gt; Language</strong>; the new language is used from the next start.</p>
 
-<h3 id="bug">How do I report a bug?</h3>
-<p>Email <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> with the details listed in section 1. A screenshot of the screen where it happened helps a lot.</p>
+<h2 id="purchases">3. Purchases</h2>
 
-<h3 id="credits">Who made the art, music and font?</h3>
-<p>The game uses pixel art, sound and a font made by other artists and shared under open licences. Every one of them is named on the <a href="credits.html">credits page</a>, and in the game under <strong>Settings &gt; Credits</strong>.</p>
+<h3 id="buying">How are purchases made?</h3>
+<p>Everything sold in the game is bought through Apple's App Store or Google Play, in the game's <strong>Store</strong>. We never see your payment details. Each purchase arrives once, as soon as the store confirms it; if the connection drops, it arrives the next time the game connects.</p>
 
-<h3 id="privacy">Does the game collect my data?</h3>
-<p>We do not: the game sends us nothing. Google AdMob, which serves the optional rewarded ads, collects device and ad data such as the advertising ID and an approximate location from the IP address, with the consent choices your region requires (on iPhone, ads are personalised only if you allow tracking). The full text is in the <a href="privacy.html">privacy policy</a>.</p>
+<h3 id="restore">I bought something and do not see it.</h3>
+<p>Connect to the internet and open the game again. On iPhone you can also tap <strong>Restore purchases</strong> (at the bottom of Store &gt; Lutti, or in Settings &gt; Account). On Android the game checks your Google Play purchases every time it connects. If it still is not there, email us with the order number from the store's receipt.</p>
 
-<h2 id="ads">3. Report an ad</h2>
-<p class="summary">If an ad in the game is offensive, misleading or not suitable for the game's age rating, please tell us: email <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> (or tap <strong>Settings &gt; Account &gt; Report an ad</strong>, which opens this section).</p>
+<h3 id="pouch">How does the Monthly Lutti Pouch work, and how do I cancel it?</h3>
+<p>The Monthly Lutti Pouch is an auto-renewing subscription (1 month). Its price, what it gives, and the renewal and cancel terms are shown under it in Store &gt; Lutti before you buy. It renews automatically until you cancel it at least 24 hours before the end of the period. Cancel or manage it in your store account: on iPhone, <strong>Settings &gt; [your name] &gt; Subscriptions</strong>; on Android, <strong>Google Play &gt; Profile &gt; Payments &amp; subscriptions &gt; Subscriptions</strong>. Deleting the app or the game account does not cancel a subscription.</p>
+
+<h3 id="refunds">Can I get a refund?</h3>
+<p>Refunds are handled by the store you paid: Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>, Google in Google Play's order history. When a purchase is refunded, what it gave is taken back in the game.</p>
+
+<h3 id="odds">Some items are random. Where are the odds?</h3>
+<p>Ember, Moon and Void runes (and the Ember runes in the Starter Pack) roll random lines on gear. Their exact odds are shown before you buy: the <strong>Odds</strong> button on the rune screen, on the Starter Pack's row and in Store &gt; Items, and <strong>Settings &gt; Account &gt; Rune odds</strong>. The same numbers are on our <a href="odds.html">odds page</a>. Where the store country does not allow paid random items (Belgium and Brazil), none is sold: the Starter Pack's runes come as lutti there.</p>
+
+<h2 id="delete-account">4. Delete your account</h2>
+<p class="summary">In the game: <strong>Settings &gt; Account &gt; Delete account</strong>, type DELETE and confirm. If you linked Sign in with Apple, Apple asks you to confirm once more. The account and its data on our server are removed after <strong>7 days</strong>; playing again before then cancels the deletion.</p>
+<p>Without the game (for example you no longer have the phone): email <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> from the address you want the answer at, with your hero line's name and roughly when you last played. What is erased and what is kept (purchase records without your account, for refunds and tax law) is in section 8 of the <a href="privacy.html#delete">privacy policy</a>. Deleting the app does not delete the account, and deleting the account does not cancel a subscription (section 3).</p>
+
+<h2 id="names">5. Leaderboard names, reporting and blocking</h2>
+<p>The leaderboards show the hero line names players choose. Every name passes a word filter, and a name can be changed by us if it is reported. On a leaderboard, tap a row to open that hero's profile:</p>
+<ul>
+<li><strong>Report name</strong> sends the name to us. We review reported names and change an offensive one to "Hero".</li>
+<li><strong>Block player</strong> hides that hero line on every leaderboard on your phone at once. It is kept only on your phone; the player is not told. <strong>Settings &gt; Account &gt; Blocked players</strong> lists the players you blocked, each with <strong>Unblock</strong>.</li>
+</ul>
+<p>To tell us about anything else a player did, email <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> with the name and the board.</p>
+
+<h2 id="ads">6. Report an ad</h2>
+<p class="summary">Ads are optional: one plays only when you tap "Watch an ad" for a reward. If an ad in the game is offensive, misleading or not suitable for the game's age rating, please tell us: email <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> (or tap <strong>Settings &gt; Account &gt; Report an ad</strong>, which opens this section).</p>
 <ul>
 <li>what the ad showed or advertised (a screenshot or the advertiser's name helps most);</li>
 <li>when you saw it (date and roughly the time) and your country;</li>
@@ -94,54 +107,53 @@
 </ul>
 <p>We report it to Google and block that advertiser in the game's ad settings. Inside an ad you can also tap its small info or AdChoices icon to see why it was shown and to give feedback to Google directly.</p>
 
-<h2 id="ko" lang="ko">4. 한국어: 고객 지원</h2>
+<h2 id="more">7. Privacy and credits</h2>
+<p>What the game stores on our server, what Google's statistics, crash reports and ads collect, and your choices are in the <a href="privacy.html">privacy policy</a>. The art, music and font were made by other artists and shared under open licences; every one of them is named on the <a href="credits.html">credits page</a> and in the game under <strong>Settings &gt; Credits</strong>.</p>
+
+<h2 id="ko" lang="ko">8. 한국어: 고객 지원</h2>
 <div lang="ko">
-<p class="summary">N번째 영웅(The Nth Hero)에 관한 문의, 버그 신고, 질문은 Tony Works <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>으로 이메일을 보내 주세요. 한국어, 영어, 일본어 모두 괜찮습니다. 게임 버전(<strong>설정 &gt; 일반</strong> 아래쪽의 "The Nth Hero v…"), 기기 모델과 OS 버전, 어떤 상황에서 무엇이 일어났는지, 가능하면 스크린샷을 함께 보내 주시면 빠르게 확인할 수 있습니다.</p>
-<h3>인터넷 연결이 필요한가요?</h3>
-<p>아니요. 오프라인으로 플레이할 수 있으며 비행기 모드에서도 동작합니다. 인터넷을 쓰는 것은 선택형 보상 광고(Google AdMob)뿐이며, 연결이 없으면 광고가 나오지 않을 뿐 나머지는 똑같이 동작합니다.</p>
-<h3>인앱 결제, 광고, 계정이 있나요?</h3>
-<p>인앱 결제와 계정·로그인은 없습니다. <strong>선택형 보상 광고</strong>가 있어 원할 때 광고를 보고 작은 보너스(예: 스태미나 +5, 부활)를 받을 수 있지만, 꼭 볼 필요는 없습니다. 게임 안의 모든 것은 플레이로 얻습니다. 광고의 데이터 이용은 <a href="privacy.html">개인정보처리방침</a> 3절에 있습니다.</p>
-<h3>진행 상황은 어디에 저장되나요?</h3>
-<p>사용자의 기기에만, 앱 전용 저장 공간에 저장됩니다. 세이브 파일 하나와 손상에 대비한 백업 사본 하나가 있으며, 플레이하는 동안 자동으로 저장됩니다. <strong>세이브</strong> 화면에는 세이브 슬롯이 최대 5개 있고, 슬롯마다 각자의 영웅 가문이 있습니다. 개발자는 세이브 사본을 받지 않습니다.</p>
-<h3>앱을 삭제하면 어떻게 되나요?</h3>
-<p>앱을 삭제하거나 기기 설정에서 앱 데이터를 지우면 기기의 모든 세이브가 삭제되며, 개발자는 사본이 없어 복구할 수 없습니다. 기기의 자체 백업(iCloud 백업, Google 백업)을 켠 경우 시스템이 게임 데이터의 사본을 가지고 있을 수 있으며, 복원은 Apple 또는 Google이 처리합니다. 앱은 그대로 두고 세이브 하나만 지우려면 <strong>설정 &gt; 계정 &gt; 세이브 삭제</strong>를 사용하세요.</p>
-<h3>새 휴대폰으로 진행 상황을 옮길 수 있나요?</h3>
-<p>게임에는 계정과 클라우드 저장이 없어 게임 스스로 세이브를 옮길 수 없고, 이전 코드도 없습니다. iPhone과 Android 사이에서 게임을 옮기는 것은 지원하지 않습니다. 같은 종류의 새 기기를 이전 기기의 백업으로 설정하면(예: iCloud 백업이나 빠른 시작으로 설정한 iPhone, Google 백업으로 복원한 Android) 세이브가 함께 옮겨질 수 있지만, 기기와 백업 설정에 따라 다르며 개발자가 대신 복원해 드릴 수는 없습니다.</p>
-<h3>영웅이 쓰러졌어요. 진행 상황을 잃었나요?</h3>
-<p>아니요. 쓰러지는 것도 게임의 일부입니다. 스태미나가 바닥나면 가문의 다음 영웅이 마을에서 일어나며, 영웅 레벨, 장비, 스킬은 그대로 이어집니다. 런 레벨은 영웅마다 새로 시작하고, 쓰러진 영웅은 영웅의 전당에 남습니다.</p>
-<h3>어떤 언어를 지원하나요?</h3>
-<p>English, 한국어, 日本語를 지원합니다. <strong>설정 &gt; 일반 &gt; 언어</strong>에서 바꿀 수 있으며, 새 언어는 다음 실행부터 적용됩니다.</p>
-<h3>버그는 어떻게 신고하나요?</h3>
-<p>위의 내용을 담아 <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>으로 이메일을 보내 주세요.</p>
-<h3>크레딧과 개인정보처리방침</h3>
-<p>그림, 음악, 글꼴을 만든 분들은 <a href="credits.html">크레딧 페이지</a>와 게임의 <strong>설정 &gt; 크레딧</strong>에 모두 적혀 있습니다. 개발자는 게임에서 개인정보를 받지 않으며, 선택형 보상 광고를 제공하는 Google AdMob이 광고 ID, IP 주소로 추정한 대략적인 위치 등 기기·광고 정보를 수집합니다(iPhone에서는 추적을 허용한 경우에만 맞춤 광고). 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 참고하세요.</p>
+<p class="summary">N번째 영웅(The Nth Hero)에 관한 문의, 버그·결제 문제 신고, 질문은 Tony Works <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>으로 이메일을 보내 주세요. 한국어, 영어, 일본어 모두 괜찮습니다. 게임 버전(<strong>설정 &gt; 일반</strong> 아래쪽의 "The Nth Hero v…"), 기기 모델과 OS 버전, 어떤 상황에서 무엇이 일어났는지를 적어 주세요. 결제 문제라면 상품, 날짜, Apple·Google 영수증 이메일의 주문 번호도 함께 보내 주세요(비밀번호나 카드 정보는 절대 보내지 마세요).</p>
+<h3>계정이 필요한가요?</h3>
+<p>로그인은 필요 없습니다. 처음 연결할 때 게임이 이름·이메일·비밀번호 없는 <strong>게스트 계정</strong>을 스스로 만들고, 게임을 그 계정에 백업합니다. 휴대폰을 잃어버리거나 바꿀 때를 대비하려면 <strong>설정 &gt; 계정 &gt; 계정 연동</strong>에서 iPhone은 <strong>Apple로 로그인</strong>, Android는 <strong>Google</strong>로 연동하세요. 연동은 선택입니다.</p>
+<h3>새 휴대폰으로 옮기려면?</h3>
+<p>이전 휴대폰에서 계정을 연동한 뒤, 새 휴대폰에서 게임을 열고 타이틀 화면의 <strong>내 게임 되찾기</strong>를 눌러 같은 Apple 또는 Google 계정으로 로그인하세요. 게임, 루띠, 구매 내역이 함께 옮겨집니다. 새 휴대폰에 이미 게임이 있으면 남겨지는 내용을 먼저 알려 드립니다. iPhone과 Android 사이의 이동은 지원하지 않습니다.</p>
+<h3>결제와 구매 복원</h3>
+<p>게임의 모든 상품은 <strong>스토어</strong>에서 App Store 또는 Google Play로 구매하며, 개발자는 결제 정보를 받지 않습니다. 구매한 것이 보이지 않으면 인터넷에 연결해 게임을 다시 여세요. iPhone에서는 <strong>구매 복원</strong>(스토어 &gt; 루띠 아래쪽, 또는 설정 &gt; 계정)도 쓸 수 있고, Android는 연결할 때마다 Google Play 구매를 확인합니다. 환불은 결제한 스토어(Apple <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>, Google Play 주문 내역)에서 처리되며, 환불된 구매로 받은 것은 게임에서 회수됩니다.</p>
+<h3>월간 루띠 주머니 해지</h3>
+<p>월간 루띠 주머니는 1개월 자동 갱신 구독입니다. 가격, 혜택, 갱신·해지 조건은 구매 전 스토어 &gt; 루띠의 상품 아래에 나옵니다. 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신됩니다. 해지는 iPhone의 <strong>설정 &gt; [이름] &gt; 구독</strong>, Android의 <strong>Google Play &gt; 프로필 &gt; 결제 및 정기 결제 &gt; 정기 결제</strong>에서 할 수 있습니다. 앱이나 게임 계정을 삭제해도 구독은 해지되지 않습니다.</p>
+<h3>확률은 어디에서 보나요?</h3>
+<p>엠버·문·보이드 룬(스타터 팩의 엠버 룬 포함)은 장비에 무작위 옵션을 굴립니다. 정확한 확률은 구매 전에 룬 화면, 스타터 팩 줄, 스토어 &gt; 아이템의 <strong>확률</strong> 버튼과 <strong>설정 &gt; 계정 &gt; 룬 확률</strong>, 그리고 <a href="odds.html">확률 페이지</a>에서 볼 수 있습니다. 벨기에와 브라질 스토어에서는 유료 무작위 아이템을 팔지 않으며, 스타터 팩의 룬은 루띠로 지급됩니다.</p>
+<h3 id="ko-delete-account">계정 삭제</h3>
+<p><strong>설정 &gt; 계정 &gt; 계정 삭제</strong>에서 DELETE를 입력하고 확인하세요. Apple로 로그인을 연동했다면 Apple이 한 번 더 확인합니다. 계정과 서버의 데이터는 <strong>7일</strong> 뒤 삭제되며, 그 전에 다시 플레이하면 취소됩니다. 게임이 없다면 가문 이름과 마지막으로 플레이한 대략의 시기를 적어 <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>으로 보내 주세요. 자세한 내용은 <a href="privacy.html#delete">개인정보처리방침</a>에 있습니다.</p>
+<h3 id="ko-names">랭킹 이름 신고와 차단</h3>
+<p>랭킹에는 플레이어가 정한 영웅 가문 이름이 나오며, 모든 이름은 단어 필터를 거칩니다. 랭킹의 줄을 누르면 프로필이 열립니다. <strong>이름 신고</strong>는 이름을 운영팀에 보내며, 확인 후 불쾌한 이름은 "Hero"로 바뀝니다. <strong>플레이어 차단</strong>은 그 영웅 가문을 이 기기의 모든 랭킹에서 바로 숨깁니다(기기에만 저장되며 상대에게 알리지 않습니다). <strong>설정 &gt; 계정 &gt; 차단한 플레이어</strong>에서 <strong>차단 해제</strong>할 수 있습니다.</p>
 <h3 id="ko-ads">광고 신고</h3>
-<p>게임 속 광고가 불쾌하거나, 오해를 부르거나, 게임의 연령 등급에 맞지 않으면 <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>으로 알려 주세요(<strong>설정 &gt; 계정 &gt; 광고 신고</strong>를 누르면 이 페이지가 열립니다). 광고 내용이나 광고주(스크린샷이 가장 좋습니다), 본 날짜와 대략의 시간, 국가, 게임의 어느 순간(스태미나, 부활, 여정)에 나왔는지를 적어 주시면 Google에 신고하고 해당 광고주를 차단합니다. 광고 안의 정보(AdChoices) 아이콘으로 광고가 표시된 이유를 보고 Google에 직접 의견을 보낼 수도 있습니다.</p>
+<p>광고는 보상을 위해 "광고 보기"를 누를 때만 나옵니다. 게임 속 광고가 불쾌하거나, 오해를 부르거나, 게임의 연령 등급에 맞지 않으면 <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>으로 알려 주세요(<strong>설정 &gt; 계정 &gt; 광고 신고</strong>를 누르면 이 페이지가 열립니다). 광고 내용이나 광고주(스크린샷이 가장 좋습니다), 본 날짜와 대략의 시간, 국가, 게임의 어느 순간(스태미나, 부활, 여정)에 나왔는지를 적어 주시면 Google에 신고하고 해당 광고주를 차단합니다.</p>
+<h3>개인정보와 크레딧</h3>
+<p>서버에 저장되는 것과 Google의 통계·오류 보고·광고가 수집하는 것은 <a href="privacy.html">개인정보처리방침</a>에, 그림·음악·글꼴을 만든 분들은 <a href="credits.html">크레딧 페이지</a>와 게임의 <strong>설정 &gt; 크레딧</strong>에 있습니다.</p>
 </div>
 
-<h2 id="ja" lang="ja">5. 日本語：サポート</h2>
+<h2 id="ja" lang="ja">9. 日本語：サポート</h2>
 <div lang="ja">
-<p class="summary">『N番目の英雄』（The Nth Hero）についてのお問い合わせ、不具合の報告、ご質問は、Tony Works <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> までメールでお送りください。日本語、英語、韓国語のどれでも大丈夫です。ゲームのバージョン（<strong>設定 &gt; 一般</strong> の下にある「The Nth Hero v…」）、端末の機種とOSのバージョン、何をして何が起きたか、できればスクリーンショットを添えていただくと、早く確認できます。</p>
-<h3>インターネット接続は必要ですか？</h3>
-<p>いいえ。オフラインで遊べて、機内モードでも動きます。インターネットを使うのは任意のリワード広告（Google AdMob）だけで、接続がなければ広告が出ないだけで、ほかは同じように動きます。</p>
-<h3>アプリ内課金、広告、アカウントはありますか？</h3>
-<p>アプリ内課金とアカウント・ログインはありません。<strong>任意のリワード広告</strong>があり、見たいときに広告を見て小さなボーナス（例：スタミナ+5、復活）をもらえますが、見なくてもかまいません。ゲーム内のものはすべて遊んで手に入ります。広告のデータの扱いは<a href="privacy.html">プライバシーポリシー</a>の3をご覧ください。</p>
-<h3>進行状況はどこに保存されますか？</h3>
-<p>お使いの端末のアプリ専用の保存領域にのみ保存されます。セーブファイルが1つと、破損に備えたバックアップが1つあり、遊んでいる間に自動で保存されます。<strong>セーブ</strong>画面にはセーブ枠が最大5つあり、枠ごとに別の英雄の家系があります。開発者がセーブのコピーを受け取ることはありません。</p>
-<h3>アプリを削除するとどうなりますか？</h3>
-<p>アプリを削除するか、端末の設定でアプリデータを消去すると、端末内のすべてのセーブが削除されます。開発者はコピーを持っていないため、復元できません。端末のバックアップ（iCloudバックアップ、Googleバックアップ）を有効にしている場合、システムがゲームのデータのコピーを持っていることがあり、その復元はAppleまたはGoogleが扱います。アプリを残してセーブを1つだけ消すには、<strong>設定 &gt; アカウント &gt; セーブ削除</strong>を使ってください。</p>
-<h3>新しいスマートフォンに進行状況を移せますか？</h3>
-<p>ゲームにはアカウントもクラウドセーブもないため、ゲーム自体でセーブを移すことはできず、引き継ぎコードもありません。iPhoneとAndroidの間でゲームを移すことには対応していません。同じ種類の新しい端末を古い端末のバックアップから設定した場合（例：iCloudバックアップやクイックスタートで設定したiPhone、Googleバックアップから復元したAndroid）、セーブも一緒に移ることがありますが、端末やバックアップの設定によって異なり、開発者が代わりに復元することはできません。</p>
-<h3>英雄が倒れました。進行状況は失われましたか？</h3>
-<p>いいえ。倒れることもゲームの一部です。スタミナが尽きると、家系の次の英雄が町で立ち上がり、英雄Lv、装備、スキルは引き継がれます。ランLvは英雄ごとに最初からで、倒れた英雄は英雄の殿堂に残ります。</p>
-<h3>どの言語に対応していますか？</h3>
-<p>English、한국어、日本語に対応しています。<strong>設定 &gt; 一般 &gt; 言語</strong>で変更でき、新しい言語は次回の起動から使われます。</p>
-<h3>不具合はどう報告すればいいですか？</h3>
-<p>上の内容を添えて <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> までメールでお送りください。</p>
-<h3>クレジットとプライバシーポリシー</h3>
-<p>絵、音楽、フォントを作った方々は、<a href="credits.html">クレジットページ</a>とゲームの<strong>設定 &gt; クレジット</strong>にすべて載っています。開発者がゲームから個人情報を受け取ることはありません。任意のリワード広告を配信するGoogle AdMobが、広告ID、IPアドレスから推定したおおよその位置などの端末・広告の情報を収集します（iPhoneではトラッキングを許可した場合のみパーソナライズ広告）。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<p class="summary">『N番目の英雄』（The Nth Hero）についてのお問い合わせ、不具合・購入の問題の報告、ご質問は、Tony Works <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> までメールでお送りください。日本語、英語、韓国語のどれでも大丈夫です。ゲームのバージョン（<strong>設定 &gt; 一般</strong> の下にある「The Nth Hero v…」）、端末の機種とOSのバージョン、何をして何が起きたかを添えてください。購入の問題なら、商品、日付、Apple・Googleの領収メールの注文番号もお送りください（パスワードやカード情報は絶対に送らないでください）。</p>
+<h3>アカウントは必要ですか？</h3>
+<p>サインインは必要ありません。最初に接続したとき、ゲームが名前・メールアドレス・パスワードのない<strong>ゲストアカウント</strong>を自動で作り、ゲームをバックアップします。端末をなくしたり買い替えたりしたときのために、<strong>設定 &gt; アカウント &gt; アカウント連携</strong>で、iPhoneは<strong>Appleでサインイン</strong>、Androidは<strong>Google</strong>と連携してください。連携は任意です。</p>
+<h3>新しいスマートフォンに移すには？</h3>
+<p>古い端末でアカウントを連携してから、新しい端末でゲームを開き、タイトル画面の<strong>ゲームを復元</strong>を押して同じAppleまたはGoogleのアカウントでサインインしてください。ゲーム、ルッティ、購入が引き継がれます。新しい端末にすでにゲームがある場合は、残されるものを先にお知らせします。iPhoneとAndroidの間の移動には対応していません。</p>
+<h3>購入と購入の復元</h3>
+<p>ゲーム内の商品はすべて<strong>ストア</strong>からApp StoreまたはGoogle Playで購入し、開発者が支払い情報を受け取ることはありません。購入したものが見当たらない場合は、インターネットに接続してゲームを開き直してください。iPhoneでは<strong>購入の復元</strong>（ストア &gt; ルッティの下、または設定 &gt; アカウント）も使えます。AndroidはGoogle Playの購入を接続のたびに確認します。返金は支払ったストア（Apple <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>、Google Playの注文履歴）が扱い、返金された購入で得たものはゲームから取り消されます。</p>
+<h3>月間ルッティ袋の解約</h3>
+<p>月間ルッティ袋は1か月の自動更新サブスクリプションです。価格、内容、更新・解約の条件は、購入前にストア &gt; ルッティの商品の下に表示されます。期間終了の24時間前までに解約しない限り自動で更新されます。解約はiPhoneの<strong>設定 &gt; [名前] &gt; サブスクリプション</strong>、Androidの<strong>Google Play &gt; プロフィール &gt; お支払いと定期購入 &gt; 定期購入</strong>から行えます。アプリやゲームのアカウントを削除しても、サブスクリプションは解約されません。</p>
+<h3>確率はどこで見られますか？</h3>
+<p>エンバー・ムーン・ヴォイドのルーン（スターターパックのエンバールーンを含む）は、装備にランダムな効果を付けます。正確な確率は購入前に、ルーン画面、スターターパックの行、ストア &gt; アイテムの<strong>確率</strong>ボタン、<strong>設定 &gt; アカウント &gt; ルーンの確率</strong>、そして<a href="odds.html">確率のページ</a>で確認できます。ベルギーとブラジルのストアでは有料のランダムアイテムは販売せず、スターターパックのルーンはルッティで受け取ります。</p>
+<h3 id="ja-delete-account">アカウント削除</h3>
+<p><strong>設定 &gt; アカウント &gt; アカウントを削除</strong>でDELETEと入力して確定してください。Appleでサインインを連携している場合は、Appleがもう一度確認します。アカウントとサーバーのデータは<strong>7日後</strong>に削除され、それまでに遊ぶと取り消されます。ゲームがない場合は、家系の名前と最後に遊んだおおよその時期を添えて <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> までお送りください。詳しくは<a href="privacy.html#delete">プライバシーポリシー</a>をご覧ください。</p>
+<h3 id="ja-names">ランキングの名前の通報とブロック</h3>
+<p>ランキングにはプレイヤーが決めた英雄の家系の名前が表示され、すべての名前は単語フィルターを通ります。ランキングの行を押すとプロフィールが開きます。<strong>名前を通報</strong>は名前を運営に送り、確認のうえ不適切な名前は「Hero」に変わります。<strong>プレイヤーをブロック</strong>は、その英雄の家系をこの端末のすべてのランキングですぐに非表示にします（端末にのみ保存され、相手には知らされません）。<strong>設定 &gt; アカウント &gt; ブロック中のプレイヤー</strong>から<strong>ブロック解除</strong>できます。</p>
 <h3 id="ja-ads">広告の報告</h3>
-<p>ゲーム内の広告が不快なもの、誤解を招くもの、ゲームの年齢区分に合わないものだった場合は、<a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> までお知らせください（<strong>設定 &gt; アカウント &gt; 広告を報告</strong>でこのページが開きます）。広告の内容や広告主（スクリーンショットが一番助かります）、見た日付とおおよその時刻、国、ゲームのどの場面（スタミナ、復活、旅）で流れたかを添えていただければ、Googleに報告し、その広告主をブロックします。広告内の情報（AdChoices）アイコンから、表示された理由を確認し、Googleに直接フィードバックすることもできます。</p>
+<p>広告は、報酬のために「広告を見る」を押したときだけ流れます。ゲーム内の広告が不快なもの、誤解を招くもの、ゲームの年齢区分に合わないものだった場合は、<a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> までお知らせください（<strong>設定 &gt; アカウント &gt; 広告を報告</strong>でこのページが開きます）。広告の内容や広告主（スクリーンショットが一番助かります）、見た日付とおおよその時刻、国、ゲームのどの場面（スタミナ、復活、旅）で流れたかを添えていただければ、Googleに報告し、その広告主をブロックします。</p>
+<h3>プライバシーとクレジット</h3>
+<p>サーバーに保存されるものや、Googleの統計・クラッシュレポート・広告が収集するものは<a href="privacy.html">プライバシーポリシー</a>に、絵・音楽・フォントを作った方々は<a href="credits.html">クレジットページ</a>とゲームの<strong>設定 &gt; クレジット</strong>に載っています。</p>
 </div>
 </main>
 </body>

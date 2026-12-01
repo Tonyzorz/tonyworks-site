@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Nth Hero 룬 확률 / ルーンの確率 / Rune odds</title>
+<style>body{font-family:system-ui,sans-serif;margin:16px;max-width:1000px;color:#222;background:#fff}table{border-collapse:collapse;margin:12px 0}
+th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;font-size:14px}small{color:#666}nav a{margin-right:12px}</style></head><body>
+<h1>The Nth Hero 룬 확률 / <span lang="ja">ルーンの確率</span> / Rune odds</h1>
+<p><b>확률 변경일 / <span lang="ja">確率の変更日</span> / Odds changed on: 2026-12-01</b> <small>(runes-v1, SHA-256 e646763018cf3941e90daf1086245f5bf01c64e3bd6a23e18f8af92ec8cb720d)</small></p>
+<p>게임이 실제로 쓰는 확률 그대로예요 / <span lang="ja">ゲームが使う正確な確率です。</span> / These are the exact odds the game rolls with.</p>
+<nav><a href="#crude">조잡한 룬 / <span lang="ja">粗いルーン</span> (Crude)</a><a href="#ember">엠버 룬 / <span lang="ja">残り火のルーン</span> (Ember)</a><a href="#moon">문 룬 / <span lang="ja">ムーンルーン</span> (Moon)</a><a href="#void">보이드 룬 / <span lang="ja">ヴォイドルーン</span> (Void)</a><a href="#lines">부위별 줄 / <span lang="ja">部位別の行</span> / Lines</a></nav>
+<section id="crude">
+<h2>조잡한 룬 / <span lang="ja">粗いルーン</span> / Crude rune *</h2>
+<p>주 줄의 종류를 다시 뽑아요: 아래 표의 부위별 행 / <span lang="ja">メインの行の種類を振り直します：下の表の、そのアイテムの部位の行</span> / rerolls the main lines: the row of the item's slot below.</p>
+<table><tr><th>등급 상승 / <span lang="ja">等級アップ</span> / Grade-up</th><th>1회 확률 / <span lang="ja">1回ごとの確率</span> / Chance a use</th><th>천장 / <span lang="ja">天井</span> / Pity</th><th>평균 사용 횟수 / <span lang="ja">平均使用回数</span> / Expected uses</th></tr>
+<tr><th>레어 → 에픽<br><span lang="ja">レア → エピック</span><br><small>Rare → Epic</small></th><td>5.0000%</td><td>30회째 확정<br><span lang="ja">30回目で確定</span><br><small>sure on use 30</small></td><td>약 16회<br><span lang="ja">約16回</span><br><small>about 16</small></td></tr>
+<tr><th>에픽 → 유니크<br><span lang="ja">エピック → ユニーク</span><br><small>Epic → Unique</small></th><td>1.0000%</td><td>120회째 확정<br><span lang="ja">120回目で確定</span><br><small>sure on use 120</small></td><td>약 70회<br><span lang="ja">約70回</span><br><small>about 70</small></td></tr>
+<tr><th>유니크 → 전설<br><span lang="ja">ユニーク → レジェンダリー</span><br><small>Unique → Legendary</small></th><td>0.2000%</td><td>500회째 확정<br><span lang="ja">500回目で確定</span><br><small>sure on use 500</small></td><td>약 316회<br><span lang="ja">約316回</span><br><small>about 316</small></td></tr></table>
+<p><small>레어 → 전설 평균 약 402회 / <span lang="ja">レアからレジェンダリーまで平均約402回（天井込み）</span> / Rare to Legendary: about 402 uses on average (with the pity).</small></p>
+</section>
+<section id="ember">
+<h2>엠버 룬 / <span lang="ja">残り火のルーン</span> / Ember rune</h2>
+<p>주 줄의 종류를 다시 뽑아요: 아래 표의 부위별 행 / <span lang="ja">メインの行の種類を振り直します：下の表の、そのアイテムの部位の行</span> / rerolls the main lines: the row of the item's slot below.</p>
+<p>스타터 팩의 엠버 룬도 이 확률 그대로예요 / <span lang="ja">スターターパックの残り火のルーンもこの確率です</span> / the Starter Pack's Ember runes roll with these odds.</p>
+<p>엠버 룬 x11: 룬 11개 하나하나가 이 확률 그대로예요. / <span lang="ja">残り火のルーン x11：11個のルーンが1個ずつこの確率です。</span> / Ember Rune x11: each of its 11 runes rolls with these odds.</p>
+<table><tr><th>등급 상승 / <span lang="ja">等級アップ</span> / Grade-up</th><th>1회 확률 / <span lang="ja">1回ごとの確率</span> / Chance a use</th><th>천장 / <span lang="ja">天井</span> / Pity</th><th>평균 사용 횟수 / <span lang="ja">平均使用回数</span> / Expected uses</th></tr>
+<tr><th>레어 → 에픽<br><span lang="ja">レア → エピック</span><br><small>Rare → Epic</small></th><td>10.0000%</td><td>40회째 확정<br><span lang="ja">40回目で確定</span><br><small>sure on use 40</small></td><td>약 10회<br><span lang="ja">約10回</span><br><small>about 10</small></td></tr>
+<tr><th>에픽 → 유니크<br><span lang="ja">エピック → ユニーク</span><br><small>Epic → Unique</small></th><td>3.0000%</td><td>100회째 확정<br><span lang="ja">100回目で確定</span><br><small>sure on use 100</small></td><td>약 32회<br><span lang="ja">約32回</span><br><small>about 32</small></td></tr>
+<tr><th>유니크 → 전설<br><span lang="ja">ユニーク → レジェンダリー</span><br><small>Unique → Legendary</small></th><td>0.8000%</td><td>200회째 확정<br><span lang="ja">200回目で確定</span><br><small>sure on use 200</small></td><td>약 100회<br><span lang="ja">約100回</span><br><small>about 100</small></td></tr></table>
+<p><small>레어 → 전설 평균 약 142회 / <span lang="ja">レアからレジェンダリーまで平均約142回（天井込み）</span> / Rare to Legendary: about 142 uses on average (with the pity).</small></p>
+</section>
+<section id="moon">
+<h2>문 룬 / <span lang="ja">ムーンルーン</span> / Moon rune</h2>
+<p>추가 줄의 종류를 다시 뽑아요: 아래 표의 Extra 행 / <span lang="ja">追加行の種類を振り直します：下の表の「追加」の行</span> / rerolls the Extra lines: the Extra row below.</p>
+<p>문 룬 x11: 룬 11개 하나하나가 이 확률 그대로예요. / <span lang="ja">ムーンルーン x11：11個のルーンが1個ずつこの確率です。</span> / Moon Rune x11: each of its 11 runes rolls with these odds.</p>
+<table><tr><th>등급 상승 / <span lang="ja">等級アップ</span> / Grade-up</th><th>1회 확률 / <span lang="ja">1回ごとの確率</span> / Chance a use</th><th>천장 / <span lang="ja">天井</span> / Pity</th><th>평균 사용 횟수 / <span lang="ja">平均使用回数</span> / Expected uses</th></tr>
+<tr><th>레어 → 에픽<br><span lang="ja">レア → エピック</span><br><small>Rare → Epic</small></th><td>10.0000%</td><td>40회째 확정<br><span lang="ja">40回目で確定</span><br><small>sure on use 40</small></td><td>약 10회<br><span lang="ja">約10回</span><br><small>about 10</small></td></tr>
+<tr><th>에픽 → 유니크<br><span lang="ja">エピック → ユニーク</span><br><small>Epic → Unique</small></th><td>3.0000%</td><td>100회째 확정<br><span lang="ja">100回目で確定</span><br><small>sure on use 100</small></td><td>약 32회<br><span lang="ja">約32回</span><br><small>about 32</small></td></tr>
+<tr><th>유니크 → 전설<br><span lang="ja">ユニーク → レジェンダリー</span><br><small>Unique → Legendary</small></th><td>0.8000%</td><td>200회째 확정<br><span lang="ja">200回目で確定</span><br><small>sure on use 200</small></td><td>약 100회<br><span lang="ja">約100回</span><br><small>about 100</small></td></tr></table>
+<p><small>레어 → 전설 평균 약 142회 / <span lang="ja">レアからレジェンダリーまで平均約142回（天井込み）</span> / Rare to Legendary: about 142 uses on average (with the pity).</small></p>
+</section>
+<section id="void">
+<h2>보이드 룬 / <span lang="ja">ヴォイドルーン</span> / Void rune</h2>
+<p>주 줄의 종류를 다시 뽑아요: 아래 표의 부위별 행 / <span lang="ja">メインの行の種類を振り直します：下の表の、そのアイテムの部位の行</span> / rerolls the main lines: the row of the item's slot below.</p>
+<p>보이드 룬 x11: 룬 11개 하나하나가 이 확률 그대로예요. / <span lang="ja">ヴォイドルーン x11：11個のルーンが1個ずつこの確率です。</span> / Void Rune x11: each of its 11 runes rolls with these odds.</p>
+<table><tr><th>등급 상승 / <span lang="ja">等級アップ</span> / Grade-up</th><th>1회 확률 / <span lang="ja">1回ごとの確率</span> / Chance a use</th><th>천장 / <span lang="ja">天井</span> / Pity</th><th>평균 사용 횟수 / <span lang="ja">平均使用回数</span> / Expected uses</th></tr>
+<tr><th>레어 → 에픽<br><span lang="ja">レア → エピック</span><br><small>Rare → Epic</small></th><td>15.0000%</td><td>천장 없음<br><span lang="ja">天井なし</span><br><small>no pity</small></td><td>약 7회<br><span lang="ja">約7回</span><br><small>about 7</small></td></tr>
+<tr><th>에픽 → 유니크<br><span lang="ja">エピック → ユニーク</span><br><small>Epic → Unique</small></th><td>4.0000%</td><td>천장 없음<br><span lang="ja">天井なし</span><br><small>no pity</small></td><td>약 25회<br><span lang="ja">約25回</span><br><small>about 25</small></td></tr>
+<tr><th>유니크 → 전설<br><span lang="ja">ユニーク → レジェンダリー</span><br><small>Unique → Legendary</small></th><td>1.2000%</td><td>천장 없음<br><span lang="ja">天井なし</span><br><small>no pity</small></td><td>약 83회<br><span lang="ja">約83回</span><br><small>about 83</small></td></tr></table>
+<p><small>레어 → 전설 평균 약 115회 / <span lang="ja">レアからレジェンダリーまで平均約115回（天井込み）</span> / Rare to Legendary: about 115 uses on average (with the pity).</small></p>
+</section>
+<p><small>* 조잡한 룬: 게임 안에서 무료로 얻는 룬 (판매하지 않음) / <span lang="ja">粗いルーン：ゲーム内で無料で手に入るルーン（販売しません）</span> / free in play, never sold.
+유료 룬은 벨기에와 브라질에서 판매하지 않아요. / <span lang="ja">有料ルーンはベルギーとブラジルでは販売しません。</span> / Paid runes are not sold in Belgium or Brazil.
+천장: 표시된 횟수째 사용에서 반드시 등급이 오릅니다 / <span lang="ja">天井：表示された回数目の使用で必ず等級が上がります</span> / pity: the step is sure on that use.
+2·3번째 줄은 25.0000% 확률로 세트 등급, 그 외에는 한 등급 아래 / <span lang="ja">2・3行目は25.0000%の確率でセットの等級、それ以外は1つ下の等級</span> / lines 2 and 3: the set's grade 25.0000%, else one grade lower.
+이미 붙은 종류는 다음 줄에서 원래 확률의 50.0000% / <span lang="ja">すでに付いている種類は、次の行では元の確率の50.0000%</span> / a type already on the item is 50.0000% as likely for the next line.
+요구 레벨 25 미만 장비는 에픽까지 / <span lang="ja">必要Lv 25未満の装備はエピックまで</span> / gear under Req Lv 25 tops out at Epic.</small></p>
+<section id="lines">
+<h2>부위별 줄 종류 확률 / <span lang="ja">部位別・等級別の行の種類の確率</span> / Line chances by slot and grade</h2>
+<table><tr><th>부위 / <span lang="ja">部位</span> / Slot</th><th>레어<br><span lang="ja">レア</span><br><small>Rare</small></th><th>에픽<br><span lang="ja">エピック</span><br><small>Epic</small></th><th>유니크<br><span lang="ja">ユニーク</span><br><small>Unique</small></th><th>전설<br><span lang="ja">レジェンダリー</span><br><small>Legendary</small></th></tr>
+<tr><th>무기<br><span lang="ja">武器</span><br><small>Weapon</small></th><td>Damage 85.7143%<br>SkillChance 14.2857%</td><td>Damage 66.6667%<br>BossDamage 11.1111%<br>IgnoreDef 11.1111%<br>SkillChance 11.1111%</td><td>Damage 66.6667%<br>BossDamage 11.1111%<br>IgnoreDef 11.1111%<br>SkillChance 11.1111%</td><td>Damage 66.6667%<br>BossDamage 11.1111%<br>IgnoreDef 11.1111%<br>SkillChance 11.1111%</td></tr>
+<tr><th>가드<br><span lang="ja">ガード</span><br><small>Secondary</small></th><td>MaxHp 50.0000%<br>Def 50.0000%</td><td>MaxHp 25.0000%<br>Def 25.0000%<br>LifeSteal 12.5000%<br>DamageTaken 37.5000%</td><td>MaxHp 25.0000%<br>Def 25.0000%<br>LifeSteal 12.5000%<br>DamageTaken 37.5000%</td><td>MaxHp 25.0000%<br>Def 25.0000%<br>LifeSteal 12.5000%<br>DamageTaken 37.5000%</td></tr>
+<tr><th>투구<br><span lang="ja">兜</span><br><small>Helmet</small></th><td>MaxHp 22.2222%<br>Def 22.2222%<br>Damage 22.2222%<br>SkillChance 33.3333%</td><td>MaxHp 18.1818%<br>Def 18.1818%<br>Damage 18.1818%<br>SkillChance 27.2727%<br>LifeSteal 9.0909%<br>DamageTaken 9.0909%</td><td>MaxHp 18.1818%<br>Def 18.1818%<br>Damage 18.1818%<br>SkillChance 27.2727%<br>LifeSteal 9.0909%<br>DamageTaken 9.0909%</td><td>MaxHp 18.1818%<br>Def 18.1818%<br>Damage 18.1818%<br>SkillChance 27.2727%<br>LifeSteal 9.0909%<br>DamageTaken 9.0909%</td></tr>
+<tr><th>갑옷<br><span lang="ja">鎧</span><br><small>Armor</small></th><td>MaxHp 50.0000%<br>Def 50.0000%</td><td>MaxHp 25.0000%<br>Def 25.0000%<br>LifeSteal 12.5000%<br>DamageTaken 37.5000%</td><td>MaxHp 25.0000%<br>Def 25.0000%<br>LifeSteal 12.5000%<br>DamageTaken 37.5000%</td><td>MaxHp 25.0000%<br>Def 25.0000%<br>LifeSteal 12.5000%<br>DamageTaken 37.5000%</td></tr>
+<tr><th>장갑<br><span lang="ja">手袋</span><br><small>Gloves</small></th><td>Damage 77.7778%<br>Evasion 11.1111%<br>Crit 11.1111%</td><td>Damage 63.6364%<br>Evasion 9.0909%<br>IgnoreDef 9.0909%<br>Crit 9.0909%<br>LifeSteal 9.0909%</td><td>Damage 58.3333%<br>Evasion 8.3333%<br>IgnoreDef 8.3333%<br>CritDamage 8.3333%<br>Crit 8.3333%<br>LifeSteal 8.3333%</td><td>Damage 58.3333%<br>Evasion 8.3333%<br>IgnoreDef 8.3333%<br>CritDamage 8.3333%<br>Crit 8.3333%<br>LifeSteal 8.3333%</td></tr>
+<tr><th>신발<br><span lang="ja">靴</span><br><small>Shoes</small></th><td>MaxHp 28.5714%<br>Def 28.5714%<br>Evasion 28.5714%<br>Damage 14.2857%</td><td>MaxHp 28.5714%<br>Def 28.5714%<br>Evasion 28.5714%<br>Damage 14.2857%</td><td>MaxHp 28.5714%<br>Def 28.5714%<br>Evasion 28.5714%<br>Damage 14.2857%</td><td>MaxHp 28.5714%<br>Def 28.5714%<br>Evasion 28.5714%<br>Damage 14.2857%</td></tr>
+<tr><th>벨트<br><span lang="ja">ベルト</span><br><small>Belt</small></th><td>MaxHp 50.0000%<br>Def 50.0000%</td><td>MaxHp 25.0000%<br>Def 25.0000%<br>LifeSteal 12.5000%<br>DamageTaken 37.5000%</td><td>MaxHp 25.0000%<br>Def 25.0000%<br>LifeSteal 12.5000%<br>DamageTaken 37.5000%</td><td>MaxHp 25.0000%<br>Def 25.0000%<br>LifeSteal 12.5000%<br>DamageTaken 37.5000%</td></tr>
+<tr><th>망토<br><span lang="ja">マント</span><br><small>Cape</small></th><td>MaxHp 28.5714%<br>Def 28.5714%<br>Evasion 28.5714%<br>Damage 14.2857%</td><td>MaxHp 22.2222%<br>Def 22.2222%<br>Evasion 22.2222%<br>Damage 11.1111%<br>DamageTaken 22.2222%</td><td>MaxHp 22.2222%<br>Def 22.2222%<br>Evasion 22.2222%<br>Damage 11.1111%<br>DamageTaken 22.2222%</td><td>MaxHp 22.2222%<br>Def 22.2222%<br>Evasion 22.2222%<br>Damage 11.1111%<br>DamageTaken 22.2222%</td></tr>
+<tr><th>목걸이<br><span lang="ja">首飾り</span><br><small>Necklace</small></th><td>Damage 60.0000%<br>Crit 20.0000%<br>SkillChance 10.0000%<br>MaxHp 10.0000%</td><td>Damage 46.1538%<br>Crit 15.3846%<br>SkillChance 7.6923%<br>LifeSteal 7.6923%<br>MaxHp 7.6923%<br>DropChance 7.6923%<br>Stones 7.6923%</td><td>Damage 46.1538%<br>Crit 15.3846%<br>SkillChance 7.6923%<br>LifeSteal 7.6923%<br>MaxHp 7.6923%<br>DropChance 7.6923%<br>Stones 7.6923%</td><td>Damage 46.1538%<br>Crit 15.3846%<br>SkillChance 7.6923%<br>LifeSteal 7.6923%<br>MaxHp 7.6923%<br>DropChance 7.6923%<br>Stones 7.6923%</td></tr>
+<tr><th>귀걸이<br><span lang="ja">耳飾り</span><br><small>Earrings</small></th><td>Damage 42.8571%<br>Crit 28.5714%<br>SkillChance 28.5714%</td><td>Damage 33.3333%<br>Crit 22.2222%<br>SkillChance 22.2222%<br>DropChance 11.1111%<br>Stones 11.1111%</td><td>Damage 33.3333%<br>Crit 22.2222%<br>SkillChance 22.2222%<br>DropChance 11.1111%<br>Stones 11.1111%</td><td>Damage 33.3333%<br>Crit 22.2222%<br>SkillChance 22.2222%<br>DropChance 11.1111%<br>Stones 11.1111%</td></tr>
+<tr><th>반지<br><span lang="ja">指輪</span><br><small>Ring</small></th><td>Damage 66.6667%<br>Crit 22.2222%<br>MaxHp 11.1111%</td><td>Damage 50.0000%<br>Crit 16.6667%<br>MaxHp 8.3333%<br>LifeSteal 8.3333%<br>DropChance 8.3333%<br>Stones 8.3333%</td><td>Damage 50.0000%<br>Crit 16.6667%<br>MaxHp 8.3333%<br>LifeSteal 8.3333%<br>DropChance 8.3333%<br>Stones 8.3333%</td><td>Damage 50.0000%<br>Crit 16.6667%<br>MaxHp 8.3333%<br>LifeSteal 8.3333%<br>DropChance 8.3333%<br>Stones 8.3333%</td></tr>
+<tr><th>추가<br><span lang="ja">追加</span><br><small>Extra</small></th><td>-</td><td>DropChance 50.0000%<br>Stones 50.0000%</td><td>DropChance 50.0000%<br>Stones 50.0000%</td><td>DropChance 50.0000%<br>Stones 50.0000%</td></tr></table>
+<h3>줄 종류 / <span lang="ja">行の種類</span> / Line types</h3>
+<table><tr><th></th><th>한국어</th><th><span lang="ja">日本語</span></th><th>English</th></tr>
+<tr><th>Damage</th><td>피해</td><td><span lang="ja">ダメージ</span></td><td>Damage</td></tr>
+<tr><th>SkillChance</th><td>스킬 발동률</td><td><span lang="ja">スキル発動率</span></td><td>Skill chance</td></tr>
+<tr><th>BossDamage</th><td>보스 피해</td><td><span lang="ja">ボスダメージ</span></td><td>Boss damage</td></tr>
+<tr><th>IgnoreDef</th><td>방어 무시</td><td><span lang="ja">防御無視</span></td><td>Ignore DEF</td></tr>
+<tr><th>MaxHp</th><td>최대 HP</td><td><span lang="ja">最大HP</span></td><td>Max HP</td></tr>
+<tr><th>Def</th><td>방어력</td><td><span lang="ja">防御力</span></td><td>DEF</td></tr>
+<tr><th>LifeSteal</th><td>흡혈</td><td><span lang="ja">吸血</span></td><td>Life steal</td></tr>
+<tr><th>DamageTaken</th><td>받는 피해 -</td><td><span lang="ja">被ダメージ -</span></td><td>Damage taken -</td></tr>
+<tr><th>Evasion</th><td>회피</td><td><span lang="ja">回避</span></td><td>Dodge</td></tr>
+<tr><th>Crit</th><td>치명타</td><td><span lang="ja">クリティカル</span></td><td>Crit</td></tr>
+<tr><th>CritDamage</th><td>치명타 피해</td><td><span lang="ja">クリティカルダメージ</span></td><td>Crit damage</td></tr>
+<tr><th>DropChance</th><td>드롭률</td><td><span lang="ja">ドロップ率</span></td><td>Drop chance</td></tr>
+<tr><th>Stones</th><td>스톤</td><td><span lang="ja">ストーン</span></td><td>Stones</td></tr></table>
+</section>
+</body></html>
