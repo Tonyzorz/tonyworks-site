@@ -13,7 +13,7 @@
   in-app purchases (in section 2), the Google sign-in token's name and e-mail (read, never kept), the account codes the stores
   receive with a purchase, and the true history (version 1 had rewarded ads). Upload it over privacy.html at the same URL
   (tonyworks.co.kr/nth-hero/privacy.html, Q1021) BEFORE 2.0.0 is released; version 1 keeps docs/store/privacy.html until then.
-  Owner, before upload: fill 1 December 2026 (the day it goes up) and 5 years (Backend/API.md open question 2,
+  Owner, before upload: fill 2 December 2026 (the day it goes up) and 5 years (Backend/API.md open question 2,
   e.g. "5 years"); Claude's proposed values and reasons: docs/store/v2/OWNER_STEPS_2_0_0.md section 0. The contact is Q1053's
   public address; the deletion page is support.html#delete-account (V2_PURCHASES_STEPS 2.1).
   Every statement matches the code on claude/loot-loop-sequel-planning-1uxbv2 (Backend/API.md section 6, Store/Billing.cs, the
@@ -51,7 +51,7 @@
 <body>
 <main>
 <h1>Privacy Policy: The Nth Hero</h1>
-<p class="meta">App: The Nth Hero: Loot RPG (Android and iOS, <code>com.tonyworks.nthhero</code>) · Developer: Tony Works · Contact: <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> · Effective: 1 December 2026</p>
+<p class="meta">App: The Nth Hero: Loot RPG (Android and iOS, <code>com.tonyworks.nthhero</code>) · Developer: Tony Works · Contact: <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> · Effective: 2 December 2026</p>
 <nav><a href="#ko" lang="ko">한국어 요약</a><a href="#ja" lang="ja">日本語の概要</a><a href="#purchases">In-app purchases</a><a href="#delete">Delete your account</a><a href="credits.html">Credits</a></nav>
 
 <h2 id="summary">1. Summary</h2>
@@ -70,7 +70,7 @@
 <tr><td><strong>Reports</strong>: when you tap "Report name", the reported name and the time, with a one-way code of the reporter (never your account id)</td><td>To review offensive names (the name may be changed to "Hero")</td><td>Until the report is resolved</td></tr>
 <tr><td><strong>Server logs</strong>: short technical lines (an error code, the request type, a time, a 12-character one-way code of the account). No request bodies, no IP address, no receipts</td><td>To keep the service running and secure</td><td>30 days; the purchase log (product, price, store country, the one-way code; no account id) 10 years for accounting</td></tr>
 <tr><td><strong>Ads</strong> (Google AdMob, only when you choose to watch a rewarded ad): your device's advertising id (on iPhone only if you allow tracking), IP address, device and app information and ad interactions, processed by Google</td><td>To show and pay for the ad you chose, limit how often ads show, and prevent fraud; personalised ads only with your consent (section 5)</td><td>By Google under its own policy</td></tr>
-<tr><td><strong>Gameplay statistics</strong> (Google Firebase Analytics): about 30 kinds of game events (for example a level reached, a run or journey ended, a boss fought, a store screen opened) with game values, plus what Firebase adds: a random app instance id, device model, OS and app version, language and an approximate country from the IP address (Firebase does not keep the IP address). No account id (also when you are signed in), line names, anything you typed or advertising id. Hidden places and secrets are sent only as codes</td><td>To balance the game, find where players get stuck, and keep it smooth. Not used for ads or tracking, and not joined with your account</td><td>2 months</td></tr>
+<tr><td><strong>Gameplay statistics</strong> (Google Firebase Analytics): about 45 kinds of game events (for example a fight won, lost or fled, a level reached, a store screen or product viewed, a purchase result, an ad watched) with game values, plus what Firebase adds: a random app instance id, device model, OS and app version, language and an approximate country from the IP address (Firebase does not keep the IP address). No account id (also when you are signed in), line names, anything you typed or advertising id. Hidden places and secrets are sent only as codes</td><td>To balance the game, find where players get stuck, and keep it smooth. Not used for ads or tracking, and not joined with your account</td><td>2 months</td></tr>
 <tr><td><strong>Crash reports</strong> (Google Firebase Crashlytics): when the game crashes or hits an error, the stack trace and the error's message, device model, OS and app version, free memory and disk, and a random Crashlytics install id</td><td>To find and fix crashes</td><td>90 days</td></tr>
 </tbody>
 </table>
