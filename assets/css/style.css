@@ -27,16 +27,16 @@
 }
 
 :root[data-theme="light"] {
-  --bg:        #f4f6f9;
-  --bg-2:      #e9edf3;
+  --bg:        #fbfaf7;
+  --bg-2:      #f3f1ec;
   --panel:     #ffffff;
-  --panel-2:   #f1f4f8;
-  --border:    #dce0e8;
-  --text:      #1a1d26;
-  --muted:     #5b616e;
+  --panel-2:   #f6f4ef;
+  --border:    #e6e3dc;
+  --text:      #16181d;
+  --muted:     #5d6270;
   --faint:     #949aa6;
-  --accent:    #3f63d0;
-  --accent-2:  #c9821a;
+  --accent:    #5b21b6;
+  --accent-2:  #c2410c;
   --good:      #2e9e57;
   --bad:       #d24747;
 
@@ -46,9 +46,9 @@
   --rar-epic:      #9b4fd0;
   --rar-legendary: #c9821a;
 
-  --shadow: 0 6px 22px rgba(30,40,70,.12);
-  --page-bg: radial-gradient(1200px 600px at 70% -10%, #e9eef7 0%, #f4f6f9 55%);
-  --header-bg: rgba(255,255,255,.82);
+  --shadow: 0 10px 30px rgba(40,30,10,.08);
+  --page-bg: #fbfaf7;
+  --header-bg: rgba(251,250,247,.92);
   --on-accent: #ffffff;
 }
 
@@ -1599,3 +1599,8 @@ body { overflow-x:clip; }
   .atlas-focus select { width:100%; min-width:0; }
   .atlas-jump { width:100%; }
 }
+
+/* 2026-12 redesign: shared brand mark across old and new pages */
+.brand .logo { background: conic-gradient(#b9a2ff 0 25%,#ff9a72 0 50%,#a9e277 0 75%,#8ccfff 0); color: transparent; font-size:0; }
+:root[data-theme="light"] .hero-primary { color:#fff; background:#16181d; box-shadow:0 8px 22px rgba(40,30,10,.12); }
+:root[data-theme="light"] .static-site-brand .logo { background:#5b21b6; color:#fff; }

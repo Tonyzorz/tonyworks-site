@@ -9,12 +9,66 @@
       "iconImage": "apps/infinite-loot-loop/assets/img/app_icon.png",
       "path": "apps/infinite-loot-loop/index.html",
       "status": "Released",
-      "platforms": ["iOS", "Android"],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
       "storeLinks": {
         "ios": "https://apps.apple.com/us/app/infinite-loot-loop/id6790783620",
         "android": "https://play.google.com/store/apps/details?id=com.tonyworks.infinitelootloop"
       },
-      "accent": "#7c9cff",
+      "accent": "#5b21b6",
+      "type": "game"
+    },
+    {
+      "id": "nth-hero",
+      "name": "The Nth Hero",
+      "tagline": "Every hero falls. Loot stays.",
+      "icon": "🎮",
+      "iconImage": "assets/img/games/nth_icon.png",
+      "path": "nth-hero/index.html",
+      "status": "Released",
+      "platforms": [
+        "iOS"
+      ],
+      "storeLinks": {
+        "ios": "https://apps.apple.com/us/app/id6840331272"
+      },
+      "accent": "#c2410c",
+      "type": "game"
+    },
+    {
+      "id": "mossy-tale",
+      "name": "Mossy Tale: LVL UP RPG",
+      "tagline": "Pixel fantasy action adventure.",
+      "icon": "🎮",
+      "iconImage": "assets/img/games/mossy_icon.png",
+      "path": "mossy-tale/index.html",
+      "status": "Released",
+      "platforms": [
+        "iOS"
+      ],
+      "storeLinks": {
+        "ios": "https://apps.apple.com/us/app/id6811369059"
+      },
+      "accent": "#3f6212",
+      "type": "game"
+    },
+    {
+      "id": "difficulty-tony",
+      "name": "Difficulty: Tony",
+      "tagline": "Rage climb, built out of spite.",
+      "icon": "🎮",
+      "iconImage": "assets/img/games/dt_icon.png",
+      "path": "difficulty-tony/index.html",
+      "status": "Released",
+      "platforms": [
+        "iOS"
+      ],
+      "storeLinks": {
+        "ios": "https://apps.apple.com/us/app/id6836591410"
+      },
+      "accent": "#0369a1",
       "type": "game"
     }
   ]

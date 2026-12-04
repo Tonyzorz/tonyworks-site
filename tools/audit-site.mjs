@@ -9,6 +9,9 @@ const substantivePages = new Set([
   "index.html",
   "about.html",
   "contact.html",
+  "nth-hero/index.html",
+  "mossy-tale/index.html",
+  "difficulty-tony/index.html",
   "apps/infinite-loot-loop/index.html",
   "apps/infinite-loot-loop/guide.html",
   "apps/infinite-loot-loop/normal-guide.html",
@@ -172,7 +175,7 @@ for (const language of languages) {
     } else if (/__\s*T(?:W)?PH|TWSEP/i.test(translated)) {
       errors.push(`site-content/${language}.json: leaked generator token for ${source}`);
     } else if (language !== "en" && source.length > 30 && translated === source && /[A-Za-z]{4}/.test(source) &&
-        !/https?:|@/.test(source) && !/^Infinite Loot-Loop(?: FAQ)? — Tony Works$/.test(source)) {
+        !/https?:|@/.test(source) && !/^(?:Infinite Loot-Loop(?: FAQ)?|Mossy Tale: LVL UP RPG|The Nth Hero: Loot RPG|Difficulty: Tony) — Tony Works$/.test(source)) {
       errors.push(`site-content/${language}.json: untranslated long-form text for ${source}`);
     }
   }
