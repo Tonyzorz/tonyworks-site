@@ -26,7 +26,7 @@
       "tagline": "Every hero falls. Loot stays.",
       "icon": "🎮",
       "iconImage": "assets/img/games/nth_icon.png",
-      "path": "nth-hero/index.html",
+      "path": "index.html#shelf",
       "status": "Released",
       "platforms": [
         "iOS"
@@ -43,7 +43,7 @@
       "tagline": "Pixel fantasy action adventure.",
       "icon": "🎮",
       "iconImage": "assets/img/games/mossy_icon.png",
-      "path": "mossy-tale/index.html",
+      "path": "index.html#shelf",
       "status": "Released",
       "platforms": [
         "iOS"
@@ -60,7 +60,7 @@
       "tagline": "Rage climb, built out of spite.",
       "icon": "🎮",
       "iconImage": "assets/img/games/dt_icon.png",
-      "path": "difficulty-tony/index.html",
+      "path": "index.html#shelf",
       "status": "Released",
       "platforms": [
         "iOS"
