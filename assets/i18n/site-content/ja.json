@@ -1406,7 +1406,7 @@
   "Patch Notes": "パッチノート",
   "Patch Notes — Tony Works": "パッチノート — Tony Works",
   "Payment is charged to your Apple ID account at confirmation of purchase.": "お支払いは、購入の確認時に Apple ID アカウントに請求されます。",
-  "Payment:": "支払方法・時期：",
+  "Payment:": "支払方法：",
   "permanent": "永久的な",
   "Permanent collection bonuses still apply outside the currently equipped loadout. Duplicate items can therefore improve long-term power even when none of your five saved builds equips that item.": "永続的なコレクションボーナスは、現在装備されているロードアウト以外にも引き続き適用されます。したがって、5 つの保存済みビルドのどれもそのアイテムを装備していない場合でも、重複したアイテムにより長期的なパワーを向上させることができます。",
   "permanent owned bonus": "永久所有ボーナス",
@@ -2112,5 +2112,10 @@
   "requests go through the App Store or Google Play; see the Korea and Japan notes in section 15.": "App StoreまたはGoogle Playを通じてお申し込みください。第15条の韓国・日本の案内もご覧ください。",
   "Infinite Loot Loop: iOS 15.0 or later, Android 7.1 or later. Mossy Tale and The Nth Hero: iOS 16.0 or later, Android 7.1 or later.": "Infinite Loot Loop：iOS 15.0以降、Android 7.1以降。Mossy TaleとThe Nth Hero：iOS 16.0以降、Android 7.1以降。",
   "Games covered:": "対象のゲーム：",
-  "Infinite Loot Loop, Mossy Tale and The Nth Hero.": "Infinite Loot Loop、Mossy Tale、The Nth Hero。"
+  "Infinite Loot Loop, Mossy Tale and The Nth Hero.": "Infinite Loot Loop、Mossy Tale、The Nth Hero。",
+  "Payment timing:": "支払時期：",
+  "charged when the purchase is completed. Monthly subscriptions are charged at the first purchase and at each renewal.": "購入手続きの完了時に請求されます。月額サブスクリプションは、初回購入時と以後の各更新時に請求されます。",
+  "digital items can't be returned or cancelled once the purchase is complete, except where the law provides otherwise (see the Korea and Japan notes in section 15). Refund requests go through the App Store (reportaproblem.apple.com) or Google Play; each store decides.": "デジタルコンテンツの性質上、購入確定後の返品・キャンセルはお受けしておりません（法令に別段の定めがある場合を除きます。第15条の韓国・日本の案内をご覧ください）。返金はApp Store（reportaproblem.apple.com）またはGoogle Playの手続きからお申し込みください。返金の可否は各ストアが判断します。",
+  "Subscriptions:": "定期購入：",
+  "monthly subscriptions renew automatically every month until cancelled. Cancel any time: on iPhone and iPad in Settings > your name > Subscriptions; on Android in Google Play > Payments & subscriptions > Subscriptions. Deleting the game does not cancel a subscription.": "月額サブスクリプションは、解約するまで1か月ごとに自動更新されます。いつでも解約できます。iPhone・iPad：「設定」＞［ユーザー名］＞「サブスクリプション」、Android：Google Play ＞ お支払いと定期購入 ＞ 定期購入。ゲームを削除しても解約にはなりません。"
 }
