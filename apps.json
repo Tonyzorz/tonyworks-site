@@ -70,6 +70,21 @@
       },
       "accent": "#0369a1",
       "type": "game"
+    },
+    {
+      "id": "mossy-run",
+      "name": "Mossy Run",
+      "tagline": "Every run starts at stage 1. How far can you go?",
+      "icon": "🎮",
+      "iconImage": "mossy-run/app_icon.png",
+      "path": "mossy-run/privacy-policy.html",
+      "status": "In development",
+      "platforms": [
+        "Android"
+      ],
+      "storeLinks": {},
+      "accent": "#4d7c0f",
+      "type": "game"
     }
   ]
 }
