@@ -29,10 +29,12 @@
       "path": "index.html#shelf",
       "status": "Released",
       "platforms": [
-        "iOS"
+        "iOS",
+        "Android"
       ],
       "storeLinks": {
-        "ios": "https://apps.apple.com/us/app/id6840331272"
+        "ios": "https://apps.apple.com/us/app/id6840331272",
+        "android": "https://play.google.com/store/apps/details?id=com.tonyworks.nthhero"
       },
       "accent": "#c2410c",
       "type": "game"
@@ -46,10 +48,12 @@
       "path": "index.html#shelf",
       "status": "Released",
       "platforms": [
-        "iOS"
+        "iOS",
+        "Android"
       ],
       "storeLinks": {
-        "ios": "https://apps.apple.com/us/app/id6811369059"
+        "ios": "https://apps.apple.com/us/app/id6811369059",
+        "android": "https://play.google.com/store/apps/details?id=com.tonyworks.infinitegrowthrpg"
       },
       "accent": "#3f6212",
       "type": "game"
@@ -63,10 +67,12 @@
       "path": "index.html#shelf",
       "status": "Released",
       "platforms": [
-        "iOS"
+        "iOS",
+        "Android"
       ],
       "storeLinks": {
-        "ios": "https://apps.apple.com/us/app/id6836591410"
+        "ios": "https://apps.apple.com/us/app/id6836591410",
+        "android": "https://play.google.com/store/apps/details?id=com.tonyworks.difficultytony"
       },
       "accent": "#0369a1",
       "type": "game"
