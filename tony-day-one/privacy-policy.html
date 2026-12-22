@@ -18,14 +18,14 @@
 <body>
 
 <h1>Privacy Policy - Tony: Day One</h1>
-<p class="muted">Effective date: 27 November 2026</p>
+<p class="muted">Effective date: 22 December 2026</p>
 
 <p>This Privacy Policy explains how the game <strong>Tony: Day One</strong> ("the Game", "we", "us") handles
 information when you play it on iPhone, iPad, Android or Steam. The Game is made by <strong>Tony Works</strong>
 (<a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>).</p>
 
 <p>The short version: the Game has <strong>no ads, no tracking and no crash reporter</strong>. You do not create an
-account. Only three things can leave your device: what the online leaderboards need (only when you use them), play
+account. Only three things can leave your device: what the online leaderboards need (only while you are signed in), play
 statistics without your name or player ID through Google Analytics for Firebase on iPhone and iPad (you can turn them off),
 and an optional copy of your saved climb in your own iCloud (iPhone and iPad), your own Google account (Android) or your own
 Steam Cloud (Steam), which we cannot see.</p>
@@ -52,9 +52,10 @@ under Valve's privacy policy. You can turn it off in Steam (the Game's <em>Prope
 Cloud</em>).</p>
 
 <h2>2. The leaderboards (optional)</h2>
-<p>The leaderboards are run by us on Amazon Web Services. They are used only when you sign in with your platform account
-(Game Center on iPhone and iPad, Google Play Games on Android, Steam on PC) and open a leaderboard or finish a climb.
-When you do, we store:</p>
+<p>The leaderboards are run by us on Amazon Web Services. They are used only while you are signed in with your platform account
+(Game Center on iPhone and iPad, Google Play Games on Android, Steam on PC). Game Center and Google Play Games can sign you
+in by themselves when the Game starts. While you are signed in, the Game sends your times when you reach the top of a part or
+finish a climb, and it loads the leaderboards when you open them. We store:</p>
 <ul>
   <li><strong>A display name:</strong> the name you choose in the Game (Leaderboard &gt; Change name), at most 16
       characters. Until you choose one, it is your platform's player name (for example your Game Center nickname) or
@@ -62,8 +63,9 @@ When you do, we store:</p>
   <li><strong>Your platform</strong> (iPhone/iPad, Android or Steam).</li>
   <li><strong>A one-way hash of your platform player ID.</strong> We never store the ID itself.</li>
   <li><strong>A random player ID</strong> that we create, and short-lived session keys (they expire after 30 days).</li>
-  <li><strong>Your leaderboard entries:</strong> your best climb time, your fall count, your time for each chapter, the
-      game version and when the time was sent. Other players see the time, the falls and the chapter times.</li>
+  <li><strong>Your leaderboard entries:</strong> your best climb time, your fall count, your time for each chapter,
+      your time for each part of a chapter, the game version and when the time was sent. Other players see the time, the
+      falls, the chapter times and the part times.</li>
   <li><strong>Review flags:</strong> if a time is faster than the chapters allow, we keep a short code and that run's times
       so we can check it by hand. Flags are never shown to other players and never lead to an automatic ban.</li>
 </ul>
@@ -117,7 +119,8 @@ handled by Valve.</p>
 <ul>
   <li>Apple App Store and Game Center (sign-in, achievements, the review prompt):
       <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
-  <li>Google Play and Google Play Games (sign-in, and the optional saved-game copy of your climb on Android):
+  <li>Google Play and Google Play Games (sign-in, and the optional saved-game copy of your climb on Android; Google's
+      Play Games software also collects its own analytics and diagnostics):
       <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
   <li>Steam and Steam Cloud (Valve; sign-in, achievements, the optional copy of your saved climb):
       <a href="https://store.steampowered.com/privacy_agreement/">store.steampowered.com/privacy_agreement</a></li>
@@ -144,7 +147,7 @@ nothing to Discord. Discord has its own privacy policy.</p>
 <h2>7. Your choices and data deletion</h2>
 <ul>
   <li><strong>Play offline:</strong> you can play the whole climb without signing in. Then nothing is sent to our
-      leaderboards.</li>
+      leaderboards. On Android, you can turn off the automatic sign-in in the Google Play Games app.</li>
   <li><strong>Turn off play statistics:</strong> <em>Settings &rarr; Account &rarr; Analytics &rarr; Off</em> (iPhone and
       iPad). Nothing more is sent to Google Analytics; what was sent is deleted after 2 months.</li>
   <li><strong>Delete your leaderboard data in the Game:</strong> open <em>Settings &rarr; Account &rarr; Delete data</em>
