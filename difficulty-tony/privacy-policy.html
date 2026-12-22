@@ -19,16 +19,15 @@
 <body>
 
 <h1>Privacy Policy - Difficulty: Tony</h1>
-<p class="muted">Effective date: 19 November 2026</p>
+<p class="muted">Effective date: 22 December 2026</p>
 
 <p>This Privacy Policy explains how the game <strong>Difficulty: Tony</strong> ("the Game", "we", "us") handles
 information when you play it on iPhone, iPad, Android or Steam. The Game is made by <strong>Tony Works</strong>
 (<a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>).</p>
 
 <p>The short version: the Game has <strong>no ads, no tracking and no crash reporter</strong>. You do not create an
-account. Only three things can leave your device: what the online leaderboards need (only when you use them), play
-statistics without your name or player ID through Google Analytics for Firebase on iPhone and iPad (you can turn them off), and an optional copy of
-your saved climb in your own iCloud, which we cannot see.</p>
+account. Only three things can leave your device: what the online leaderboards need (only while you are signed in), play
+statistics without your name or player ID through Google Analytics for Firebase on iPhone and iPad (you can turn them off), and an optional copy of your saved climb in your own iCloud (iPhone, iPad) or Google account (Android), which we cannot see.</p>
 
 <h2>1. What stays on your device</h2>
 <p>The climb itself runs on your device and needs no internet connection. These files stay on your device and are never
@@ -43,19 +42,23 @@ sent to us:</p>
 <p>On iPhone and iPad, an optional copy of your saved climb is kept in your own iCloud (Apple's iCloud key-value storage),
 so a new device or a reinstall keeps your climb. It goes to your iCloud account, never to us, and we cannot see it.
 iCloud is run by Apple under Apple's privacy policy.</p>
+<p>On Android, while you are signed in to Google Play Games, an optional copy of your saved climb is kept in your own Google
+account as a Play Games saved game. It never goes to us, and we cannot see it.</p>
 
 <h2>2. The leaderboards (optional)</h2>
-<p>The leaderboards are run by us on Amazon Web Services. They are used only when you sign in with your platform account
-(Game Center on iPhone and iPad, Google Play Games on Android, Steam on PC) and open a leaderboard or finish a climb.
-When you do, we store:</p>
+<p>The leaderboards are run by us on Amazon Web Services. They are used only while you are signed in with your platform account
+(Game Center on iPhone and iPad, Google Play Games on Android, Steam on PC). Game Center and Google Play Games can sign you
+in by themselves when the Game starts. While you are signed in, the Game sends your times when you reach the top of a part or
+finish a climb, and it loads the leaderboards when you open them. We store:</p>
 <ul>
   <li><strong>A display name:</strong> your platform's player name (for example your Game Center nickname), cut to 20
       characters. Other players see it on the leaderboards.</li>
   <li><strong>Your platform</strong> (iPhone/iPad, Android or Steam).</li>
   <li><strong>A one-way hash of your platform player ID.</strong> We never store the ID itself.</li>
   <li><strong>A random player ID</strong> that we create, and short-lived session keys (they expire after 30 days).</li>
-  <li><strong>Your leaderboard entries:</strong> your best climb time, your fall count, your time for each map, the game
-      version and when the time was sent. Other players see the time, the falls and the map times.</li>
+  <li><strong>Your leaderboard entries:</strong> your best climb time, your fall count, your time for each map, your time
+      for each part of a map, the game version and when the time was sent. Other players see the time, the falls, the map
+      times and the part times.</li>
   <li><strong>Review flags:</strong> if a time is faster than the maps allow, we keep a short code and that run's times so
       we can check it by hand. Flags are never shown to other players and never lead to an automatic ban.</li>
 </ul>
@@ -100,7 +103,11 @@ services</a>.</p>
 <h2>4. Purchases</h2>
 <p>On iPhone, iPad and Android the Game is free to start, and one in-app purchase ("Full Climb") unlocks the rest.
 Payments are handled by the Apple App Store or Google Play. We never see your payment details. The Game checks the store's
-signed receipt on your device; we do not run a purchase server and do not store your purchases. On Steam, purchases are
+signed receipt on your device; no server of ours checks or grants purchases. Apple and Google also send us an automatic
+notice when a purchase is made or refunded: the product, price, currency, store country, dates, the refund reason and the
+store's transaction or order number. It never includes your name, email, leaderboard player ID or payment details, and we do
+not link it to your leaderboard data. We use these notices only for our sales and refund records. We keep them on Amazon Web
+Services for 10 years, then they are deleted. On Steam, purchases are
 handled by Valve.</p>
 
 <h2>5. Platform services</h2>
@@ -108,8 +115,8 @@ handled by Valve.</p>
 <ul>
   <li>Apple App Store and Game Center (sign-in, achievements, the review prompt):
       <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
-  <li>Google Play and Google Play Games:
-      <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+  <li>Google Play and Google Play Games (sign-in, and the optional saved-game copy of your climb on Android; Google's Play
+      Games software also collects its own analytics and diagnostics): <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
   <li>Steam (Valve): <a href="https://store.steampowered.com/privacy_agreement/">store.steampowered.com/privacy_agreement</a></li>
   <li>Amazon Web Services (hosts the leaderboards): <a href="https://aws.amazon.com/privacy/">aws.amazon.com/privacy</a></li>
   <li>Google Analytics for Firebase (play statistics on iPhone and iPad, section 3):
@@ -130,7 +137,7 @@ handled by Valve.</p>
 <h2>7. Your choices and data deletion</h2>
 <ul>
   <li><strong>Play offline:</strong> you can play the whole climb without signing in. Then nothing is sent to our
-      leaderboards.</li>
+      leaderboards. On Android, you can turn off the automatic sign-in in the Google Play Games app.</li>
   <li><strong>Turn off play statistics:</strong> <em>Settings &rarr; Account &rarr; Analytics &rarr; Off</em> (iPhone and
       iPad). Nothing more is sent to Google Analytics; what was sent is deleted after 2 months.</li>
   <li><strong>Delete your leaderboard data in the Game:</strong> open <em>Settings &rarr; Account &rarr; Delete data</em>
@@ -156,6 +163,9 @@ handled by Valve.</p>
   <li>Play statistics in Google Analytics: 2 months.</li>
   <li>Data on your device: until you uninstall the Game.</li>
   <li>The iCloud copy of your saved climb: in your iCloud until you delete it there (we cannot see or delete it).</li>
+  <li>The Google Play Games copy of your saved climb: in your Google account until you delete it there (we cannot see or
+      delete it).</li>
+  <li>Purchase and refund notices from the stores: 10 years.</li>
 </ul>
 
 <h2>9. Children</h2>
@@ -166,7 +176,7 @@ knowingly collect personal information from children under 13 beyond the leaderb
 data should be removed, use <em>Delete data</em> in the Game or contact us.</p>
 
 <h2>10. Where the data is kept</h2>
-<p>The leaderboard data is stored with Amazon Web Services; the play statistics with Google. Both may be processed outside
+<p>The leaderboard data and the purchase notices are stored with Amazon Web Services; the play statistics with Google. Both may be processed outside
 your country. It is protected in
 transit by HTTPS, and every request that changes your data is signed with a session key.</p>
 
