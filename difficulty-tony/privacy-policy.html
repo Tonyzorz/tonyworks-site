@@ -27,7 +27,8 @@ information when you play it on iPhone, iPad, Android or Steam. The Game is made
 
 <p>The short version: the Game has <strong>no ads, no tracking and no crash reporter</strong>. You do not create an
 account. Only three things can leave your device: what the online leaderboards need (only while you are signed in), play
-statistics without your name or player ID through Google Analytics for Firebase on iPhone and iPad (you can turn them off), and an optional copy of your saved climb in your own iCloud (iPhone, iPad) or Google account (Android), which we cannot see.</p>
+statistics without your name or player ID through Google Analytics for Firebase on iPhone and iPad (you can turn them off), and an optional copy of
+your saved climb in your own iCloud (iPhone, iPad) or Google account (Android), which we cannot see.</p>
 
 <h2>1. What stays on your device</h2>
 <p>The climb itself runs on your device and needs no internet connection. These files stay on your device and are never
@@ -42,8 +43,9 @@ sent to us:</p>
 <p>On iPhone and iPad, an optional copy of your saved climb is kept in your own iCloud (Apple's iCloud key-value storage),
 so a new device or a reinstall keeps your climb. It goes to your iCloud account, never to us, and we cannot see it.
 iCloud is run by Apple under Apple's privacy policy.</p>
-<p>On Android, while you are signed in to Google Play Games, an optional copy of your saved climb is kept in your own Google
-account as a Play Games saved game. It never goes to us, and we cannot see it.</p>
+<p>On Android, when you are signed in to Google Play Games, an optional copy of your saved climb is kept as a Google
+Play Games saved game in your own Google account, so a new phone or a reinstall keeps your climb. It goes to your Google
+account, never to us, and we cannot see it. Google Play Games is run by Google under Google's privacy policy.</p>
 
 <h2>2. The leaderboards (optional)</h2>
 <p>The leaderboards are run by us on Amazon Web Services. They are used only while you are signed in with your platform account
@@ -51,8 +53,9 @@ account as a Play Games saved game. It never goes to us, and we cannot see it.</
 in by themselves when the Game starts. While you are signed in, the Game sends your times when you reach the top of a part or
 finish a climb, and it loads the leaderboards when you open them. We store:</p>
 <ul>
-  <li><strong>A display name:</strong> your platform's player name (for example your Game Center nickname), cut to 20
-      characters. Other players see it on the leaderboards.</li>
+  <li><strong>A display name:</strong> the name you choose in the Game (Leaderboard &gt; Change name), at most 16
+      characters. Until you choose one, it is your platform's player name (for example your Game Center nickname) or
+      &ldquo;Climber&rdquo; and a number. Other players see it on the leaderboards. We also keep when you last changed it.</li>
   <li><strong>Your platform</strong> (iPhone/iPad, Android or Steam).</li>
   <li><strong>A one-way hash of your platform player ID.</strong> We never store the ID itself.</li>
   <li><strong>A random player ID</strong> that we create, and short-lived session keys (they expire after 30 days).</li>
@@ -123,6 +126,8 @@ handled by Valve.</p>
       <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
   <li>Apple iCloud (the optional copy of your saved climb): <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
 </ul>
+<p>The third parties we share data with, Google (Google Analytics for Firebase) and Amazon Web Services (the
+leaderboard server), protect that data at least as well as this policy describes.</p>
 <p>The Game may ask once for a store rating, using Apple's or Google's own rating popup. We receive nothing from it.</p>
 
 <h2>6. How we use the leaderboard data and the play statistics</h2>
@@ -149,6 +154,9 @@ handled by Valve.</p>
   <li><strong>Delete the iCloud copy:</strong> the copy of your saved climb in your iCloud survives an uninstall (that is
       what lets a reinstall continue). To remove it, turn off iCloud for the Game, or delete the Game's data in your
       iPhone or iPad settings: <em>Settings &rarr; [your name] &rarr; iCloud &rarr; Manage Storage</em>.</li>
+  <li><strong>Delete the Google copy (Android):</strong> the saved game in your Google account also survives an uninstall.
+      To remove it, open the Google Play Games app: <em>Profile &rarr; Settings &rarr; Delete Play Games account &amp; data
+      &rarr; Delete individual game data</em>, and delete Difficulty: Tony.</li>
   <li><strong>By email:</strong> if you cannot open the Game, or want a copy of what we store about you, write to
       <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> with your leaderboard name and platform. We answer within
       30 days.</li>
@@ -178,7 +186,9 @@ data should be removed, use <em>Delete data</em> in the Game or contact us.</p>
 <h2>10. Where the data is kept</h2>
 <p>The leaderboard data and the purchase notices are stored with Amazon Web Services; the play statistics with Google. Both may be processed outside
 your country. It is protected in
-transit by HTTPS, and every request that changes your data is signed with a session key.</p>
+transit by HTTPS, and every request that changes your data is signed with a session key.
+The third parties we share data with, Google (Google Analytics for Firebase) and Amazon Web Services (the
+leaderboard server), protect that data at least as well as this policy describes.</p>
 
 <h2>11. Changes to this policy</h2>
 <p>We may update this policy. Changes are posted on this page with a new effective date.</p>
