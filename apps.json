@@ -78,6 +78,23 @@
       "type": "game"
     },
     {
+      "id": "tony-day-one",
+      "name": "Tony: Day One",
+      "tagline": "A hard climb with no checkpoints.",
+      "icon": "🎮",
+      "iconImage": "assets/img/games/dayone_icon.png",
+      "path": "index.html#shelf",
+      "status": "Released",
+      "platforms": [
+        "Android"
+      ],
+      "storeLinks": {
+        "android": "https://play.google.com/store/apps/details?id=com.tonyworks.tonydayone"
+      },
+      "accent": "#854d0e",
+      "type": "game"
+    },
+    {
       "id": "mossy-run",
       "name": "Mossy Run",
       "tagline": "Every run starts at stage 1. How far can you go?",

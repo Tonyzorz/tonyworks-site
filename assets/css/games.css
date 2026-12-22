@@ -17,6 +17,10 @@ header.top{border-bottom:1px solid var(--line);background:rgba(251,250,247,.92);
 .eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#c2410c}
 h1{font-size:clamp(32px,5vw,54px);line-height:1.05;margin:10px 0 8px;letter-spacing:-.025em}
 h1 em{font-style:normal;background:linear-gradient(90deg,#7c3aed,#ea580c,#65a30d,#0284c7);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* Korean: never break inside a word, keep the gradient phrase on one line */
+:lang(ko) body{word-break:keep-all;overflow-wrap:anywhere}
+:lang(ko) h1{line-height:1.2}
+:lang(ko) h1 em{display:inline-block}
 .intro p{color:var(--mute);margin:0;max-width:540px;font-size:17px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips button{font:600 14px/1 system-ui,sans-serif;color:var(--ink);background:var(--chip);border:0;border-radius:999px;padding:10px 14px;cursor:pointer}
@@ -25,6 +29,12 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#7c3aed,#ea580c,#65a30d
 .tile{position:relative;border-radius:26px;overflow:hidden;background:var(--c1);display:flex;flex-direction:column;min-height:440px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 10px 30px rgba(40,30,10,.08);transition:opacity .2s,transform .2s}
 .tile.dim{opacity:.25;transform:scale(.985)}
 .tile.half{grid-column:span 3}
+/* a full-width low tile: the fifth game closes the 2 + 2 grid without a hole */
+.tile.slim{grid-column:1/-1;min-height:0}
+@media (min-width:901px){
+ .tile.slim .info{grid-template-columns:minmax(0,1fr) auto;column-gap:40px;align-items:center}
+ .tile.slim .head{grid-area:1/1}.tile.slim p{grid-area:2/1}.tile.slim .row{grid-area:1/2}.tile.slim .mini{grid-area:2/2}
+}
 .shot{position:relative;flex:1;overflow:hidden;min-height:230px}
 .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .shot.land{flex:none;min-height:0}
