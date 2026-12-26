@@ -5,18 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support – The Nth Hero</title>
 <meta name="description" content="Support and frequently asked questions for The Nth Hero: Loot RPG by Tony Works: account, purchases, leaderboards, ads. Contact: tonyzorz@naver.com.">
-<!--
-  2.0.0 DRAFT (path B: accounts, cloud save, purchases, the monthly pouch, leaderboards, rewarded ads). NOT LIVE.
-  docs/store/support.html stays the page while the shipped build is offline (path A). When the first online build is submitted,
-  upload THIS file in its place at https://tonyworks.co.kr/nth-hero/support.html (the same address: Settings and the App Store
-  Support URL already use it), together with docs/store/launch/privacy.html as privacy.html. Checklist gap G9.
-  Section anchors the game opens: "ads" (Settings > Account > Report an ad, SettingsRules.ReportAdUrl; SettingsLinksTests and
-  AppStorePathBTests check it). "delete-account" can serve as Play's account deletion URL (the privacy page's DELETION_URL placeholder,
-  owner's choice).
-  Every path named here was checked against the code on 2026-11-29 (Settings > Account rows: Core SettingsRules; Block player:
-  Core BoardBlocks; odds: Core RuneOddsPage). The contact is the Q1053 public address. The Korean and Japanese sections are drafts.
-  Spoiler rule (CLAUDE.md rule 7): no hidden place, monster, quest or hint on this page.
--->
+<!-- 6.0, from step E on (boss battles). Source: docs/store/v60/support.html (from docs/store/launch/support.html). The day is filled in by Backend/scripts/owner-by-hand60.mjs. -->
 <style>
   :root { --bg: #f7f5ef; --fg: #1f1d1a; --muted: #5e5a52; --line: #dcd6c8; --card: #ffffff; --accent: #2f6b3a; }
   @media (prefers-color-scheme: dark) {
@@ -38,7 +27,7 @@
 <body>
 <main>
 <h1>Support: The Nth Hero</h1>
-<p class="meta">App: The Nth Hero: Loot RPG (Android and iOS, <code>com.tonyworks.nthhero</code>) · Developer: Tony Works · Contact: <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> · Last updated: 29 November 2026</p>
+<p class="meta">App: The Nth Hero: Loot RPG (Android and iOS, <code>com.tonyworks.nthhero</code>) · Developer: Tony Works · Contact: <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> · Last updated: 26 December 2026</p>
 <nav><a href="#faq">FAQ</a><a href="#purchases">Purchases</a><a href="#delete-account">Delete account</a><a href="#names">Names and blocking</a><a href="#ads">Report an ad</a><a href="#ko" lang="ko">한국어</a><a href="#ja" lang="ja">日本語</a><a href="privacy.html">Privacy policy</a><a href="odds.html">Odds</a><a href="credits.html">Credits</a></nav>
 
 <h2 id="contact">1. Contact us</h2>
@@ -67,7 +56,7 @@
 <p>No. Falling is part of the game. When Stamina runs out, the next hero of your line rises in town and keeps the Hero level, gear and skills. Run levels start fresh with each hero, and fallen heroes rest in the Hall of Heroes.</p>
 
 <h3 id="languages">Which languages does the game have?</h3>
-<p>English, Korean (한국어) and Japanese (日本語). Change it in <strong>Settings &gt; General &gt; Language</strong>; the new language is used from the next start.</p>
+<p>28: English, 한국어, 日本語, 简体中文, 繁體中文, Deutsch, Français, Español, Português (Brasil), Русский, Italiano, Polski, Türkçe, Українська, Nederlands, Svenska, Dansk, Norsk, Suomi, Čeština, Slovenčina, Magyar, Română, Ελληνικά, Tiếng Việt, Bahasa Indonesia, Bahasa Melayu and ไทย. Change it in <strong>Settings &gt; General &gt; Language</strong>; the new language is used from the next start.</p>
 
 <h2 id="purchases">3. Purchases</h2>
 
@@ -84,10 +73,10 @@
 <p>Refunds are handled by the store you paid: Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>, Google in Google Play's order history. When a purchase is refunded, what it gave is taken back in the game.</p>
 
 <h3 id="odds">Some items are random. Where are the odds?</h3>
-<p>Ember, Moon and Void runes (and the Ember runes in the Starter Pack) roll random lines on gear. Their exact odds are shown before you buy: the <strong>Odds</strong> button on the rune screen, on the Starter Pack's row and in Store &gt; Items, and <strong>Settings &gt; Account &gt; Rune odds</strong>. The same numbers are on our <a href="odds.html">odds page</a>. Where the store country does not allow paid random items (Belgium and Brazil), none is sold: the Starter Pack's runes come as lutti there.</p>
+<p>Ember, Moon and Void runes (and the Ember runes in the Starter Pack) roll random lines on gear. Tickets for the Equipment, Glyph and Rune boss battles give random prizes; free and bought tickets have the same odds. The exact odds are shown before you buy. For runes: the <strong>Odds</strong> button on the rune screen, on the Starter Pack's row and in Store &gt; Items, and <strong>Settings &gt; Account &gt; Rune odds</strong>. For tickets: the <strong>Odds</strong> button on each battle's page. The same numbers are on our <a href="odds.html">odds page</a>. Where the store country does not allow paid random items (Belgium and Brazil), none is sold: the Starter Pack's runes come as lutti there.</p>
 
 <h2 id="delete-account">4. Delete your account</h2>
-<p class="summary">In the game: <strong>Settings &gt; Account &gt; Delete account</strong>, type DELETE and confirm. If you linked Sign in with Apple, Apple asks you to confirm once more. The account and its data on our server are removed after <strong>7 days</strong>; playing again before then cancels the deletion.</p>
+<p class="summary">In the game: <strong>Settings &gt; Account &gt; Delete account</strong>, type DELETE and confirm. If you linked Sign in with Apple, Apple asks you to confirm once more. The account and its data on our server are removed after <strong>7 days</strong>; playing again before then cancels the deletion. Short technical records expire within 30 days.</p>
 <p>Without the game (for example you no longer have the phone): email <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> from the address you want the answer at, with your hero line's name and roughly when you last played. What is erased and what is kept (purchase records without your account, for refunds and tax law) is in section 8 of the <a href="privacy.html#delete">privacy policy</a>. Deleting the app does not delete the account, and deleting the account does not cancel a subscription (section 3).</p>
 
 <h2 id="names">5. Leaderboard names, reporting and blocking</h2>
@@ -122,9 +111,9 @@
 <h3>월간 루띠 주머니 해지</h3>
 <p>월간 루띠 주머니는 1개월 자동 갱신 구독입니다. 가격, 혜택, 갱신·해지 조건은 구매 전 스토어 &gt; 루띠의 상품 아래에 나옵니다. 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신됩니다. 해지는 iPhone의 <strong>설정 &gt; [이름] &gt; 구독</strong>, Android의 <strong>Google Play &gt; 프로필 &gt; 결제 및 정기 결제 &gt; 정기 결제</strong>에서 할 수 있습니다. 앱이나 게임 계정을 삭제해도 구독은 해지되지 않습니다.</p>
 <h3>확률은 어디에서 보나요?</h3>
-<p>엠버·문·보이드 룬(스타터 팩의 엠버 룬 포함)은 장비에 무작위 옵션을 굴립니다. 정확한 확률은 구매 전에 룬 화면, 스타터 팩 줄, 스토어 &gt; 아이템의 <strong>확률</strong> 버튼과 <strong>설정 &gt; 계정 &gt; 룬 확률</strong>, 그리고 <a href="odds.html">확률 페이지</a>에서 볼 수 있습니다. 벨기에와 브라질 스토어에서는 유료 무작위 아이템을 팔지 않으며, 스타터 팩의 룬은 루띠로 지급됩니다.</p>
+<p>엠버·문·보이드 룬(스타터 팩의 엠버 룬 포함)은 장비에 무작위 옵션을 굴립니다. 장비·글리프·룬 보스 전투 티켓은 무작위 보상을 주며, 무료 티켓과 구매한 티켓의 확률은 같습니다. 정확한 확률은 구매 전에 룬 화면, 스타터 팩 줄, 스토어 &gt; 아이템의 <strong>확률</strong> 버튼과 <strong>설정 &gt; 계정 &gt; 룬 확률</strong>, 각 전투 화면의 <strong>확률</strong> 버튼, 그리고 <a href="odds.html">확률 페이지</a>에서 볼 수 있습니다. 벨기에와 브라질 스토어에서는 유료 무작위 아이템을 팔지 않으며, 스타터 팩의 룬은 루띠로 지급됩니다.</p>
 <h3 id="ko-delete-account">계정 삭제</h3>
-<p><strong>설정 &gt; 계정 &gt; 계정 삭제</strong>에서 DELETE를 입력하고 확인하세요. Apple로 로그인을 연동했다면 Apple이 한 번 더 확인합니다. 계정과 서버의 데이터는 <strong>7일</strong> 뒤 삭제되며, 그 전에 다시 플레이하면 취소됩니다. 게임이 없다면 가문 이름과 마지막으로 플레이한 대략의 시기를 적어 <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>으로 보내 주세요. 자세한 내용은 <a href="privacy.html#delete">개인정보처리방침</a>에 있습니다.</p>
+<p><strong>설정 &gt; 계정 &gt; 계정 삭제</strong>에서 DELETE를 입력하고 확인하세요. Apple로 로그인을 연동했다면 Apple이 한 번 더 확인합니다. 계정과 서버의 데이터는 <strong>7일</strong> 뒤 삭제되며, 그 전에 다시 플레이하면 취소됩니다. 짧은 기술 기록은 30일 안에 만료됩니다. 게임이 없다면 가문 이름과 마지막으로 플레이한 대략의 시기를 적어 <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a>으로 보내 주세요. 자세한 내용은 <a href="privacy.html#delete">개인정보처리방침</a>에 있습니다.</p>
 <h3 id="ko-names">랭킹 이름 신고와 차단</h3>
 <p>랭킹에는 플레이어가 정한 영웅 가문 이름이 나오며, 모든 이름은 단어 필터를 거칩니다. 랭킹의 줄을 누르면 프로필이 열립니다. <strong>이름 신고</strong>는 이름을 운영팀에 보내며, 확인 후 불쾌한 이름은 "Hero"로 바뀝니다. <strong>플레이어 차단</strong>은 그 영웅 가문을 이 기기의 모든 랭킹에서 바로 숨깁니다(기기에만 저장되며 상대에게 알리지 않습니다). <strong>설정 &gt; 계정 &gt; 차단한 플레이어</strong>에서 <strong>차단 해제</strong>할 수 있습니다.</p>
 <h3 id="ko-ads">광고 신고</h3>
@@ -145,9 +134,9 @@
 <h3>月間ルッティ袋の解約</h3>
 <p>月間ルッティ袋は1か月の自動更新サブスクリプションです。価格、内容、更新・解約の条件は、購入前にストア &gt; ルッティの商品の下に表示されます。期間終了の24時間前までに解約しない限り自動で更新されます。解約はiPhoneの<strong>設定 &gt; [名前] &gt; サブスクリプション</strong>、Androidの<strong>Google Play &gt; プロフィール &gt; お支払いと定期購入 &gt; 定期購入</strong>から行えます。アプリやゲームのアカウントを削除しても、サブスクリプションは解約されません。</p>
 <h3>確率はどこで見られますか？</h3>
-<p>エンバー・ムーン・ヴォイドのルーン（スターターパックのエンバールーンを含む）は、装備にランダムな効果を付けます。正確な確率は購入前に、ルーン画面、スターターパックの行、ストア &gt; アイテムの<strong>確率</strong>ボタン、<strong>設定 &gt; アカウント &gt; ルーンの確率</strong>、そして<a href="odds.html">確率のページ</a>で確認できます。ベルギーとブラジルのストアでは有料のランダムアイテムは販売せず、スターターパックのルーンはルッティで受け取ります。</p>
+<p>エンバー・ムーン・ヴォイドのルーン（スターターパックのエンバールーンを含む）は、装備にランダムな効果を付けます。装備・グリフ・ルーンのボスバトルのチケットはランダムな報酬が出ます。無料チケットも購入したチケットも確率は同じです。正確な確率は購入前に、ルーン画面、スターターパックの行、ストア &gt; アイテムの<strong>確率</strong>ボタン、<strong>設定 &gt; アカウント &gt; ルーンの確率</strong>、各バトルの画面の<strong>確率</strong>ボタン、そして<a href="odds.html">確率のページ</a>で確認できます。ベルギーとブラジルのストアでは有料のランダムアイテムは販売せず、スターターパックのルーンはルッティで受け取ります。</p>
 <h3 id="ja-delete-account">アカウント削除</h3>
-<p><strong>設定 &gt; アカウント &gt; アカウントを削除</strong>でDELETEと入力して確定してください。Appleでサインインを連携している場合は、Appleがもう一度確認します。アカウントとサーバーのデータは<strong>7日後</strong>に削除され、それまでに遊ぶと取り消されます。ゲームがない場合は、家系の名前と最後に遊んだおおよその時期を添えて <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> までお送りください。詳しくは<a href="privacy.html#delete">プライバシーポリシー</a>をご覧ください。</p>
+<p><strong>設定 &gt; アカウント &gt; アカウントを削除</strong>でDELETEと入力して確定してください。Appleでサインインを連携している場合は、Appleがもう一度確認します。アカウントとサーバーのデータは<strong>7日後</strong>に削除され、それまでに遊ぶと取り消されます。短い技術記録は30日以内に期限が切れます。ゲームがない場合は、家系の名前と最後に遊んだおおよその時期を添えて <a href="mailto:tonyzorz@naver.com">tonyzorz@naver.com</a> までお送りください。詳しくは<a href="privacy.html#delete">プライバシーポリシー</a>をご覧ください。</p>
 <h3 id="ja-names">ランキングの名前の通報とブロック</h3>
 <p>ランキングにはプレイヤーが決めた英雄の家系の名前が表示され、すべての名前は単語フィルターを通ります。ランキングの行を押すとプロフィールが開きます。<strong>名前を通報</strong>は名前を運営に送り、確認のうえ不適切な名前は「Hero」に変わります。<strong>プレイヤーをブロック</strong>は、その英雄の家系をこの端末のすべてのランキングですぐに非表示にします（端末にのみ保存され、相手には知らされません）。<strong>設定 &gt; アカウント &gt; ブロック中のプレイヤー</strong>から<strong>ブロック解除</strong>できます。</p>
 <h3 id="ja-ads">広告の報告</h3>
