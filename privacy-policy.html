@@ -45,7 +45,7 @@
 <body data-page="privacy">
 
 <h1>Privacy Policy - Infinite Loot Loop and Mossy Tale</h1>
-<p class="muted">Last updated: 22 December 2026</p>
+<p class="muted">Last updated: 27 December 2026</p>
 
 <p>This Privacy Policy explains how the mobile game <strong>Infinite Loot Loop</strong>
 ("the Game", "we", "us") handles information when you play. The Game is operated by
@@ -195,16 +195,16 @@ policies.</p>
 <h3>11.1 Your game account</h3>
 <ul>
   <li><strong>Local save:</strong> your progress is saved on your device. Journeys, towns and hunting grounds also work without a connection.</li>
-  <li><strong>Server account:</strong> on first launch the Game creates an account on our server with a random account ID. A random device key is kept in your device's keychain to prove that requests come from your device. We do not ask for your real name, email address, phone number or postal address.</li>
+  <li><strong>Server account:</strong> on first launch the Game creates an account on our server with a random account ID. A random device key is kept in your device's secure storage (the keychain on iPhone and iPad, the Android Keystore on Android) to prove that requests come from your device. We do not ask for your real name, email address, phone number or postal address.</li>
   <li><strong>Display names and looks:</strong> you choose a display name, a gender and a look for each character. Names are checked against a filter of offensive words in many languages and must be unique, so names are stored on our server.</li>
-  <li><strong>Cloud backup:</strong> when your device is online, your game progress is backed up to our server after each journey and when the Game goes to the background, so it can be restored on a new device.</li>
+  <li><strong>Cloud backup:</strong> when your device is online, your game progress is backed up to our server after each journey and when the Game goes to the background, so it can be restored. On iPhone and iPad you can bring it to a new device with Sign in with Apple; the Android app has no such sign-in at present.</li>
   <li><strong>Server-side records:</strong> your lutti balance and history, purchases, subscriptions, refunds, owned looks, paid changes (such as name changes), daily check-in and claimed mail are kept on our server, not only on your device.</li>
   <li><strong>Technical logs:</strong> our server keeps logs needed to run and secure the service (such as request times, error codes and, where recorded, the IP address of a request) for up to 30 days.</li>
 </ul>
 
 <h3>11.2 Sign in with Apple and Game Center</h3>
 <ul>
-  <li><strong>Sign in with Apple (optional):</strong> you can link your account to your Apple Account to recover your progress on another device. Apple sends us a signed token. We check it and store only a one-way hash of Apple's user identifier for this app. We do not store your name or email address, even if Apple shares them.</li>
+  <li><strong>Sign in with Apple (optional, iPhone and iPad only):</strong> you can link your account to your Apple Account to recover your progress on another device. Apple sends us a signed token. We check it and store only a one-way hash of Apple's user identifier for this app. We do not store your name or email address, even if Apple shares them.</li>
   <li><strong>Game Center:</strong> accounts that were linked to Game Center in test versions can still be recovered with it. For those, we store only a one-way hash of the Game Center player identifier.</li>
   <li>Deleting your account in the Game also removes the Sign in with Apple link and asks Apple to revoke the Game's Sign in with Apple access (see 11.8).</li>
 </ul>
@@ -224,11 +224,12 @@ policies.</p>
 
 <h3>11.5 Purchases, subscriptions and refunds</h3>
 <ul>
-  <li>Purchases are made through the Apple App Store. Our server checks Apple's signed transaction for each purchase before granting it. We receive the product, the transaction identifiers, the dates and the storefront country. We never receive your card or payment details.</li>
-  <li>Our server also receives Apple's App Store Server Notifications about renewals, expirations, refunds and revoked purchases, and can look up a transaction's status with Apple.</li>
-  <li>The Game offers monthly passes, which are auto-renewable subscriptions. We keep their status and expiry dates so the bonus starts and stops on time. You cancel them in your Apple Account settings.</li>
-  <li>If Apple refunds a purchase, our server removes what that purchase gave. If refunded lutti were already spent, only the items and benefits bought with those lutti are removed; your balance never goes below zero.</li>
-  <li>Permanent purchases can be restored on another game account that uses the same Apple Account.</li>
+  <li>Purchases are made through the Apple App Store (iPhone and iPad) or Google Play (Android). Before granting a purchase, our server checks Apple's signed transaction or asks Google Play about the purchase. We receive the product, the transaction identifiers, the dates and the store country. We never receive your card or payment details.</li>
+  <li>Our server also receives notifications from Apple and Google about renewals, expirations, refunds and revoked purchases, and can look up the status of a purchase with them.</li>
+  <li>The Game offers monthly passes and monthly boosts, which are auto-renewable subscriptions. We keep their status and expiry dates so the bonus starts and stops on time. You cancel them in your Apple Account settings or in Google Play under Subscriptions.</li>
+  <li>If Apple or Google refunds a purchase, our server removes what that purchase gave. If refunded lutti were already spent, only the items and benefits bought with those lutti are removed; your balance never goes below zero.</li>
+  <li>Permanent purchases can be restored on another game account that uses the same Apple Account or the same Google Account.</li>
+  <li><strong>Unity's shop software:</strong> when you buy something with real money, the shop software in the Game (Unity In-App Purchasing) also sends Unity Technologies details of the purchase (the item, its price, the transaction number and the store's receipt) and technical details of your device and the app (such as model, system version, language, app version, when the app was installed and an identifier that Apple gives the device for our apps or that belongs to this installation). On iPhone and iPad, the receipt also contains an identifier made from your random account ID. Unity's servers derive the country from the IP address. Unity uses this to run the shop software and for sales statistics. It does not include your card details and is not used for ads. It is sent for every purchase, also when gameplay analytics is off. If you buy nothing, no purchase details are sent. A purchase can be reported again later, for example when the store restores it.</li>
 </ul>
 
 <h3>11.6 Advertising and tracking</h3>
@@ -237,13 +238,14 @@ policies.</p>
   <li>Where the law requires consent (for example in the EEA, the UK and Switzerland), Google's User Messaging Platform asks for your choices before any ad is requested. You can change them later in the Game's Settings under Privacy choices when that entry is shown.</li>
   <li>On iOS, the Game asks once, on first launch, for permission to track you across apps and websites owned by other companies (App Tracking Transparency). Only if you allow it can Google AdMob use your device's advertising identifier (IDFA) to show personalised ads.</li>
   <li>If you do not allow tracking, the Game asks for non-personalised ads only. You can change this at any time in iOS Settings &rarr; Privacy &amp; Security &rarr; Tracking.</li>
+  <li>On Android, Google AdMob can use your device's advertising ID, also for personalised ads, unless you refuse in the consent form where it is shown. You can reset or delete the advertising ID at any time in your Android settings.</li>
   <li>To deliver, measure and protect ads, Google may process your IP address, device and app information, coarse location derived from the IP address, ad interactions and reward completion, under Google's privacy policy.</li>
 </ul>
 
 <h3>11.7 Analytics</h3>
 <ul>
   <li>The Game uses Firebase Analytics (Google) to understand how the game is played: for example journeys started and finished, menus used and purchases verified, together with the app version, device model, operating system, language and an app-instance identifier. We do not send your display name or account ID to Firebase.</li>
-  <li>In the EEA, the UK and Switzerland, analytics run only if you agree in the consent form. Everywhere, you can turn analytics off in the Game under Settings &rarr; Data &rarr; Gameplay analytics.</li>
+  <li>In the EEA, the UK and Switzerland, analytics run only if you agree in the consent form. Everywhere, you can turn analytics off in the Game under Settings &rarr; Data &rarr; Gameplay analytics. This switch does not stop the purchase details that Unity's shop software sends when you buy something (see 11.5).</li>
   <li>We have turned on Google signals in Google Analytics. For players who are signed in to a Google account and allow ad personalisation in their Google settings, Google may add aggregated information such as age range, gender and interests to our analytics reports. We only see these as totals for large groups, never for one player, and we do not use Analytics data to personalise ads. You can turn this off for your Google account at myadcenter.google.com, and you can switch gameplay analytics off in the game under Settings &rarr; Data.</li>
   <li>The Game does not use Firebase Crashlytics or any other crash-reporting service.</li>
 </ul>
@@ -258,20 +260,21 @@ policies.</p>
       <li>the links to your devices, Game Center and Sign in with Apple. We also ask Apple to revoke the Game's Sign in with Apple access.</li>
     </ul>
   </li>
-  <li>Your lutti and anything bought on the account are lost, and lutti is not refunded. App Store purchases that were not used up, such as permanent items, can be restored on a new account with Restore purchases, as Apple allows.</li>
-  <li><strong>What we keep, and why:</strong> the law requires us to keep records of payments (in Korea, 5 years under the Act on the Consumer Protection in Electronic Commerce), and we need them to handle refunds that Apple reports after you delete your account. So we keep the store transaction records (store transaction ID, product, date) and the lutti ledger (amounts and items bought). Your name is removed from these records; they are linked only to a random account number, which no longer connects to your name, device, Game Center or Apple ID.</li>
+  <li>Your lutti and anything bought on the account are lost, and lutti is not refunded. App Store and Google Play purchases that were not used up, such as permanent items, can be restored on a new account with Restore purchases, as Apple and Google allow.</li>
+  <li><strong>What we keep, and why:</strong> the law requires us to keep records of payments (in Korea, 5 years under the Act on the Consumer Protection in Electronic Commerce), and we need them to handle refunds that Apple or Google reports after you delete your account. So we keep the store transaction records (store transaction ID, product, date) and the lutti ledger (amounts and items bought). Your name is removed from these records; they are linked only to a random account number, which no longer connects to your name, device, Game Center or Apple ID.</li>
   <li>We also keep security records about banned accounts, stored only as one-way hashes, to stop ban evasion. Short-lived technical records, such as link codes and request nonces, expire on their own within minutes.</li>
   <li><strong>By email:</strong> if you cannot use the Game, email tonyzorz@naver.com with your display name and we will delete the account in the same way, typically within 30 days.</li>
-  <li>Data held by Apple or Google is managed through their own privacy tools.</li>
+  <li>Data held by Apple or Google is managed through their own privacy tools. For purchase data held by Unity, write to tonyzorz@naver.com and we pass your request on to Unity.</li>
 </ul>
 <div lang="ko">
 <p><strong>계정 삭제</strong></p>
 <ul>
   <li>게임에서 설정 &rarr; 데이터 &rarr; 계정 삭제를 눌러 확인하면 계정을 삭제할 수 있습니다. 인터넷 연결이 필요하며, 삭제는 영구적이고 되돌릴 수 없습니다. 서버와 기기에서 다음이 삭제됩니다: 캐릭터, 진행 상황과 클라우드 저장, 플레이어 이름(다른 플레이어가 쓸 수 있게 됩니다), 순위표 기록과 공개 프로필(파티 퀘스트·점프 퀘스트 기록 포함), 기기·<code class="plain">Game Center</code>·<code class="plain">Apple</code>로 로그인 연결. <code class="plain">Apple</code>에 게임의 로그인 권한 해제도 요청합니다.</li>
-  <li>계정의 루띠와 계정에서 구매한 것은 모두 사라지며, 루띠는 환불되지 않습니다. 소모되지 않는 <code class="plain">App Store</code> 구매(영구 아이템 등)는 <code class="plain">Apple</code>이 허용하는 범위에서 새 계정의 구매 복원으로 되찾을 수 있습니다.</li>
-  <li>보관하는 정보와 이유: 법에 따라 결제 기록을 보관해야 하며(전자상거래 등에서의 소비자보호에 관한 법률에 따라 5년), 계정 삭제 후 <code class="plain">Apple</code>이 알려 주는 환불을 처리하는 데도 필요합니다. 따라서 스토어 거래 기록(거래 <code class="plain">ID</code>, 상품, 날짜)과 루띠 내역(금액과 구매 항목)을 보관합니다. 이 기록에서 이름은 지워지며, 이름·기기·<code class="plain">Game Center</code>·<code class="plain">Apple ID</code>와 더 이상 연결되지 않는 무작위 계정 번호에만 연결됩니다.</li>
+  <li>계정의 루띠와 계정에서 구매한 것은 모두 사라지며, 루띠는 환불되지 않습니다. 소모되지 않는 <code class="plain">App Store</code> 및 <code class="plain">Google Play</code> 구매(영구 아이템 등)는 <code class="plain">Apple</code>과 <code class="plain">Google</code>이 허용하는 범위에서 새 계정의 구매 복원으로 되찾을 수 있습니다.</li>
+  <li>보관하는 정보와 이유: 법에 따라 결제 기록을 보관해야 하며(전자상거래 등에서의 소비자보호에 관한 법률에 따라 5년), 계정 삭제 후 <code class="plain">Apple</code> 또는 <code class="plain">Google</code>이 알려 주는 환불을 처리하는 데도 필요합니다. 따라서 스토어 거래 기록(거래 <code class="plain">ID</code>, 상품, 날짜)과 루띠 내역(금액과 구매 항목)을 보관합니다. 이 기록에서 이름은 지워지며, 이름·기기·<code class="plain">Game Center</code>·<code class="plain">Apple ID</code>와 더 이상 연결되지 않는 무작위 계정 번호에만 연결됩니다.</li>
   <li>이용 제한 회피를 막기 위해 이용 제한된 계정의 보안 기록을 일방향 해시로만 보관합니다. 연결 코드 같은 짧은 기술 기록은 몇 분 안에 자동으로 만료됩니다.</li>
   <li>게임을 이용할 수 없다면 표시 이름을 적어 <code class="plain">tonyzorz@naver.com</code>으로 메일을 보내 주세요. 같은 방식으로 보통 30일 이내에 삭제합니다.</li>
+  <li><code class="plain">Unity</code>가 보유한 구매 정보의 삭제를 원하시면 <code class="plain">tonyzorz@naver.com</code>으로 연락해 주세요. 요청을 <code class="plain">Unity</code>에 전달합니다.</li>
 </ul>
 </div>
 
@@ -282,13 +285,15 @@ policies.</p>
   <li>Purchase and payment records are kept for 5 years, as Korean e-commerce law requires.</li>
   <li>Records of refunds and moderation (for example a rejected name or a suspended account) are kept as long as needed to prevent abuse.</li>
   <li>Advertising and analytics data are kept by Google under its own retention policies.</li>
+  <li>Purchase details sent to Unity are kept by Unity as long as it needs them to run the shop service; its service logs are kept for 30 days.</li>
 </ul>
 
 <h3>11.10 Services used by Mossy Tale</h3>
 <ul>
   <li>Amazon Web Services (server and storage, Seoul region): <a href="https://aws.amazon.com/privacy/">aws.amazon.com/privacy</a></li>
   <li>Apple (App Store purchases, Sign in with Apple, Game Center, App Tracking Transparency): <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
-  <li>Google (AdMob, User Messaging Platform, Firebase Analytics): <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+  <li>Google (Google Play purchases, AdMob, User Messaging Platform, Firebase Analytics): <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+  <li>Unity Technologies (the shop software Unity In-App Purchasing, see 11.5): <a href="https://unity.com/legal/privacy-policy">unity.com/legal/privacy-policy</a></li>
 </ul>
 <p>Mossy Tale does not use Unity Ads or Firebase Crashlytics.</p>
 
@@ -303,10 +308,10 @@ policies.</p>
 <h2 id="korea">12. Notice for players in the Republic of Korea</h2>
 <p>For Mossy Tale, Tony Works handles personal information under the Personal Information Protection Act as follows.</p>
 <ul>
-  <li><strong>Items collected:</strong> account ID, device key, display names, character looks, game progress, purchase and refund records, the Sign in with Apple or Game Center link (one-way hash), consent choices, technical logs, and the advertising and analytics data described in 11.6 and 11.7.</li>
+  <li><strong>Items collected:</strong> account ID, device key, display names, character looks, game progress, purchase and refund records, the Sign in with Apple or Game Center link (one-way hash), consent choices, technical logs, the purchase and device details described in 11.5, and the advertising and analytics data described in 11.6 and 11.7.</li>
   <li><strong>Purposes:</strong> providing the game and cloud backup, verifying and restoring purchases, handling refunds, leaderboards, preventing abuse, optional ads and improving the service.</li>
   <li><strong>Retention:</strong> until you delete your data or your account; purchase records for 5 years under the Act on the Consumer Protection in Electronic Commerce.</li>
-  <li><strong>Entrusted processing and overseas transfer:</strong> Amazon Web Services (server, Seoul region); Google LLC (USA: ads, consent and analytics, sent over the network while you play); Apple Inc. (USA: purchases and Sign in with Apple). You can refuse ad tracking and analytics as described above and still play the Game.</li>
+  <li><strong>Entrusted processing and overseas transfer:</strong> Amazon Web Services (server, Seoul region); Google LLC (USA: Google Play purchases, ads, consent and analytics, sent over the network while you play); Apple Inc. (USA: purchases and Sign in with Apple); Unity Technologies (USA, contact DPO@unity3d.com: purchase details and technical device details as described in 11.5, sent over the network when you buy something, to run the shop software and for sales statistics, kept as long as Unity needs them to run that service). You can refuse ad tracking and analytics as described above and still play the Game; if you do not want purchase details to go to Unity, you can play without buying anything.</li>
   <li><strong>Your rights:</strong> you may ask us to show, correct, delete or stop processing your personal information by email. We answer without delay.</li>
   <li><strong>Destruction:</strong> data whose retention period has ended is deleted from our servers so that it cannot be restored.</li>
   <li><strong>Privacy officer:</strong> Taewon Yoon (윤태원), Tony Works, tonyzorz@naver.com</li>
@@ -325,12 +330,19 @@ policies.</p>
 <ul>
   <li>저희는 Google 애널리틱스의 Google 신호(Google signals)를 사용합니다. Google 계정에 로그인되어 있고 Google 설정에서 광고 개인 최적화를 허용한 플레이어의 경우, Google이 연령대, 성별, 관심분야 같은 집계 정보를 분석 보고서에 더할 수 있습니다. 저희는 이 정보를 많은 플레이어의 합계로만 보며 개별 플레이어 단위로는 보지 않고, 애널리틱스 데이터를 광고 개인 최적화에 사용하지 않습니다. Google 계정의 설정은 myadcenter.google.com 에서 끌 수 있으며, 게임 안의 설정 &rarr; 데이터에서 플레이 분석을 끌 수 있습니다.</li>
 </ul>
+<p><strong>모시 테일의 구매와 Unity 상점 소프트웨어</strong></p>
+<ul>
+  <li>구매는 Apple App Store(iPhone, iPad) 또는 Google Play(Android)를 통해 이루어집니다. 당사 서버는 Apple 또는 Google을 통해 구매를 확인하며, 카드나 결제 수단 정보는 받지 않습니다.</li>
+  <li>현금으로 상품을 구매하면 게임에 포함된 상점 소프트웨어(Unity In-App Purchasing)가 구매 정보(상품, 가격, 거래 번호, 스토어 영수증)와 기기 및 앱의 기술 정보(모델, 운영체제 버전, 언어, 앱 버전, 설치 시각, Apple이 당사 앱용으로 기기에 부여한 식별자 또는 앱 설치 식별자 등)를 Unity Technologies(미국, DPO@unity3d.com)에도 전송합니다. iPhone과 iPad에서는 영수증에 무작위 계정 ID로 만든 식별자도 포함됩니다. Unity 서버는 IP 주소로 국가를 확인합니다.</li>
+  <li>Unity는 이 정보를 상점 소프트웨어 운영과 판매 통계에 사용하며, 서비스 운영에 필요한 기간 동안 보관합니다(서비스 로그는 30일). 카드 정보는 포함되지 않고 광고에 사용되지 않습니다.</li>
+  <li>플레이 분석을 꺼도 구매할 때마다 전송됩니다. 구매하지 않으면 구매 정보는 전송되지 않으며, 구매하지 않아도 게임을 이용할 수 있습니다. 스토어에서 구매를 복원하는 경우 등에는 같은 구매 정보가 나중에 다시 전송될 수 있습니다.</li>
+</ul>
 </div>
 
 <h2 id="japan">13. Notice for players in Japan</h2>
 <ul>
   <li>Tony Works handles personal information under the Act on the Protection of Personal Information (APPI).</li>
-  <li>Personal information is stored on Amazon Web Services in the Republic of Korea and is also processed by Google LLC (USA) and Apple Inc. (USA) as described above. These countries have their own data protection laws, and these companies protect data under their published privacy policies.</li>
+  <li>Personal information is stored on Amazon Web Services in the Republic of Korea and is also processed by Google LLC (USA), Apple Inc. (USA) and, when you buy something, Unity Technologies (USA) as described above. These countries have their own data protection laws, and these companies protect data under their published privacy policies.</li>
   <li>For requests to disclose, correct, delete or stop using your personal information, contact tonyzorz@naver.com.</li>
   <li>Business information (特定商取引法に基づく表記) is on our <a href="terms.html#seller">Terms page</a> and in the Game under Settings &rarr; Legal.</li>
 </ul>
@@ -338,6 +350,13 @@ policies.</p>
 <p><strong>モッシーテイルの Google シグナル</strong></p>
 <ul>
   <li>当社は Google アナリティクスの Google シグナルを有効にしています。Google アカウントにログインし、Google の設定で広告のカスタマイズを許可しているプレイヤーについて、Google が年齢層・性別・興味関心などの集計情報を分析レポートに加えることがあります。当社はこれらを多数のプレイヤーの合計としてのみ確認し、個々のプレイヤー単位では確認しません。また、アナリティクスのデータを広告のカスタマイズには使用しません。Google アカウントでの設定は myadcenter.google.com で無効にでき、ゲーム内の設定 &rarr; データでプレイ分析を無効にできます。</li>
+</ul>
+<p><strong>モッシーテイルの購入と Unity のショップ用ソフトウェア</strong></p>
+<ul>
+  <li>購入は Apple App Store(iPhone、iPad)または Google Play(Android)を通じて行われます。当社のサーバーは Apple または Google を通じて購入を確認し、カードなどの支払い情報は受け取りません。</li>
+  <li>現金で商品を購入すると、ゲームに組み込まれたショップ用ソフトウェア(Unity In-App Purchasing)が、購入情報(商品、価格、取引番号、ストアのレシート)と端末およびアプリの技術情報(機種、OS のバージョン、言語、アプリのバージョン、インストール日時、Apple が当社アプリ用に端末へ割り当てる識別子またはインストールごとの識別子など)を Unity Technologies(米国、DPO@unity3d.com)にも送信します。iPhone と iPad では、ランダムなアカウント ID から作られた識別子もレシートに含まれます。Unity のサーバーは IP アドレスから国を判別します。</li>
+  <li>Unity はこれをショップ用ソフトウェアの運営と売上統計に使用し、サービスの運営に必要な期間保管します(サービスログは 30 日間)。カード情報は含まれず、広告には使用されません。</li>
+  <li>プレイ分析をオフにしていても、購入のたびに送信されます。購入しない場合、購入情報は送信されません。ストアで購入を復元したときなどに、同じ購入情報が後から再び送信されることがあります。</li>
 </ul>
 </div>
 
