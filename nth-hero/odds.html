@@ -56,8 +56,8 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <p><small>* 조잡한 룬: 게임 안에서 무료로 얻는 룬 (판매하지 않음) / <span lang="ja">粗いルーン：ゲーム内で無料で手に入るルーン（販売しません）</span> / free in play, never sold.
 유료 룬은 벨기에와 브라질에서 판매하지 않아요. / <span lang="ja">有料ルーンはベルギーとブラジルでは販売しません。</span> / Paid runes are not sold in Belgium or Brazil.
 천장: 표시된 횟수째 사용에서 반드시 등급이 오릅니다 / <span lang="ja">天井：表示された回数目の使用で必ず等級が上がります</span> / pity: the step is sure on that use.
-2·3번째 줄은 25.0000% 확률로 세트 등급, 그 외에는 한 등급 아래 / <span lang="ja">2・3行目は25.0000%の確率でセットの等級、それ以外は1つ下の等級</span> / lines 2 and 3: the set's grade 25.0000%, else one grade lower.
-3.0 ~ 5.0.1: 이미 붙은 종류는 다음 줄에서 원래 확률의 50.0000% / <span lang="ja">すでに付いている種類は、次の行では元の確率の50.0000%</span> / a type already on the item is 50.0000% as likely for the next line.
+2·3번째 줄은 25.0000% 확률로 세트 등급, 그 외에는 한 등급 아래 (추가 줄은 에픽보다 낮아지지 않아요) / <span lang="ja">2・3行目は25.0000%の確率でセットの等級、それ以外は1つ下の等級（追加行はエピックより下にはなりません）</span> / lines 2 and 3: the set's grade 25.0000%, else one grade lower (Extra lines never go below Epic).
+3.0 ~ 5.0.1: 이미 붙은 종류는 다음 줄에서 원래 확률의 50.0000%로 계산하고, 합계가 다시 100%가 되도록 모든 확률을 같은 비율로 높여요 / <span lang="ja">すでに付いている種類は、次の行では元の確率の50.0000%として計算し、合計がまた100%になるように、すべての確率を同じ割合で上げます</span> / for the next line, a type already on the item counts with 50.0000% of its chance; then all chances are raised by the same factor, so that they make 100% again.
 앱 버전 5.0.2부터 모든 장비와 정령의 줄을 전설 등급까지 올릴 수 있어요. 그 이전 버전에서는 요구 레벨 25 미만 장비는 에픽까지 / <span lang="ja">アプリのバージョン5.0.2から、すべての装備と精霊の行をレジェンダリーまで上げられます。それより前のバージョンでは、必要Lv 25未満の装備はエピックまで</span> / from app version 5.0.2 runes can lift the lines of any gear and any spirit to Legendary; in earlier versions gear under Req Lv 25 tops out at Epic.</small></p>
 <section id="lines-7-0">
 <h2>6.0+: 얼굴 <span lang="ja">顔</span> <small>Face</small>, 기념품 <span lang="ja">お守り</span> <small>Keepsake</small></h2>
@@ -282,7 +282,7 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <p>앱 버전 6.0부터 모든 룬이 이 표로 뽑아요. 앱을 켠 뒤 서버에 연결되기 전에는 3.0 ~ 5.0.1의 표로 뽑고, 룬 화면은 언제나 지금 쓰는 표를 보여 줘요. / <span lang="ja">アプリのバージョン6.0から、すべてのルーンがこの表で抽選されます。起動してからサーバーにつながるまでは3.0 ~ 5.0.1の表で抽選され、ルーン画面にはいつも今使われている表が出ます。</span> / from app version 6.0 every rune rolls with this table. After the app starts and until it has reached the server it rolls with the table for 3.0 ~ 5.0.1; the rune screen always shows the table in use.</p>
 <p>이제 줄의 종류마다 나오는 확률이 서로 달라요. / <span lang="ja">行の種類ごとに、出る確率が異なるようになりました。</span> / the kinds of lines now have different chances.</p>
 <p>한 칸 안의 종류는 적힌 확률로 나와요. 같은 종류가 또 나올 수 있어요. 이미 붙은 종류도 다음 줄에서 확률이 그대로예요. / <span lang="ja">1つの欄の種類は、書かれた確率で出ます。同じ種類がまた出ることもあります。すでに付いている種類も、次の行で確率は変わりません。</span> / each kind in a cell comes with the chance written there. The same kind can come again. A kind already on the item keeps its full chance for the next line.</p>
-<p>2·3번째 줄은 / <span lang="ja">2・3行目は</span> / lines 2 and 3: 25.0000%: 세트 등급, 그 외에는 한 등급 아래 / <span lang="ja">セットの等級、それ以外は1つ下の等級</span> / the set's grade, else one grade lower.</p>
+<p>2·3번째 줄은 / <span lang="ja">2・3行目は</span> / lines 2 and 3: 25.0000%: 세트 등급, 그 외에는 한 등급 아래 (추가 줄은 에픽보다 낮아지지 않아요) / <span lang="ja">セットの等級、それ以外は1つ下の等級（追加行はエピックより下にはなりません）</span> / the set's grade, else one grade lower (Extra lines never go below Epic).</p>
 <p>ClassStatPercent: 장비의 직업 스탯이에요. 직업이 없는 장비와 정령은 내 영웅의 직업, 초보자는 전사로 봐요. / <span lang="ja">ClassStatPercent：装備の職業のステータスです。職業のない装備と精霊は自分の英雄の職業、見習いは戦士として扱います。</span> / ClassStatPercent: the stat of the item's class. For gear without a class and for spirits it is your hero's class; a Novice counts as a Warrior.</p>
 <h3>장비 / <span lang="ja">装備</span> / Gear</h3>
 <table><tr><th>부위 / <span lang="ja">部位</span> / Slot</th><th>요구 레벨 / <span lang="ja">必要Lv</span> / Req Lv</th><th>레어<br><span lang="ja">レア</span><br><small>Rare</small></th><th>에픽<br><span lang="ja">エピック</span><br><small>Epic</small></th><th>유니크<br><span lang="ja">ユニーク</span><br><small>Unique</small></th><th>전설<br><span lang="ja">レジェンダリー</span><br><small>Legendary</small></th><th>고대<br><span lang="ja">エンシェント</span><br><small>Ancient</small></th></tr>
@@ -470,7 +470,7 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <p>앱 버전 5.0.2부터 모든 룬이 이 표로 뽑아요. 앱을 켠 뒤 서버에 연결되기 전에는 3.0 ~ 5.0.1의 표로 뽑고, 룬 화면은 언제나 지금 쓰는 표를 보여 줘요. / <span lang="ja">アプリのバージョン5.0.2から、すべてのルーンがこの表で抽選されます。起動してからサーバーにつながるまでは3.0 ~ 5.0.1の表で抽選され、ルーン画面にはいつも今使われている表が出ます。</span> / from app version 5.0.2 every rune rolls with this table. After the app starts and until it has reached the server it rolls with the table for 3.0 ~ 5.0.1; the rune screen always shows the table in use.</p>
 <p>이제 줄의 종류마다 나오는 확률이 서로 달라요. / <span lang="ja">行の種類ごとに、出る確率が異なるようになりました。</span> / the kinds of lines now have different chances.</p>
 <p>한 칸 안의 종류는 적힌 확률로 나와요. 같은 종류가 또 나올 수 있어요. 이미 붙은 종류도 다음 줄에서 확률이 그대로예요. / <span lang="ja">1つの欄の種類は、書かれた確率で出ます。同じ種類がまた出ることもあります。すでに付いている種類も、次の行で確率は変わりません。</span> / each kind in a cell comes with the chance written there. The same kind can come again. A kind already on the item keeps its full chance for the next line.</p>
-<p>2·3번째 줄은 / <span lang="ja">2・3行目は</span> / lines 2 and 3: 25.0000%: 세트 등급, 그 외에는 한 등급 아래 / <span lang="ja">セットの等級、それ以外は1つ下の等級</span> / the set's grade, else one grade lower.</p>
+<p>2·3번째 줄은 / <span lang="ja">2・3行目は</span> / lines 2 and 3: 25.0000%: 세트 등급, 그 외에는 한 등급 아래 (추가 줄은 에픽보다 낮아지지 않아요) / <span lang="ja">セットの等級、それ以外は1つ下の等級（追加行はエピックより下にはなりません）</span> / the set's grade, else one grade lower (Extra lines never go below Epic).</p>
 <p>ClassStatPercent: 장비의 직업 스탯이에요. 직업이 없는 장비와 정령은 내 영웅의 직업, 초보자는 전사로 봐요. / <span lang="ja">ClassStatPercent：装備の職業のステータスです。職業のない装備と精霊は自分の英雄の職業、見習いは戦士として扱います。</span> / ClassStatPercent: the stat of the item's class. For gear without a class and for spirits it is your hero's class; a Novice counts as a Warrior.</p>
 <h3>장비 / <span lang="ja">装備</span> / Gear</h3>
 <table><tr><th>부위 / <span lang="ja">部位</span> / Slot</th><th>요구 레벨 / <span lang="ja">必要Lv</span> / Req Lv</th><th>레어<br><span lang="ja">レア</span><br><small>Rare</small></th><th>에픽<br><span lang="ja">エピック</span><br><small>Epic</small></th><th>유니크<br><span lang="ja">ユニーク</span><br><small>Unique</small></th><th>전설<br><span lang="ja">レジェンダリー</span><br><small>Legendary</small></th></tr>
@@ -776,8 +776,8 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <p><small>* 조잡한 룬: 게임 안에서 무료로 얻는 룬 (판매하지 않음) / <span lang="ja">粗いルーン：ゲーム内で無料で手に入るルーン（販売しません）</span> / free in play, never sold.
 유료 룬은 벨기에와 브라질에서 판매하지 않아요. / <span lang="ja">有料ルーンはベルギーとブラジルでは販売しません。</span> / Paid runes are not sold in Belgium or Brazil.
 천장: 표시된 횟수째 사용에서 반드시 등급이 오릅니다 / <span lang="ja">天井：表示された回数目の使用で必ず等級が上がります</span> / pity: the step is sure on that use.
-2·3번째 줄은 25.0000% 확률로 세트 등급, 그 외에는 한 등급 아래 / <span lang="ja">2・3行目は25.0000%の確率でセットの等級、それ以外は1つ下の等級</span> / lines 2 and 3: the set's grade 25.0000%, else one grade lower.
-이미 붙은 종류는 다음 줄에서 원래 확률의 50.0000% / <span lang="ja">すでに付いている種類は、次の行では元の確率の50.0000%</span> / a type already on the item is 50.0000% as likely for the next line.
+2·3번째 줄은 25.0000% 확률로 세트 등급, 그 외에는 한 등급 아래 (추가 줄은 에픽보다 낮아지지 않아요) / <span lang="ja">2・3行目は25.0000%の確率でセットの等級、それ以外は1つ下の等級（追加行はエピックより下にはなりません）</span> / lines 2 and 3: the set's grade 25.0000%, else one grade lower (Extra lines never go below Epic).
+이미 붙은 종류는 다음 줄에서 원래 확률의 50.0000%로 계산하고, 합계가 다시 100%가 되도록 모든 확률을 같은 비율로 높여요 / <span lang="ja">すでに付いている種類は、次の行では元の確率の50.0000%として計算し、合計がまた100%になるように、すべての確率を同じ割合で上げます</span> / for the next line, a type already on the item counts with 50.0000% of its chance; then all chances are raised by the same factor, so that they make 100% again.
 요구 레벨 25 미만 장비는 에픽까지 / <span lang="ja">必要Lv 25未満の装備はエピックまで</span> / gear under Req Lv 25 tops out at Epic.</small></p>
 <section id="lines-2-0-3">
 <h2>부위별 줄 종류 확률 / <span lang="ja">部位別・等級別の行の種類の確率</span> / Line chances by slot and grade (2.0.3)</h2>
@@ -877,8 +877,8 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <p><small>* 조잡한 룬: 게임 안에서 무료로 얻는 룬 (판매하지 않음) / <span lang="ja">粗いルーン：ゲーム内で無料で手に入るルーン（販売しません）</span> / free in play, never sold.
 유료 룬은 벨기에와 브라질에서 판매하지 않아요. / <span lang="ja">有料ルーンはベルギーとブラジルでは販売しません。</span> / Paid runes are not sold in Belgium or Brazil.
 천장: 표시된 횟수째 사용에서 반드시 등급이 오릅니다 / <span lang="ja">天井：表示された回数目の使用で必ず等級が上がります</span> / pity: the step is sure on that use.
-2·3번째 줄은 25.0000% 확률로 세트 등급, 그 외에는 한 등급 아래 / <span lang="ja">2・3行目は25.0000%の確率でセットの等級、それ以外は1つ下の等級</span> / lines 2 and 3: the set's grade 25.0000%, else one grade lower.
-이미 붙은 종류는 다음 줄에서 원래 확률의 50.0000% / <span lang="ja">すでに付いている種類は、次の行では元の確率の50.0000%</span> / a type already on the item is 50.0000% as likely for the next line.
+2·3번째 줄은 25.0000% 확률로 세트 등급, 그 외에는 한 등급 아래 (추가 줄은 에픽보다 낮아지지 않아요) / <span lang="ja">2・3行目は25.0000%の確率でセットの等級、それ以外は1つ下の等級（追加行はエピックより下にはなりません）</span> / lines 2 and 3: the set's grade 25.0000%, else one grade lower (Extra lines never go below Epic).
+이미 붙은 종류는 다음 줄에서 원래 확률의 50.0000%로 계산하고, 합계가 다시 100%가 되도록 모든 확률을 같은 비율로 높여요 / <span lang="ja">すでに付いている種類は、次の行では元の確率の50.0000%として計算し、合計がまた100%になるように、すべての確率を同じ割合で上げます</span> / for the next line, a type already on the item counts with 50.0000% of its chance; then all chances are raised by the same factor, so that they make 100% again.
 요구 레벨 25 미만 장비는 에픽까지 / <span lang="ja">必要Lv 25未満の装備はエピックまで</span> / gear under Req Lv 25 tops out at Epic.</small></p>
 <section id="lines-2-0-2">
 <h2>부위별 줄 종류 확률 / <span lang="ja">部位別・等級別の行の種類の確率</span> / Line chances by slot and grade (2.0.2)</h2>
@@ -927,6 +927,11 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <tr><td>에픽</td><td>1.0000%</td></tr>
 <tr><td>전설</td><td>0.2000%</td></tr>
 </table>
+<h4>14번째 티켓마다</h4>
+<table>
+<tr><td>에픽</td><td>99.8000%</td></tr>
+<tr><td>전설</td><td>0.2000%</td></tr>
+</table>
 <h4>4번째 승리</h4>
 <table>
 <tr><td>일반</td><td>69.8000%</td></tr>
@@ -955,14 +960,191 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <tr><td>100% 글리프</td><td>100.0000%</td></tr>
 </table>
 <h4>4번째 승리</h4>
-<p>60% 글리프는 첫 티켓부터 한 장 걸러 들어 있어요. 나머지에는 스톤이 있어요.</p>
+<p>60% 글리프는 첫 티켓부터 한 장 걸러 들어 있어요. 나머지에는 스톤이 있어요. 첫 글리프 티켓에 스톤이 들어 있었다면, 60% 글리프는 2, 4, 6, 8…번째 티켓에 있어요.</p>
 <table>
-<tr><td>60% 글리프</td><td>100.0000%</td></tr>
+<tr><td>1, 3, 5, 7… 번째 티켓: 60% 글리프</td><td>100.0000%</td></tr>
+<tr><td>2, 4, 6, 8… 번째 티켓: 스톤</td><td>100.0000%</td></tr>
 </table>
 <h4>6번째 승리</h4>
 <table>
 <tr><td>10% 글리프</td><td>3.0000%</td></tr>
+<tr><td>글리프 없음</td><td>97.0000%</td></tr>
 </table>
+<h4>단계의 첫 승리</h4>
+<p>단계마다 한 번: 모든 지역의 2, 6번째 단계.</p>
+<table>
+<tr><td>60% 글리프 x1</td><td>100.0000%</td></tr>
+</table>
+<h4>100% 글리프</h4>
+<table>
+<tr><td>성공 확률</td><td>100.0000%</td></tr>
+</table>
+<h4>100% 글리프: 성공하면</h4>
+<p>+1은 한 단계예요. 한 단계가 내 장비에서 얼마인지는 글리프 화면에 나와요.</p>
+<p>장비가 얻을 수 있는 두 번째 스탯은 모두 같은 확률이에요.</p>
+<p>AGI: 무기, 가드, 투구, 갑옷, 장갑, 벨트, 망토, 목걸이, 귀걸이, 반지, 얼굴, 기념품</p>
+<table>
+<tr><td>+1</td><td>100.0000%</td></tr>
+</table>
+<table>
+<tr><td>두 번째 스탯 +1</td><td>10.0000%</td></tr>
+<tr><td>두 번째 스탯 없음</td><td>90.0000%</td></tr>
+</table>
+<h4>100% 글리프: 성공하면</h4>
+<p>주 능력치: 무기</p>
+<p>모든 스탯</p>
+<p>공격력: 장갑</p>
+<table>
+<tr><td>+1</td><td>85.0000%</td></tr>
+<tr><td>+2</td><td>15.0000%</td></tr>
+</table>
+<h4>100% 글리프: 성공하면</h4>
+<p>이 글리프에서 위에 적지 않은 모든 능력치와 부위</p>
+<table>
+<tr><td>+1</td><td>85.0000%</td></tr>
+<tr><td>+2</td><td>15.0000%</td></tr>
+</table>
+<table>
+<tr><td>두 번째 스탯 +1</td><td>8.5000%</td></tr>
+<tr><td>두 번째 스탯 없음</td><td>91.5000%</td></tr>
+</table>
+<h4>60% 글리프</h4>
+<table>
+<tr><td>성공 확률</td><td>60.0000%</td></tr>
+<tr><td>칸 하나가 불탐</td><td>40.0000%</td></tr>
+</table>
+<h4>60% 글리프: 성공하면</h4>
+<p>공격력: 무기</p>
+<table>
+<tr><td>+1</td><td>25.0000%</td></tr>
+<tr><td>+2</td><td>50.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+</table>
+<table>
+<tr><td>주 능력치 +1</td><td>100.0000%</td></tr>
+</table>
+<table>
+<tr><td>두 번째 스탯 +1</td><td>11.2500%</td></tr>
+<tr><td>두 번째 스탯 없음</td><td>88.7500%</td></tr>
+</table>
+<h4>60% 글리프: 성공하면</h4>
+<p>AGI: 무기, 가드, 투구, 갑옷, 장갑, 벨트, 망토, 목걸이, 귀걸이, 반지, 얼굴, 기념품</p>
+<table>
+<tr><td>+1</td><td>50.0000%</td></tr>
+<tr><td>+2</td><td>50.0000%</td></tr>
+</table>
+<table>
+<tr><td>두 번째 스탯 +1</td><td>15.0000%</td></tr>
+<tr><td>두 번째 스탯 없음</td><td>85.0000%</td></tr>
+</table>
+<h4>60% 글리프: 성공하면</h4>
+<p>주 능력치: 무기</p>
+<p>모든 스탯</p>
+<p>공격력: 장갑</p>
+<table>
+<tr><td>+1</td><td>25.0000%</td></tr>
+<tr><td>+2</td><td>50.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+</table>
+<h4>60% 글리프: 성공하면</h4>
+<p>이 글리프에서 위에 적지 않은 모든 능력치와 부위</p>
+<table>
+<tr><td>+1</td><td>25.0000%</td></tr>
+<tr><td>+2</td><td>50.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+</table>
+<table>
+<tr><td>두 번째 스탯 +1</td><td>15.0000%</td></tr>
+<tr><td>두 번째 스탯 없음</td><td>85.0000%</td></tr>
+</table>
+<h4>10% 글리프</h4>
+<table>
+<tr><td>성공 확률</td><td>10.0000%</td></tr>
+<tr><td>칸 하나가 불탐</td><td>90.0000%</td></tr>
+</table>
+<h4>10% 글리프: 성공하면</h4>
+<p>공격력: 무기</p>
+<table>
+<tr><td>+3</td><td>20.0000%</td></tr>
+<tr><td>+4</td><td>20.0000%</td></tr>
+<tr><td>+5</td><td>20.0000%</td></tr>
+<tr><td>+6</td><td>20.0000%</td></tr>
+<tr><td>+7</td><td>20.0000%</td></tr>
+</table>
+<table>
+<tr><td>주 능력치 +3</td><td>100.0000%</td></tr>
+</table>
+<table>
+<tr><td>두 번째 스탯 +1</td><td>10.0000%</td></tr>
+<tr><td>두 번째 스탯 +2</td><td>6.6667%</td></tr>
+<tr><td>두 번째 스탯 +3</td><td>3.3333%</td></tr>
+<tr><td>두 번째 스탯 없음</td><td>80.0000%</td></tr>
+</table>
+<h4>10% 글리프: 성공하면</h4>
+<p>주 능력치: 무기</p>
+<p>모든 스탯: 무기, 가드, 투구, 갑옷</p>
+<table>
+<tr><td>+3</td><td>20.0000%</td></tr>
+<tr><td>+4</td><td>20.0000%</td></tr>
+<tr><td>+5</td><td>20.0000%</td></tr>
+<tr><td>+6</td><td>20.0000%</td></tr>
+<tr><td>+7</td><td>20.0000%</td></tr>
+</table>
+<h4>10% 글리프: 성공하면</h4>
+<p>공격력: 장갑</p>
+<p>모든 스탯: 장갑, 신발, 벨트, 망토, 목걸이, 귀걸이, 반지, 얼굴, 기념품</p>
+<table>
+<tr><td>+2</td><td>45.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+<tr><td>+4</td><td>15.0000%</td></tr>
+<tr><td>+5</td><td>15.0000%</td></tr>
+</table>
+<h4>10% 글리프: 성공하면</h4>
+<p>AGI: 무기, 가드, 투구, 갑옷, 장갑, 벨트, 망토, 목걸이, 귀걸이, 반지, 얼굴, 기념품</p>
+<table>
+<tr><td>+2</td><td>50.0000%</td></tr>
+<tr><td>+3</td><td>30.0000%</td></tr>
+<tr><td>+4</td><td>20.0000%</td></tr>
+</table>
+<table>
+<tr><td>두 번째 스탯 +1</td><td>8.3333%</td></tr>
+<tr><td>두 번째 스탯 +2</td><td>8.3333%</td></tr>
+<tr><td>두 번째 스탯 +3</td><td>8.3333%</td></tr>
+<tr><td>두 번째 스탯 없음</td><td>75.0000%</td></tr>
+</table>
+<h4>10% 글리프: 성공하면</h4>
+<p>LUK: 무기, 가드, 투구, 갑옷</p>
+<p>HP: 무기, 가드, 투구, 갑옷</p>
+<p>방어력: 가드, 투구, 갑옷</p>
+<p>주 능력치: 가드, 투구, 갑옷</p>
+<table>
+<tr><td>+3</td><td>20.0000%</td></tr>
+<tr><td>+4</td><td>20.0000%</td></tr>
+<tr><td>+5</td><td>20.0000%</td></tr>
+<tr><td>+6</td><td>20.0000%</td></tr>
+<tr><td>+7</td><td>20.0000%</td></tr>
+</table>
+<table>
+<tr><td>두 번째 스탯 +1</td><td>8.3333%</td></tr>
+<tr><td>두 번째 스탯 +2</td><td>8.3333%</td></tr>
+<tr><td>두 번째 스탯 +3</td><td>8.3333%</td></tr>
+<tr><td>두 번째 스탯 없음</td><td>75.0000%</td></tr>
+</table>
+<h4>10% 글리프: 성공하면</h4>
+<p>이 글리프에서 위에 적지 않은 모든 능력치와 부위</p>
+<table>
+<tr><td>+2</td><td>45.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+<tr><td>+4</td><td>15.0000%</td></tr>
+<tr><td>+5</td><td>15.0000%</td></tr>
+</table>
+<table>
+<tr><td>두 번째 스탯 +1</td><td>8.3333%</td></tr>
+<tr><td>두 번째 스탯 +2</td><td>8.3333%</td></tr>
+<tr><td>두 번째 스탯 +3</td><td>8.3333%</td></tr>
+<tr><td>두 번째 스탯 없음</td><td>75.0000%</td></tr>
+</table>
+<p>여기에 없는 승리의 보상은 정해진 양의 스톤이에요.</p>
 <h3>룬</h3>
 <h4>2번째 승리</h4>
 <table>
@@ -976,6 +1158,12 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <table>
 <tr><td>조잡한 룬</td><td>100.0000%</td></tr>
 </table>
+<h4>단계의 첫 승리</h4>
+<p>단계마다 한 번: 모든 지역의 1, 3, 5, 7, 9번째 단계.</p>
+<table>
+<tr><td>조잡한 룬 x2</td><td>100.0000%</td></tr>
+</table>
+<p>여기에 없는 승리의 보상은 정해진 양의 스톤이에요.</p>
 <p>6번째 승리의 룬은 7번째 지역의 보스부터 나와요. 그 전에는 스톤이에요.</p>
 <h3>장비의 별</h3>
 <table>
@@ -986,12 +1174,14 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <tr><td>에픽</td><td>0.0000%</td><td>60.0000%</td><td>30.0000%</td><td>9.9500%</td><td>0.0500%</td></tr>
 <tr><td>전설</td><td>0.0000%</td><td>0.0000%</td><td>90.0000%</td><td>9.9500%</td><td>0.0500%</td></tr>
 </table>
+<p>별 2, 3, 4개는 101가지 보너스 크기가 모두 같은 확률이에요(0.9901%). 별 1개는 가장 작은 크기가 50.4950%, 별 5개는 가장 큰 크기가 50.4950%이고, 나머지 50가지 크기는 각각 0.9901%예요.</p>
 <h3>장비 줄의 등급</h3>
 <table>
 <tr><td>필요 레벨</td><td>레어</td><td>에픽</td><td>유니크</td><td>전설</td></tr>
 <tr><td>1+</td><td>65.0000%</td><td>35.0000%</td><td>0.0000%</td><td>0.0000%</td></tr>
 <tr><td>25+</td><td>65.0000%</td><td>28.0000%</td><td>6.0000%</td><td>1.0000%</td></tr>
 </table>
+<p>첫 번째 룬 줄은 이 등급이에요. 그다음 줄은 25.0000% 확률로 같은 등급이고, 아니면 한 등급 낮아요. 레어보다 낮아지지는 않아요.</p>
 <h3>어떤 장비가 나오나요</h3>
 <p>장비의 레벨은 그 단계 보스의 레벨이에요. 하지만 가장 레벨이 높은 내 영웅보다 최대 25 높아요.</p>
 <h4>무기, 전사</h4>
@@ -1702,6 +1892,388 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <tr><td>Lv 380-384</td><td>재 깃털 귀걸이, 이른 빛 목걸이, 네 번째 눈금 반지</td><td>33.3333%</td></tr>
 <tr><td>Lv 385-398</td><td>재 깃털 귀걸이, 이른 빛 목걸이, 쐐기돌 반지</td><td>33.3333%</td></tr>
 </table>
+<p>승리마다 그 단계의 장비가 나와요.</p>
+<h3>별 능력치의 종류</h3>
+<h4>전사</h4>
+<table>
+<tr><td>가드: 방어력</td><td>100.0000%</td></tr>
+<tr><td>무기: STR</td><td>100.0000%</td></tr>
+<tr><td>망토: 스킬 발동률</td><td>100.0000%</td></tr>
+<tr><td>벨트: 최대 HP</td><td>100.0000%</td></tr>
+<tr><td>갑옷: 최대 HP</td><td>50.0000%</td></tr>
+<tr><td>갑옷: 방어력</td><td>50.0000%</td></tr>
+<tr><td>장갑: 치명타</td><td>100.0000%</td></tr>
+<tr><td>투구: 최대 HP</td><td>50.0000%</td></tr>
+<tr><td>투구: 방어력</td><td>50.0000%</td></tr>
+<tr><td>신발: AGI</td><td>100.0000%</td></tr>
+<tr><td>귀걸이: STR</td><td>33.3333%</td></tr>
+<tr><td>귀걸이: HP 스탯</td><td>16.6667%</td></tr>
+<tr><td>귀걸이: 최대 HP</td><td>16.6667%</td></tr>
+<tr><td>귀걸이: AGI</td><td>33.3333%</td></tr>
+<tr><td>목걸이: STR</td><td>33.3333%</td></tr>
+<tr><td>목걸이: HP 스탯</td><td>16.6667%</td></tr>
+<tr><td>목걸이: 최대 HP</td><td>16.6667%</td></tr>
+<tr><td>목걸이: AGI</td><td>33.3333%</td></tr>
+<tr><td>반지: STR</td><td>33.3333%</td></tr>
+<tr><td>반지: HP 스탯</td><td>16.6667%</td></tr>
+<tr><td>반지: 최대 HP</td><td>16.6667%</td></tr>
+<tr><td>반지: AGI</td><td>33.3333%</td></tr>
+</table>
+<h4>궁수</h4>
+<table>
+<tr><td>화살통: 치명타</td><td>100.0000%</td></tr>
+<tr><td>무기: DEX</td><td>100.0000%</td></tr>
+<tr><td>망토: 스킬 발동률</td><td>100.0000%</td></tr>
+<tr><td>벨트: 최대 HP</td><td>100.0000%</td></tr>
+<tr><td>갑옷: 최대 HP</td><td>50.0000%</td></tr>
+<tr><td>갑옷: 방어력</td><td>50.0000%</td></tr>
+<tr><td>장갑: 치명타</td><td>100.0000%</td></tr>
+<tr><td>투구: 최대 HP</td><td>50.0000%</td></tr>
+<tr><td>투구: 방어력</td><td>50.0000%</td></tr>
+<tr><td>신발: AGI</td><td>100.0000%</td></tr>
+<tr><td>귀걸이: DEX</td><td>33.3333%</td></tr>
+<tr><td>귀걸이: HP 스탯</td><td>16.6667%</td></tr>
+<tr><td>귀걸이: 최대 HP</td><td>16.6667%</td></tr>
+<tr><td>귀걸이: AGI</td><td>33.3333%</td></tr>
+<tr><td>목걸이: DEX</td><td>33.3333%</td></tr>
+<tr><td>목걸이: HP 스탯</td><td>16.6667%</td></tr>
+<tr><td>목걸이: 최대 HP</td><td>16.6667%</td></tr>
+<tr><td>목걸이: AGI</td><td>33.3333%</td></tr>
+<tr><td>반지: DEX</td><td>33.3333%</td></tr>
+<tr><td>반지: HP 스탯</td><td>16.6667%</td></tr>
+<tr><td>반지: 최대 HP</td><td>16.6667%</td></tr>
+<tr><td>반지: AGI</td><td>33.3333%</td></tr>
+</table>
+<h4>마법사</h4>
+<table>
+<tr><td>마도서: 스킬 발동률</td><td>100.0000%</td></tr>
+<tr><td>무기: INT</td><td>100.0000%</td></tr>
+<tr><td>망토: 스킬 발동률</td><td>100.0000%</td></tr>
+<tr><td>벨트: 최대 HP</td><td>100.0000%</td></tr>
+<tr><td>갑옷: 최대 HP</td><td>50.0000%</td></tr>
+<tr><td>갑옷: 방어력</td><td>50.0000%</td></tr>
+<tr><td>장갑: 치명타</td><td>100.0000%</td></tr>
+<tr><td>투구: 최대 HP</td><td>50.0000%</td></tr>
+<tr><td>투구: 방어력</td><td>50.0000%</td></tr>
+<tr><td>신발: AGI</td><td>100.0000%</td></tr>
+<tr><td>귀걸이: INT</td><td>33.3333%</td></tr>
+<tr><td>귀걸이: HP 스탯</td><td>16.6667%</td></tr>
+<tr><td>귀걸이: 최대 HP</td><td>16.6667%</td></tr>
+<tr><td>귀걸이: AGI</td><td>33.3333%</td></tr>
+<tr><td>목걸이: INT</td><td>33.3333%</td></tr>
+<tr><td>목걸이: HP 스탯</td><td>16.6667%</td></tr>
+<tr><td>목걸이: 최대 HP</td><td>16.6667%</td></tr>
+<tr><td>목걸이: AGI</td><td>33.3333%</td></tr>
+<tr><td>반지: INT</td><td>33.3333%</td></tr>
+<tr><td>반지: HP 스탯</td><td>16.6667%</td></tr>
+<tr><td>반지: 최대 HP</td><td>16.6667%</td></tr>
+<tr><td>반지: AGI</td><td>33.3333%</td></tr>
+</table>
+<h4>도적</h4>
+<table>
+<tr><td>가드: 방어력</td><td>100.0000%</td></tr>
+<tr><td>무기: LUK</td><td>100.0000%</td></tr>
+<tr><td>망토: 스킬 발동률</td><td>100.0000%</td></tr>
+<tr><td>벨트: 최대 HP</td><td>100.0000%</td></tr>
+<tr><td>갑옷: 최대 HP</td><td>50.0000%</td></tr>
+<tr><td>갑옷: 방어력</td><td>50.0000%</td></tr>
+<tr><td>장갑: 치명타</td><td>100.0000%</td></tr>
+<tr><td>투구: 최대 HP</td><td>50.0000%</td></tr>
+<tr><td>투구: 방어력</td><td>50.0000%</td></tr>
+<tr><td>신발: AGI</td><td>100.0000%</td></tr>
+<tr><td>귀걸이: LUK</td><td>33.3333%</td></tr>
+<tr><td>귀걸이: HP 스탯</td><td>16.6667%</td></tr>
+<tr><td>귀걸이: 최대 HP</td><td>16.6667%</td></tr>
+<tr><td>귀걸이: AGI</td><td>33.3333%</td></tr>
+<tr><td>목걸이: LUK</td><td>33.3333%</td></tr>
+<tr><td>목걸이: HP 스탯</td><td>16.6667%</td></tr>
+<tr><td>목걸이: 최대 HP</td><td>16.6667%</td></tr>
+<tr><td>목걸이: AGI</td><td>33.3333%</td></tr>
+<tr><td>반지: LUK</td><td>33.3333%</td></tr>
+<tr><td>반지: HP 스탯</td><td>16.6667%</td></tr>
+<tr><td>반지: 최대 HP</td><td>16.6667%</td></tr>
+<tr><td>반지: AGI</td><td>33.3333%</td></tr>
+</table>
+<h3>룬 줄의 수</h3>
+<table>
+<tr><td>일반</td><td>0</td></tr>
+<tr><td>고급</td><td>0</td></tr>
+<tr><td>레어</td><td>1</td></tr>
+<tr><td>에픽</td><td>2</td></tr>
+<tr><td>전설</td><td>3</td></tr>
+</table>
+<h4>가드 줄 (레어)</h4>
+<p>장비에 이미 있는 종류는 다음 줄에서 적힌 확률의 절반으로 계산하고, 합계가 다시 100%가 되도록 모든 확률을 같은 비율로 높여요. 범위 안의 모든 값이 같은 확률이에요: 0.1% 단위, 포인트는 1 단위.</p>
+<p>최대 HP 2.0-4.0%, 방어력 9.0-17.0%, 회피 2.0-3.0%</p>
+<table>
+<tr><td>종류마다</td><td>33.3333%</td></tr>
+</table>
+<h4>가드 줄 (에픽)</h4>
+<p>최대 HP 4.1-6.0%, 방어력 17.1-26.0%, 회피 3.1-5.0%, 받는 피해 2.0-4.0%, 흡혈 3.5-7.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
+<h4>가드 줄 (유니크)</h4>
+<p>최대 HP 6.1-8.0%, 방어력 26.1-34.0%, 회피 5.1-6.0%, 받는 피해 4.1-5.0%, 흡혈 7.1-9.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
+<h4>가드 줄 (전설)</h4>
+<p>최대 HP 8.1-9.0%, 방어력 34.1-38.0%, 회피 6.1-7.0%, 받는 피해 5.1-6.0%, 흡혈 9.1-10.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
+<h4>무기 줄 (레어)</h4>
+<p>피해 2.0-4.0%, 치명타 2.0-4.0%, 스킬 발동률 2.0-4.0%</p>
+<table>
+<tr><td>종류마다</td><td>33.3333%</td></tr>
+</table>
+<h4>무기 줄 (에픽)</h4>
+<p>피해 4.1-6.0%, 치명타 4.1-6.0%, 스킬 발동률 4.1-7.0%, 보스 피해 6.0-12.0%, 방어 무시 3.0-6.0%, 흡혈 3.5-7.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.6667%</td></tr>
+</table>
+<h4>무기 줄 (유니크)</h4>
+<p>피해 6.1-8.0%, 치명타 6.1-8.0%, 스킬 발동률 7.1-9.0%, 보스 피해 12.1-16.0%, 방어 무시 6.1-8.0%, 흡혈 7.1-9.0%, 치명타 피해 14.0-28.0%</p>
+<table>
+<tr><td>종류마다</td><td>14.2857%</td></tr>
+</table>
+<h4>무기 줄 (전설)</h4>
+<p>피해 8.1-9.0%, 치명타 8.1-9.0%, 스킬 발동률 9.1-10.0%, 보스 피해 16.1-18.0%, 방어 무시 8.1-9.0%, 흡혈 9.1-10.0%, 치명타 피해 28.1-31.0%</p>
+<table>
+<tr><td>종류마다</td><td>14.2857%</td></tr>
+</table>
+<h4>망토 줄 (레어)</h4>
+<p>최대 HP 2.0-4.0%, 방어력 9.0-17.0%, 회피 2.0-3.0%, 피해 2.0-4.0%, 스킬 발동률 2.0-4.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
+<h4>망토 줄 (에픽)</h4>
+<p>최대 HP 4.1-6.0%, 방어력 17.1-26.0%, 회피 3.1-5.0%, 피해 4.1-6.0%, 스킬 발동률 4.1-7.0%, 받는 피해 2.0-4.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.6667%</td></tr>
+</table>
+<h4>망토 줄 (유니크)</h4>
+<p>최대 HP 6.1-8.0%, 방어력 26.1-34.0%, 회피 5.1-6.0%, 피해 6.1-8.0%, 스킬 발동률 7.1-9.0%, 받는 피해 4.1-5.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.6667%</td></tr>
+</table>
+<h4>망토 줄 (전설)</h4>
+<p>최대 HP 8.1-9.0%, 방어력 34.1-38.0%, 회피 6.1-7.0%, 피해 8.1-9.0%, 스킬 발동률 9.1-10.0%, 받는 피해 5.1-6.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.6667%</td></tr>
+</table>
+<h4>벨트 줄 (레어)</h4>
+<p>최대 HP 2.0-4.0%, 방어력 9.0-17.0%, 스킬 발동률 2.0-4.0%</p>
+<table>
+<tr><td>종류마다</td><td>33.3333%</td></tr>
+</table>
+<h4>벨트 줄 (에픽)</h4>
+<p>최대 HP 4.1-6.0%, 방어력 17.1-26.0%, 스킬 발동률 4.1-7.0%, 받는 피해 2.0-4.0%, 흡혈 3.5-7.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
+<h4>벨트 줄 (유니크)</h4>
+<p>최대 HP 6.1-8.0%, 방어력 26.1-34.0%, 스킬 발동률 7.1-9.0%, 받는 피해 4.1-5.0%, 흡혈 7.1-9.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
+<h4>벨트 줄 (전설)</h4>
+<p>최대 HP 8.1-9.0%, 방어력 34.1-38.0%, 스킬 발동률 9.1-10.0%, 받는 피해 5.1-6.0%, 흡혈 9.1-10.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
+<h4>갑옷 줄 (레어)</h4>
+<p>최대 HP 2.0-4.0%, 방어력 9.0-17.0%, 회피 2.0-3.0%, 스킬 발동률 2.0-4.0%</p>
+<table>
+<tr><td>종류마다</td><td>25.0000%</td></tr>
+</table>
+<h4>갑옷 줄 (에픽)</h4>
+<p>최대 HP 4.1-6.0%, 방어력 17.1-26.0%, 회피 3.1-5.0%, 스킬 발동률 4.1-7.0%, 흡혈 3.5-7.0%, 받는 피해 2.0-4.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.6667%</td></tr>
+</table>
+<h4>갑옷 줄 (유니크)</h4>
+<p>최대 HP 6.1-8.0%, 방어력 26.1-34.0%, 회피 5.1-6.0%, 스킬 발동률 7.1-9.0%, 흡혈 7.1-9.0%, 받는 피해 4.1-5.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.6667%</td></tr>
+</table>
+<h4>갑옷 줄 (전설)</h4>
+<p>최대 HP 8.1-9.0%, 방어력 34.1-38.0%, 회피 6.1-7.0%, 스킬 발동률 9.1-10.0%, 흡혈 9.1-10.0%, 받는 피해 5.1-6.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.6667%</td></tr>
+</table>
+<h4>장갑 줄 (레어)</h4>
+<p>피해 2.0-4.0%, 치명타 2.0-4.0%, 회피 2.0-3.0%, 스킬 발동률 2.0-4.0%</p>
+<table>
+<tr><td>종류마다</td><td>25.0000%</td></tr>
+</table>
+<h4>장갑 줄 (에픽)</h4>
+<p>피해 4.1-6.0%, 치명타 4.1-6.0%, 회피 3.1-5.0%, 스킬 발동률 4.1-7.0%, 방어 무시 3.0-6.0%, 흡혈 3.5-7.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.6667%</td></tr>
+</table>
+<h4>장갑 줄 (유니크)</h4>
+<p>피해 6.1-8.0%, 치명타 6.1-8.0%, 회피 5.1-6.0%, 스킬 발동률 7.1-9.0%, 방어 무시 6.1-8.0%, 흡혈 7.1-9.0%, 치명타 피해 14.0-28.0%</p>
+<table>
+<tr><td>종류마다</td><td>14.2857%</td></tr>
+</table>
+<h4>장갑 줄 (전설)</h4>
+<p>피해 8.1-9.0%, 치명타 8.1-9.0%, 회피 6.1-7.0%, 스킬 발동률 9.1-10.0%, 방어 무시 8.1-9.0%, 흡혈 9.1-10.0%, 치명타 피해 28.1-31.0%</p>
+<table>
+<tr><td>종류마다</td><td>14.2857%</td></tr>
+</table>
+<h4>투구 줄 (레어)</h4>
+<p>최대 HP 2.0-4.0%, 방어력 9.0-17.0%, 피해 2.0-4.0%, 스킬 발동률 2.0-4.0%, 회피 2.0-3.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
+<h4>투구 줄 (에픽)</h4>
+<p>최대 HP 4.1-6.0%, 방어력 17.1-26.0%, 피해 4.1-6.0%, 스킬 발동률 4.1-7.0%, 회피 3.1-5.0%, 흡혈 3.5-7.0%, 받는 피해 2.0-4.0%</p>
+<table>
+<tr><td>종류마다</td><td>14.2857%</td></tr>
+</table>
+<h4>투구 줄 (유니크)</h4>
+<p>최대 HP 6.1-8.0%, 방어력 26.1-34.0%, 피해 6.1-8.0%, 스킬 발동률 7.1-9.0%, 회피 5.1-6.0%, 흡혈 7.1-9.0%, 받는 피해 4.1-5.0%</p>
+<table>
+<tr><td>종류마다</td><td>14.2857%</td></tr>
+</table>
+<h4>투구 줄 (전설)</h4>
+<p>최대 HP 8.1-9.0%, 방어력 34.1-38.0%, 피해 8.1-9.0%, 스킬 발동률 9.1-10.0%, 회피 6.1-7.0%, 흡혈 9.1-10.0%, 받는 피해 5.1-6.0%</p>
+<table>
+<tr><td>종류마다</td><td>14.2857%</td></tr>
+</table>
+<h4>신발 줄 (레어)</h4>
+<p>최대 HP 2.0-4.0%, 방어력 9.0-17.0%, 회피 2.0-3.0%, 피해 2.0-4.0%, 치명타 2.0-4.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
+<h4>신발 줄 (에픽)</h4>
+<p>최대 HP 4.1-6.0%, 방어력 17.1-26.0%, 회피 3.1-5.0%, 피해 4.1-6.0%, 치명타 4.1-6.0%, 받는 피해 2.0-4.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.6667%</td></tr>
+</table>
+<h4>신발 줄 (유니크)</h4>
+<p>최대 HP 6.1-8.0%, 방어력 26.1-34.0%, 회피 5.1-6.0%, 피해 6.1-8.0%, 치명타 6.1-8.0%, 받는 피해 4.1-5.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.6667%</td></tr>
+</table>
+<h4>신발 줄 (전설)</h4>
+<p>최대 HP 8.1-9.0%, 방어력 34.1-38.0%, 회피 6.1-7.0%, 피해 8.1-9.0%, 치명타 8.1-9.0%, 받는 피해 5.1-6.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.6667%</td></tr>
+</table>
+<h4>귀걸이 줄 (레어)</h4>
+<p>피해 2.0-4.0%, 치명타 2.0-4.0%, 스킬 발동률 2.0-4.0%, 회피 2.0-3.0%</p>
+<table>
+<tr><td>종류마다</td><td>25.0000%</td></tr>
+</table>
+<h4>귀걸이 줄 (에픽)</h4>
+<p>피해 4.1-6.0%, 치명타 4.1-6.0%, 스킬 발동률 4.1-7.0%, 회피 3.1-5.0%, 방어 무시 3.0-6.0%, 드롭률 0.5-1.0%, 스톤 3.0-6.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.1290%</td></tr>
+<tr><td>드롭률</td><td>3.2258%</td></tr>
+</table>
+<h4>귀걸이 줄 (유니크)</h4>
+<p>피해 6.1-8.0%, 치명타 6.1-8.0%, 스킬 발동률 7.1-9.0%, 회피 5.1-6.0%, 방어 무시 6.1-8.0%, 드롭률 1.1-1.5%, 스톤 6.1-8.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.1290%</td></tr>
+<tr><td>드롭률</td><td>3.2258%</td></tr>
+</table>
+<h4>귀걸이 줄 (전설)</h4>
+<p>피해 8.1-9.0%, 치명타 8.1-9.0%, 스킬 발동률 9.1-10.0%, 회피 6.1-7.0%, 방어 무시 8.1-9.0%, 드롭률 1.6-2.0%, 스톤 8.1-9.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.1290%</td></tr>
+<tr><td>드롭률</td><td>3.2258%</td></tr>
+</table>
+<h4>목걸이 줄 (레어)</h4>
+<p>피해 2.0-4.0%, 치명타 2.0-4.0%, 스킬 발동률 2.0-4.0%, 최대 HP 2.0-4.0%</p>
+<table>
+<tr><td>종류마다</td><td>25.0000%</td></tr>
+</table>
+<h4>목걸이 줄 (에픽)</h4>
+<p>피해 4.1-6.0%, 치명타 4.1-6.0%, 스킬 발동률 4.1-7.0%, 최대 HP 4.1-6.0%, 흡혈 3.5-7.0%, 보스 피해 6.0-12.0%, 드롭률 0.5-1.0%, 스톤 3.0-6.0%</p>
+<table>
+<tr><td>종류마다</td><td>13.8889%</td></tr>
+<tr><td>드롭률</td><td>2.7778%</td></tr>
+</table>
+<h4>목걸이 줄 (유니크)</h4>
+<p>피해 6.1-8.0%, 치명타 6.1-8.0%, 스킬 발동률 7.1-9.0%, 최대 HP 6.1-8.0%, 흡혈 7.1-9.0%, 보스 피해 12.1-16.0%, 드롭률 1.1-1.5%, 스톤 6.1-8.0%</p>
+<table>
+<tr><td>종류마다</td><td>13.8889%</td></tr>
+<tr><td>드롭률</td><td>2.7778%</td></tr>
+</table>
+<h4>목걸이 줄 (전설)</h4>
+<p>피해 8.1-9.0%, 치명타 8.1-9.0%, 스킬 발동률 9.1-10.0%, 최대 HP 8.1-9.0%, 흡혈 9.1-10.0%, 보스 피해 16.1-18.0%, 드롭률 1.6-2.0%, 스톤 8.1-9.0%</p>
+<table>
+<tr><td>종류마다</td><td>13.8889%</td></tr>
+<tr><td>드롭률</td><td>2.7778%</td></tr>
+</table>
+<h4>반지 줄 (레어)</h4>
+<p>피해 2.0-4.0%, 치명타 2.0-4.0%, 최대 HP 2.0-4.0%, 스킬 발동률 2.0-4.0%</p>
+<table>
+<tr><td>종류마다</td><td>25.0000%</td></tr>
+</table>
+<h4>반지 줄 (에픽)</h4>
+<p>피해 4.1-6.0%, 치명타 4.1-6.0%, 최대 HP 4.1-6.0%, 스킬 발동률 4.1-7.0%, 흡혈 3.5-7.0%, 드롭률 0.5-1.0%, 스톤 3.0-6.0%</p>
+<table>
+<tr><td>종류마다</td><td>16.1290%</td></tr>
+<tr><td>드롭률</td><td>3.2258%</td></tr>
+</table>
+<h4>반지 줄 (유니크)</h4>
+<p>피해 6.1-8.0%, 치명타 6.1-8.0%, 최대 HP 6.1-8.0%, 스킬 발동률 7.1-9.0%, 흡혈 7.1-9.0%, 치명타 피해 14.0-28.0%, 드롭률 1.1-1.5%, 스톤 6.1-8.0%</p>
+<table>
+<tr><td>종류마다</td><td>13.8889%</td></tr>
+<tr><td>드롭률</td><td>2.7778%</td></tr>
+</table>
+<h4>반지 줄 (전설)</h4>
+<p>피해 8.1-9.0%, 치명타 8.1-9.0%, 최대 HP 8.1-9.0%, 스킬 발동률 9.1-10.0%, 흡혈 9.1-10.0%, 치명타 피해 28.1-31.0%, 드롭률 1.6-2.0%, 스톤 8.1-9.0%</p>
+<table>
+<tr><td>종류마다</td><td>13.8889%</td></tr>
+<tr><td>드롭률</td><td>2.7778%</td></tr>
+</table>
+<h4>화살통 줄 (레어)</h4>
+<p>장비에 이미 있는 종류는 다음 줄에서 적힌 확률의 절반으로 계산하고, 합계가 다시 100%가 되도록 모든 확률을 같은 비율로 높여요. 범위 안의 모든 값이 같은 확률이에요: 0.1% 단위, 포인트는 1 단위.</p>
+<p>최대 HP 2.0-4.0%, 방어력 9.0-17.0%, 회피 2.0-3.0%</p>
+<table>
+<tr><td>종류마다</td><td>33.3333%</td></tr>
+</table>
+<h4>화살통 줄 (에픽)</h4>
+<p>최대 HP 4.1-6.0%, 방어력 17.1-26.0%, 회피 3.1-5.0%, 받는 피해 2.0-4.0%, 흡혈 3.5-7.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
+<h4>화살통 줄 (유니크)</h4>
+<p>최대 HP 6.1-8.0%, 방어력 26.1-34.0%, 회피 5.1-6.0%, 받는 피해 4.1-5.0%, 흡혈 7.1-9.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
+<h4>화살통 줄 (전설)</h4>
+<p>최대 HP 8.1-9.0%, 방어력 34.1-38.0%, 회피 6.1-7.0%, 받는 피해 5.1-6.0%, 흡혈 9.1-10.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
+<h4>마도서 줄 (레어)</h4>
+<p>장비에 이미 있는 종류는 다음 줄에서 적힌 확률의 절반으로 계산하고, 합계가 다시 100%가 되도록 모든 확률을 같은 비율로 높여요. 범위 안의 모든 값이 같은 확률이에요: 0.1% 단위, 포인트는 1 단위.</p>
+<p>최대 HP 2.0-4.0%, 방어력 9.0-17.0%, 회피 2.0-3.0%</p>
+<table>
+<tr><td>종류마다</td><td>33.3333%</td></tr>
+</table>
+<h4>마도서 줄 (에픽)</h4>
+<p>최대 HP 4.1-6.0%, 방어력 17.1-26.0%, 회피 3.1-5.0%, 받는 피해 2.0-4.0%, 흡혈 3.5-7.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
+<h4>마도서 줄 (유니크)</h4>
+<p>최대 HP 6.1-8.0%, 방어력 26.1-34.0%, 회피 5.1-6.0%, 받는 피해 4.1-5.0%, 흡혈 7.1-9.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
+<h4>마도서 줄 (전설)</h4>
+<p>최대 HP 8.1-9.0%, 방어력 34.1-38.0%, 회피 6.1-7.0%, 받는 피해 5.1-6.0%, 흡혈 9.1-10.0%</p>
+<table>
+<tr><td>종류마다</td><td>20.0000%</td></tr>
+</table>
 </section>
 <section id="battles-ja" lang="ja">
 <h2>ボスバトルのチケットの確率</h2>
@@ -1715,6 +2287,11 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <tr><td>アンコモン</td><td>22.0000%</td></tr>
 <tr><td>レア</td><td>7.0000%</td></tr>
 <tr><td>エピック</td><td>1.0000%</td></tr>
+<tr><td>レジェンダリー</td><td>0.2000%</td></tr>
+</table>
+<h4>14枚目ごとのチケット</h4>
+<table>
+<tr><td>エピック</td><td>99.8000%</td></tr>
 <tr><td>レジェンダリー</td><td>0.2000%</td></tr>
 </table>
 <h4>4勝目</h4>
@@ -1745,14 +2322,191 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <tr><td>100%グリフ</td><td>100.0000%</td></tr>
 </table>
 <h4>4勝目</h4>
-<p>60%グリフは最初のチケットから1枚おきに入っています。それ以外はストーンです。</p>
+<p>60%グリフは最初のチケットから1枚おきに入っています。それ以外はストーンです。最初のグリフチケットがストーンだった場合、60%グリフは2, 4, 6, 8…枚目のチケットに入っています。</p>
 <table>
-<tr><td>60%グリフ</td><td>100.0000%</td></tr>
+<tr><td>1, 3, 5, 7…枚目のチケット: 60%グリフ</td><td>100.0000%</td></tr>
+<tr><td>2, 4, 6, 8…枚目のチケット: ストーン</td><td>100.0000%</td></tr>
 </table>
 <h4>6勝目</h4>
 <table>
 <tr><td>10%グリフ</td><td>3.0000%</td></tr>
+<tr><td>グリフなし</td><td>97.0000%</td></tr>
 </table>
+<h4>ステージの初クリア</h4>
+<p>ステージごとに1回：各地域の2, 6番目のステージ。</p>
+<table>
+<tr><td>60%グリフ x1</td><td>100.0000%</td></tr>
+</table>
+<h4>100%グリフ</h4>
+<table>
+<tr><td>成功率</td><td>100.0000%</td></tr>
+</table>
+<h4>100%グリフ: 成功すると</h4>
+<p>+1は1段階です。1段階が自分の装備でいくつになるかはグリフ画面に出ます。</p>
+<p>装備に付く2つ目のステータスは、どれも同じ確率です。</p>
+<p>AGI: 武器、ガード、兜、鎧、手袋、ベルト、マント、首飾り、耳飾り、指輪、顔、お守り</p>
+<table>
+<tr><td>+1</td><td>100.0000%</td></tr>
+</table>
+<table>
+<tr><td>2つ目のステータス +1</td><td>10.0000%</td></tr>
+<tr><td>2つ目のステータスなし</td><td>90.0000%</td></tr>
+</table>
+<h4>100%グリフ: 成功すると</h4>
+<p>メインステータス: 武器</p>
+<p>全ステータス</p>
+<p>攻撃力: 手袋</p>
+<table>
+<tr><td>+1</td><td>85.0000%</td></tr>
+<tr><td>+2</td><td>15.0000%</td></tr>
+</table>
+<h4>100%グリフ: 成功すると</h4>
+<p>このグリフで上に書かれていないすべてのステータスと部位</p>
+<table>
+<tr><td>+1</td><td>85.0000%</td></tr>
+<tr><td>+2</td><td>15.0000%</td></tr>
+</table>
+<table>
+<tr><td>2つ目のステータス +1</td><td>8.5000%</td></tr>
+<tr><td>2つ目のステータスなし</td><td>91.5000%</td></tr>
+</table>
+<h4>60%グリフ</h4>
+<table>
+<tr><td>成功率</td><td>60.0000%</td></tr>
+<tr><td>スロットが1つ焼けた</td><td>40.0000%</td></tr>
+</table>
+<h4>60%グリフ: 成功すると</h4>
+<p>攻撃力: 武器</p>
+<table>
+<tr><td>+1</td><td>25.0000%</td></tr>
+<tr><td>+2</td><td>50.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+</table>
+<table>
+<tr><td>メインステータス +1</td><td>100.0000%</td></tr>
+</table>
+<table>
+<tr><td>2つ目のステータス +1</td><td>11.2500%</td></tr>
+<tr><td>2つ目のステータスなし</td><td>88.7500%</td></tr>
+</table>
+<h4>60%グリフ: 成功すると</h4>
+<p>AGI: 武器、ガード、兜、鎧、手袋、ベルト、マント、首飾り、耳飾り、指輪、顔、お守り</p>
+<table>
+<tr><td>+1</td><td>50.0000%</td></tr>
+<tr><td>+2</td><td>50.0000%</td></tr>
+</table>
+<table>
+<tr><td>2つ目のステータス +1</td><td>15.0000%</td></tr>
+<tr><td>2つ目のステータスなし</td><td>85.0000%</td></tr>
+</table>
+<h4>60%グリフ: 成功すると</h4>
+<p>メインステータス: 武器</p>
+<p>全ステータス</p>
+<p>攻撃力: 手袋</p>
+<table>
+<tr><td>+1</td><td>25.0000%</td></tr>
+<tr><td>+2</td><td>50.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+</table>
+<h4>60%グリフ: 成功すると</h4>
+<p>このグリフで上に書かれていないすべてのステータスと部位</p>
+<table>
+<tr><td>+1</td><td>25.0000%</td></tr>
+<tr><td>+2</td><td>50.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+</table>
+<table>
+<tr><td>2つ目のステータス +1</td><td>15.0000%</td></tr>
+<tr><td>2つ目のステータスなし</td><td>85.0000%</td></tr>
+</table>
+<h4>10%グリフ</h4>
+<table>
+<tr><td>成功率</td><td>10.0000%</td></tr>
+<tr><td>スロットが1つ焼けた</td><td>90.0000%</td></tr>
+</table>
+<h4>10%グリフ: 成功すると</h4>
+<p>攻撃力: 武器</p>
+<table>
+<tr><td>+3</td><td>20.0000%</td></tr>
+<tr><td>+4</td><td>20.0000%</td></tr>
+<tr><td>+5</td><td>20.0000%</td></tr>
+<tr><td>+6</td><td>20.0000%</td></tr>
+<tr><td>+7</td><td>20.0000%</td></tr>
+</table>
+<table>
+<tr><td>メインステータス +3</td><td>100.0000%</td></tr>
+</table>
+<table>
+<tr><td>2つ目のステータス +1</td><td>10.0000%</td></tr>
+<tr><td>2つ目のステータス +2</td><td>6.6667%</td></tr>
+<tr><td>2つ目のステータス +3</td><td>3.3333%</td></tr>
+<tr><td>2つ目のステータスなし</td><td>80.0000%</td></tr>
+</table>
+<h4>10%グリフ: 成功すると</h4>
+<p>メインステータス: 武器</p>
+<p>全ステータス: 武器、ガード、兜、鎧</p>
+<table>
+<tr><td>+3</td><td>20.0000%</td></tr>
+<tr><td>+4</td><td>20.0000%</td></tr>
+<tr><td>+5</td><td>20.0000%</td></tr>
+<tr><td>+6</td><td>20.0000%</td></tr>
+<tr><td>+7</td><td>20.0000%</td></tr>
+</table>
+<h4>10%グリフ: 成功すると</h4>
+<p>攻撃力: 手袋</p>
+<p>全ステータス: 手袋、靴、ベルト、マント、首飾り、耳飾り、指輪、顔、お守り</p>
+<table>
+<tr><td>+2</td><td>45.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+<tr><td>+4</td><td>15.0000%</td></tr>
+<tr><td>+5</td><td>15.0000%</td></tr>
+</table>
+<h4>10%グリフ: 成功すると</h4>
+<p>AGI: 武器、ガード、兜、鎧、手袋、ベルト、マント、首飾り、耳飾り、指輪、顔、お守り</p>
+<table>
+<tr><td>+2</td><td>50.0000%</td></tr>
+<tr><td>+3</td><td>30.0000%</td></tr>
+<tr><td>+4</td><td>20.0000%</td></tr>
+</table>
+<table>
+<tr><td>2つ目のステータス +1</td><td>8.3333%</td></tr>
+<tr><td>2つ目のステータス +2</td><td>8.3333%</td></tr>
+<tr><td>2つ目のステータス +3</td><td>8.3333%</td></tr>
+<tr><td>2つ目のステータスなし</td><td>75.0000%</td></tr>
+</table>
+<h4>10%グリフ: 成功すると</h4>
+<p>LUK: 武器、ガード、兜、鎧</p>
+<p>HP: 武器、ガード、兜、鎧</p>
+<p>防御力: ガード、兜、鎧</p>
+<p>メインステータス: ガード、兜、鎧</p>
+<table>
+<tr><td>+3</td><td>20.0000%</td></tr>
+<tr><td>+4</td><td>20.0000%</td></tr>
+<tr><td>+5</td><td>20.0000%</td></tr>
+<tr><td>+6</td><td>20.0000%</td></tr>
+<tr><td>+7</td><td>20.0000%</td></tr>
+</table>
+<table>
+<tr><td>2つ目のステータス +1</td><td>8.3333%</td></tr>
+<tr><td>2つ目のステータス +2</td><td>8.3333%</td></tr>
+<tr><td>2つ目のステータス +3</td><td>8.3333%</td></tr>
+<tr><td>2つ目のステータスなし</td><td>75.0000%</td></tr>
+</table>
+<h4>10%グリフ: 成功すると</h4>
+<p>このグリフで上に書かれていないすべてのステータスと部位</p>
+<table>
+<tr><td>+2</td><td>45.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+<tr><td>+4</td><td>15.0000%</td></tr>
+<tr><td>+5</td><td>15.0000%</td></tr>
+</table>
+<table>
+<tr><td>2つ目のステータス +1</td><td>8.3333%</td></tr>
+<tr><td>2つ目のステータス +2</td><td>8.3333%</td></tr>
+<tr><td>2つ目のステータス +3</td><td>8.3333%</td></tr>
+<tr><td>2つ目のステータスなし</td><td>75.0000%</td></tr>
+</table>
+<p>ここにない勝利の報酬は、決まった量のストーンです。</p>
 <h3>ルーン</h3>
 <h4>2勝目</h4>
 <table>
@@ -1766,6 +2520,12 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <table>
 <tr><td>粗いルーン</td><td>100.0000%</td></tr>
 </table>
+<h4>ステージの初クリア</h4>
+<p>ステージごとに1回：各地域の1, 3, 5, 7, 9番目のステージ。</p>
+<table>
+<tr><td>粗いルーン x2</td><td>100.0000%</td></tr>
+</table>
+<p>ここにない勝利の報酬は、決まった量のストーンです。</p>
 <p>6勝目のルーンは7番目の地域のボスからです。それまではストーンです。</p>
 <h3>装備の星</h3>
 <table>
@@ -1776,12 +2536,14 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <tr><td>エピック</td><td>0.0000%</td><td>60.0000%</td><td>30.0000%</td><td>9.9500%</td><td>0.0500%</td></tr>
 <tr><td>レジェンダリー</td><td>0.0000%</td><td>0.0000%</td><td>90.0000%</td><td>9.9500%</td><td>0.0500%</td></tr>
 </table>
+<p>星2・3・4では、101通りのボーナスの大きさはどれも同じ確率です(0.9901%)。星1では最小の大きさが50.4950%、星5では最大の大きさが50.4950%で、残りの50通りはそれぞれ0.9901%です。</p>
 <h3>装備の行の等級</h3>
 <table>
 <tr><td>必要レベル</td><td>レア</td><td>エピック</td><td>ユニーク</td><td>レジェンダリー</td></tr>
 <tr><td>1+</td><td>65.0000%</td><td>35.0000%</td><td>0.0000%</td><td>0.0000%</td></tr>
 <tr><td>25+</td><td>65.0000%</td><td>28.0000%</td><td>6.0000%</td><td>1.0000%</td></tr>
 </table>
+<p>最初のルーン行はこの等級です。次の行からは25.0000%で同じ等級、それ以外は1つ下の等級です。レアより下にはなりません。</p>
 <h3>どの装備になるか</h3>
 <p>装備のレベルはそのステージのボスのレベルです。ただし、いちばんレベルの高い自分のヒーローより最大25高いレベルまでです。</p>
 <h4>武器, 戦士</h4>
@@ -2492,6 +3254,388 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <tr><td>Lv 380-384</td><td>灰の羽の耳飾り, 早い光の首飾り, 四つ目の刻みの指輪</td><td>33.3333%</td></tr>
 <tr><td>Lv 385-398</td><td>灰の羽の耳飾り, 早い光の首飾り, 要石の指輪</td><td>33.3333%</td></tr>
 </table>
+<p>勝つたびに、そのステージの装備が出ます。</p>
+<h3>星の能力値の種類</h3>
+<h4>戦士</h4>
+<table>
+<tr><td>ガード: 防御力</td><td>100.0000%</td></tr>
+<tr><td>武器: STR</td><td>100.0000%</td></tr>
+<tr><td>マント: スキル発動率</td><td>100.0000%</td></tr>
+<tr><td>ベルト: 最大HP</td><td>100.0000%</td></tr>
+<tr><td>鎧: 最大HP</td><td>50.0000%</td></tr>
+<tr><td>鎧: 防御力</td><td>50.0000%</td></tr>
+<tr><td>手袋: クリティカル</td><td>100.0000%</td></tr>
+<tr><td>兜: 最大HP</td><td>50.0000%</td></tr>
+<tr><td>兜: 防御力</td><td>50.0000%</td></tr>
+<tr><td>靴: AGI</td><td>100.0000%</td></tr>
+<tr><td>耳飾り: STR</td><td>33.3333%</td></tr>
+<tr><td>耳飾り: HPステータス</td><td>16.6667%</td></tr>
+<tr><td>耳飾り: 最大HP</td><td>16.6667%</td></tr>
+<tr><td>耳飾り: AGI</td><td>33.3333%</td></tr>
+<tr><td>首飾り: STR</td><td>33.3333%</td></tr>
+<tr><td>首飾り: HPステータス</td><td>16.6667%</td></tr>
+<tr><td>首飾り: 最大HP</td><td>16.6667%</td></tr>
+<tr><td>首飾り: AGI</td><td>33.3333%</td></tr>
+<tr><td>指輪: STR</td><td>33.3333%</td></tr>
+<tr><td>指輪: HPステータス</td><td>16.6667%</td></tr>
+<tr><td>指輪: 最大HP</td><td>16.6667%</td></tr>
+<tr><td>指輪: AGI</td><td>33.3333%</td></tr>
+</table>
+<h4>アーチャー</h4>
+<table>
+<tr><td>矢筒: クリティカル</td><td>100.0000%</td></tr>
+<tr><td>武器: DEX</td><td>100.0000%</td></tr>
+<tr><td>マント: スキル発動率</td><td>100.0000%</td></tr>
+<tr><td>ベルト: 最大HP</td><td>100.0000%</td></tr>
+<tr><td>鎧: 最大HP</td><td>50.0000%</td></tr>
+<tr><td>鎧: 防御力</td><td>50.0000%</td></tr>
+<tr><td>手袋: クリティカル</td><td>100.0000%</td></tr>
+<tr><td>兜: 最大HP</td><td>50.0000%</td></tr>
+<tr><td>兜: 防御力</td><td>50.0000%</td></tr>
+<tr><td>靴: AGI</td><td>100.0000%</td></tr>
+<tr><td>耳飾り: DEX</td><td>33.3333%</td></tr>
+<tr><td>耳飾り: HPステータス</td><td>16.6667%</td></tr>
+<tr><td>耳飾り: 最大HP</td><td>16.6667%</td></tr>
+<tr><td>耳飾り: AGI</td><td>33.3333%</td></tr>
+<tr><td>首飾り: DEX</td><td>33.3333%</td></tr>
+<tr><td>首飾り: HPステータス</td><td>16.6667%</td></tr>
+<tr><td>首飾り: 最大HP</td><td>16.6667%</td></tr>
+<tr><td>首飾り: AGI</td><td>33.3333%</td></tr>
+<tr><td>指輪: DEX</td><td>33.3333%</td></tr>
+<tr><td>指輪: HPステータス</td><td>16.6667%</td></tr>
+<tr><td>指輪: 最大HP</td><td>16.6667%</td></tr>
+<tr><td>指輪: AGI</td><td>33.3333%</td></tr>
+</table>
+<h4>魔法使い</h4>
+<table>
+<tr><td>魔導書: スキル発動率</td><td>100.0000%</td></tr>
+<tr><td>武器: INT</td><td>100.0000%</td></tr>
+<tr><td>マント: スキル発動率</td><td>100.0000%</td></tr>
+<tr><td>ベルト: 最大HP</td><td>100.0000%</td></tr>
+<tr><td>鎧: 最大HP</td><td>50.0000%</td></tr>
+<tr><td>鎧: 防御力</td><td>50.0000%</td></tr>
+<tr><td>手袋: クリティカル</td><td>100.0000%</td></tr>
+<tr><td>兜: 最大HP</td><td>50.0000%</td></tr>
+<tr><td>兜: 防御力</td><td>50.0000%</td></tr>
+<tr><td>靴: AGI</td><td>100.0000%</td></tr>
+<tr><td>耳飾り: INT</td><td>33.3333%</td></tr>
+<tr><td>耳飾り: HPステータス</td><td>16.6667%</td></tr>
+<tr><td>耳飾り: 最大HP</td><td>16.6667%</td></tr>
+<tr><td>耳飾り: AGI</td><td>33.3333%</td></tr>
+<tr><td>首飾り: INT</td><td>33.3333%</td></tr>
+<tr><td>首飾り: HPステータス</td><td>16.6667%</td></tr>
+<tr><td>首飾り: 最大HP</td><td>16.6667%</td></tr>
+<tr><td>首飾り: AGI</td><td>33.3333%</td></tr>
+<tr><td>指輪: INT</td><td>33.3333%</td></tr>
+<tr><td>指輪: HPステータス</td><td>16.6667%</td></tr>
+<tr><td>指輪: 最大HP</td><td>16.6667%</td></tr>
+<tr><td>指輪: AGI</td><td>33.3333%</td></tr>
+</table>
+<h4>盗賊</h4>
+<table>
+<tr><td>ガード: 防御力</td><td>100.0000%</td></tr>
+<tr><td>武器: LUK</td><td>100.0000%</td></tr>
+<tr><td>マント: スキル発動率</td><td>100.0000%</td></tr>
+<tr><td>ベルト: 最大HP</td><td>100.0000%</td></tr>
+<tr><td>鎧: 最大HP</td><td>50.0000%</td></tr>
+<tr><td>鎧: 防御力</td><td>50.0000%</td></tr>
+<tr><td>手袋: クリティカル</td><td>100.0000%</td></tr>
+<tr><td>兜: 最大HP</td><td>50.0000%</td></tr>
+<tr><td>兜: 防御力</td><td>50.0000%</td></tr>
+<tr><td>靴: AGI</td><td>100.0000%</td></tr>
+<tr><td>耳飾り: LUK</td><td>33.3333%</td></tr>
+<tr><td>耳飾り: HPステータス</td><td>16.6667%</td></tr>
+<tr><td>耳飾り: 最大HP</td><td>16.6667%</td></tr>
+<tr><td>耳飾り: AGI</td><td>33.3333%</td></tr>
+<tr><td>首飾り: LUK</td><td>33.3333%</td></tr>
+<tr><td>首飾り: HPステータス</td><td>16.6667%</td></tr>
+<tr><td>首飾り: 最大HP</td><td>16.6667%</td></tr>
+<tr><td>首飾り: AGI</td><td>33.3333%</td></tr>
+<tr><td>指輪: LUK</td><td>33.3333%</td></tr>
+<tr><td>指輪: HPステータス</td><td>16.6667%</td></tr>
+<tr><td>指輪: 最大HP</td><td>16.6667%</td></tr>
+<tr><td>指輪: AGI</td><td>33.3333%</td></tr>
+</table>
+<h3>ルーン行の数</h3>
+<table>
+<tr><td>コモン</td><td>0</td></tr>
+<tr><td>アンコモン</td><td>0</td></tr>
+<tr><td>レア</td><td>1</td></tr>
+<tr><td>エピック</td><td>2</td></tr>
+<tr><td>レジェンダリー</td><td>3</td></tr>
+</table>
+<h4>ガードの行（レア）</h4>
+<p>装備にすでにある種類は、次の行では書かれた確率の半分として計算し、合計がまた100%になるように、すべての確率を同じ割合で上げます。範囲内のどの値も同じ確率です（0.1%刻み、ポイントは1刻み）。</p>
+<p>最大HP 2.0-4.0%, 防御力 9.0-17.0%, 回避 2.0-3.0%</p>
+<table>
+<tr><td>各種類</td><td>33.3333%</td></tr>
+</table>
+<h4>ガードの行（エピック）</h4>
+<p>最大HP 4.1-6.0%, 防御力 17.1-26.0%, 回避 3.1-5.0%, 被ダメージ 2.0-4.0%, 吸血 3.5-7.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
+<h4>ガードの行（ユニーク）</h4>
+<p>最大HP 6.1-8.0%, 防御力 26.1-34.0%, 回避 5.1-6.0%, 被ダメージ 4.1-5.0%, 吸血 7.1-9.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
+<h4>ガードの行（レジェンダリー）</h4>
+<p>最大HP 8.1-9.0%, 防御力 34.1-38.0%, 回避 6.1-7.0%, 被ダメージ 5.1-6.0%, 吸血 9.1-10.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
+<h4>武器の行（レア）</h4>
+<p>ダメージ 2.0-4.0%, クリティカル 2.0-4.0%, スキル発動率 2.0-4.0%</p>
+<table>
+<tr><td>各種類</td><td>33.3333%</td></tr>
+</table>
+<h4>武器の行（エピック）</h4>
+<p>ダメージ 4.1-6.0%, クリティカル 4.1-6.0%, スキル発動率 4.1-7.0%, ボスダメージ 6.0-12.0%, 防御無視 3.0-6.0%, 吸血 3.5-7.0%</p>
+<table>
+<tr><td>各種類</td><td>16.6667%</td></tr>
+</table>
+<h4>武器の行（ユニーク）</h4>
+<p>ダメージ 6.1-8.0%, クリティカル 6.1-8.0%, スキル発動率 7.1-9.0%, ボスダメージ 12.1-16.0%, 防御無視 6.1-8.0%, 吸血 7.1-9.0%, クリティカルダメージ 14.0-28.0%</p>
+<table>
+<tr><td>各種類</td><td>14.2857%</td></tr>
+</table>
+<h4>武器の行（レジェンダリー）</h4>
+<p>ダメージ 8.1-9.0%, クリティカル 8.1-9.0%, スキル発動率 9.1-10.0%, ボスダメージ 16.1-18.0%, 防御無視 8.1-9.0%, 吸血 9.1-10.0%, クリティカルダメージ 28.1-31.0%</p>
+<table>
+<tr><td>各種類</td><td>14.2857%</td></tr>
+</table>
+<h4>マントの行（レア）</h4>
+<p>最大HP 2.0-4.0%, 防御力 9.0-17.0%, 回避 2.0-3.0%, ダメージ 2.0-4.0%, スキル発動率 2.0-4.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
+<h4>マントの行（エピック）</h4>
+<p>最大HP 4.1-6.0%, 防御力 17.1-26.0%, 回避 3.1-5.0%, ダメージ 4.1-6.0%, スキル発動率 4.1-7.0%, 被ダメージ 2.0-4.0%</p>
+<table>
+<tr><td>各種類</td><td>16.6667%</td></tr>
+</table>
+<h4>マントの行（ユニーク）</h4>
+<p>最大HP 6.1-8.0%, 防御力 26.1-34.0%, 回避 5.1-6.0%, ダメージ 6.1-8.0%, スキル発動率 7.1-9.0%, 被ダメージ 4.1-5.0%</p>
+<table>
+<tr><td>各種類</td><td>16.6667%</td></tr>
+</table>
+<h4>マントの行（レジェンダリー）</h4>
+<p>最大HP 8.1-9.0%, 防御力 34.1-38.0%, 回避 6.1-7.0%, ダメージ 8.1-9.0%, スキル発動率 9.1-10.0%, 被ダメージ 5.1-6.0%</p>
+<table>
+<tr><td>各種類</td><td>16.6667%</td></tr>
+</table>
+<h4>ベルトの行（レア）</h4>
+<p>最大HP 2.0-4.0%, 防御力 9.0-17.0%, スキル発動率 2.0-4.0%</p>
+<table>
+<tr><td>各種類</td><td>33.3333%</td></tr>
+</table>
+<h4>ベルトの行（エピック）</h4>
+<p>最大HP 4.1-6.0%, 防御力 17.1-26.0%, スキル発動率 4.1-7.0%, 被ダメージ 2.0-4.0%, 吸血 3.5-7.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
+<h4>ベルトの行（ユニーク）</h4>
+<p>最大HP 6.1-8.0%, 防御力 26.1-34.0%, スキル発動率 7.1-9.0%, 被ダメージ 4.1-5.0%, 吸血 7.1-9.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
+<h4>ベルトの行（レジェンダリー）</h4>
+<p>最大HP 8.1-9.0%, 防御力 34.1-38.0%, スキル発動率 9.1-10.0%, 被ダメージ 5.1-6.0%, 吸血 9.1-10.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
+<h4>鎧の行（レア）</h4>
+<p>最大HP 2.0-4.0%, 防御力 9.0-17.0%, 回避 2.0-3.0%, スキル発動率 2.0-4.0%</p>
+<table>
+<tr><td>各種類</td><td>25.0000%</td></tr>
+</table>
+<h4>鎧の行（エピック）</h4>
+<p>最大HP 4.1-6.0%, 防御力 17.1-26.0%, 回避 3.1-5.0%, スキル発動率 4.1-7.0%, 吸血 3.5-7.0%, 被ダメージ 2.0-4.0%</p>
+<table>
+<tr><td>各種類</td><td>16.6667%</td></tr>
+</table>
+<h4>鎧の行（ユニーク）</h4>
+<p>最大HP 6.1-8.0%, 防御力 26.1-34.0%, 回避 5.1-6.0%, スキル発動率 7.1-9.0%, 吸血 7.1-9.0%, 被ダメージ 4.1-5.0%</p>
+<table>
+<tr><td>各種類</td><td>16.6667%</td></tr>
+</table>
+<h4>鎧の行（レジェンダリー）</h4>
+<p>最大HP 8.1-9.0%, 防御力 34.1-38.0%, 回避 6.1-7.0%, スキル発動率 9.1-10.0%, 吸血 9.1-10.0%, 被ダメージ 5.1-6.0%</p>
+<table>
+<tr><td>各種類</td><td>16.6667%</td></tr>
+</table>
+<h4>手袋の行（レア）</h4>
+<p>ダメージ 2.0-4.0%, クリティカル 2.0-4.0%, 回避 2.0-3.0%, スキル発動率 2.0-4.0%</p>
+<table>
+<tr><td>各種類</td><td>25.0000%</td></tr>
+</table>
+<h4>手袋の行（エピック）</h4>
+<p>ダメージ 4.1-6.0%, クリティカル 4.1-6.0%, 回避 3.1-5.0%, スキル発動率 4.1-7.0%, 防御無視 3.0-6.0%, 吸血 3.5-7.0%</p>
+<table>
+<tr><td>各種類</td><td>16.6667%</td></tr>
+</table>
+<h4>手袋の行（ユニーク）</h4>
+<p>ダメージ 6.1-8.0%, クリティカル 6.1-8.0%, 回避 5.1-6.0%, スキル発動率 7.1-9.0%, 防御無視 6.1-8.0%, 吸血 7.1-9.0%, クリティカルダメージ 14.0-28.0%</p>
+<table>
+<tr><td>各種類</td><td>14.2857%</td></tr>
+</table>
+<h4>手袋の行（レジェンダリー）</h4>
+<p>ダメージ 8.1-9.0%, クリティカル 8.1-9.0%, 回避 6.1-7.0%, スキル発動率 9.1-10.0%, 防御無視 8.1-9.0%, 吸血 9.1-10.0%, クリティカルダメージ 28.1-31.0%</p>
+<table>
+<tr><td>各種類</td><td>14.2857%</td></tr>
+</table>
+<h4>兜の行（レア）</h4>
+<p>最大HP 2.0-4.0%, 防御力 9.0-17.0%, ダメージ 2.0-4.0%, スキル発動率 2.0-4.0%, 回避 2.0-3.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
+<h4>兜の行（エピック）</h4>
+<p>最大HP 4.1-6.0%, 防御力 17.1-26.0%, ダメージ 4.1-6.0%, スキル発動率 4.1-7.0%, 回避 3.1-5.0%, 吸血 3.5-7.0%, 被ダメージ 2.0-4.0%</p>
+<table>
+<tr><td>各種類</td><td>14.2857%</td></tr>
+</table>
+<h4>兜の行（ユニーク）</h4>
+<p>最大HP 6.1-8.0%, 防御力 26.1-34.0%, ダメージ 6.1-8.0%, スキル発動率 7.1-9.0%, 回避 5.1-6.0%, 吸血 7.1-9.0%, 被ダメージ 4.1-5.0%</p>
+<table>
+<tr><td>各種類</td><td>14.2857%</td></tr>
+</table>
+<h4>兜の行（レジェンダリー）</h4>
+<p>最大HP 8.1-9.0%, 防御力 34.1-38.0%, ダメージ 8.1-9.0%, スキル発動率 9.1-10.0%, 回避 6.1-7.0%, 吸血 9.1-10.0%, 被ダメージ 5.1-6.0%</p>
+<table>
+<tr><td>各種類</td><td>14.2857%</td></tr>
+</table>
+<h4>靴の行（レア）</h4>
+<p>最大HP 2.0-4.0%, 防御力 9.0-17.0%, 回避 2.0-3.0%, ダメージ 2.0-4.0%, クリティカル 2.0-4.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
+<h4>靴の行（エピック）</h4>
+<p>最大HP 4.1-6.0%, 防御力 17.1-26.0%, 回避 3.1-5.0%, ダメージ 4.1-6.0%, クリティカル 4.1-6.0%, 被ダメージ 2.0-4.0%</p>
+<table>
+<tr><td>各種類</td><td>16.6667%</td></tr>
+</table>
+<h4>靴の行（ユニーク）</h4>
+<p>最大HP 6.1-8.0%, 防御力 26.1-34.0%, 回避 5.1-6.0%, ダメージ 6.1-8.0%, クリティカル 6.1-8.0%, 被ダメージ 4.1-5.0%</p>
+<table>
+<tr><td>各種類</td><td>16.6667%</td></tr>
+</table>
+<h4>靴の行（レジェンダリー）</h4>
+<p>最大HP 8.1-9.0%, 防御力 34.1-38.0%, 回避 6.1-7.0%, ダメージ 8.1-9.0%, クリティカル 8.1-9.0%, 被ダメージ 5.1-6.0%</p>
+<table>
+<tr><td>各種類</td><td>16.6667%</td></tr>
+</table>
+<h4>耳飾りの行（レア）</h4>
+<p>ダメージ 2.0-4.0%, クリティカル 2.0-4.0%, スキル発動率 2.0-4.0%, 回避 2.0-3.0%</p>
+<table>
+<tr><td>各種類</td><td>25.0000%</td></tr>
+</table>
+<h4>耳飾りの行（エピック）</h4>
+<p>ダメージ 4.1-6.0%, クリティカル 4.1-6.0%, スキル発動率 4.1-7.0%, 回避 3.1-5.0%, 防御無視 3.0-6.0%, ドロップ率 0.5-1.0%, ストーン 3.0-6.0%</p>
+<table>
+<tr><td>各種類</td><td>16.1290%</td></tr>
+<tr><td>ドロップ率</td><td>3.2258%</td></tr>
+</table>
+<h4>耳飾りの行（ユニーク）</h4>
+<p>ダメージ 6.1-8.0%, クリティカル 6.1-8.0%, スキル発動率 7.1-9.0%, 回避 5.1-6.0%, 防御無視 6.1-8.0%, ドロップ率 1.1-1.5%, ストーン 6.1-8.0%</p>
+<table>
+<tr><td>各種類</td><td>16.1290%</td></tr>
+<tr><td>ドロップ率</td><td>3.2258%</td></tr>
+</table>
+<h4>耳飾りの行（レジェンダリー）</h4>
+<p>ダメージ 8.1-9.0%, クリティカル 8.1-9.0%, スキル発動率 9.1-10.0%, 回避 6.1-7.0%, 防御無視 8.1-9.0%, ドロップ率 1.6-2.0%, ストーン 8.1-9.0%</p>
+<table>
+<tr><td>各種類</td><td>16.1290%</td></tr>
+<tr><td>ドロップ率</td><td>3.2258%</td></tr>
+</table>
+<h4>首飾りの行（レア）</h4>
+<p>ダメージ 2.0-4.0%, クリティカル 2.0-4.0%, スキル発動率 2.0-4.0%, 最大HP 2.0-4.0%</p>
+<table>
+<tr><td>各種類</td><td>25.0000%</td></tr>
+</table>
+<h4>首飾りの行（エピック）</h4>
+<p>ダメージ 4.1-6.0%, クリティカル 4.1-6.0%, スキル発動率 4.1-7.0%, 最大HP 4.1-6.0%, 吸血 3.5-7.0%, ボスダメージ 6.0-12.0%, ドロップ率 0.5-1.0%, ストーン 3.0-6.0%</p>
+<table>
+<tr><td>各種類</td><td>13.8889%</td></tr>
+<tr><td>ドロップ率</td><td>2.7778%</td></tr>
+</table>
+<h4>首飾りの行（ユニーク）</h4>
+<p>ダメージ 6.1-8.0%, クリティカル 6.1-8.0%, スキル発動率 7.1-9.0%, 最大HP 6.1-8.0%, 吸血 7.1-9.0%, ボスダメージ 12.1-16.0%, ドロップ率 1.1-1.5%, ストーン 6.1-8.0%</p>
+<table>
+<tr><td>各種類</td><td>13.8889%</td></tr>
+<tr><td>ドロップ率</td><td>2.7778%</td></tr>
+</table>
+<h4>首飾りの行（レジェンダリー）</h4>
+<p>ダメージ 8.1-9.0%, クリティカル 8.1-9.0%, スキル発動率 9.1-10.0%, 最大HP 8.1-9.0%, 吸血 9.1-10.0%, ボスダメージ 16.1-18.0%, ドロップ率 1.6-2.0%, ストーン 8.1-9.0%</p>
+<table>
+<tr><td>各種類</td><td>13.8889%</td></tr>
+<tr><td>ドロップ率</td><td>2.7778%</td></tr>
+</table>
+<h4>指輪の行（レア）</h4>
+<p>ダメージ 2.0-4.0%, クリティカル 2.0-4.0%, 最大HP 2.0-4.0%, スキル発動率 2.0-4.0%</p>
+<table>
+<tr><td>各種類</td><td>25.0000%</td></tr>
+</table>
+<h4>指輪の行（エピック）</h4>
+<p>ダメージ 4.1-6.0%, クリティカル 4.1-6.0%, 最大HP 4.1-6.0%, スキル発動率 4.1-7.0%, 吸血 3.5-7.0%, ドロップ率 0.5-1.0%, ストーン 3.0-6.0%</p>
+<table>
+<tr><td>各種類</td><td>16.1290%</td></tr>
+<tr><td>ドロップ率</td><td>3.2258%</td></tr>
+</table>
+<h4>指輪の行（ユニーク）</h4>
+<p>ダメージ 6.1-8.0%, クリティカル 6.1-8.0%, 最大HP 6.1-8.0%, スキル発動率 7.1-9.0%, 吸血 7.1-9.0%, クリティカルダメージ 14.0-28.0%, ドロップ率 1.1-1.5%, ストーン 6.1-8.0%</p>
+<table>
+<tr><td>各種類</td><td>13.8889%</td></tr>
+<tr><td>ドロップ率</td><td>2.7778%</td></tr>
+</table>
+<h4>指輪の行（レジェンダリー）</h4>
+<p>ダメージ 8.1-9.0%, クリティカル 8.1-9.0%, 最大HP 8.1-9.0%, スキル発動率 9.1-10.0%, 吸血 9.1-10.0%, クリティカルダメージ 28.1-31.0%, ドロップ率 1.6-2.0%, ストーン 8.1-9.0%</p>
+<table>
+<tr><td>各種類</td><td>13.8889%</td></tr>
+<tr><td>ドロップ率</td><td>2.7778%</td></tr>
+</table>
+<h4>矢筒の行（レア）</h4>
+<p>装備にすでにある種類は、次の行では書かれた確率の半分として計算し、合計がまた100%になるように、すべての確率を同じ割合で上げます。範囲内のどの値も同じ確率です（0.1%刻み、ポイントは1刻み）。</p>
+<p>最大HP 2.0-4.0%, 防御力 9.0-17.0%, 回避 2.0-3.0%</p>
+<table>
+<tr><td>各種類</td><td>33.3333%</td></tr>
+</table>
+<h4>矢筒の行（エピック）</h4>
+<p>最大HP 4.1-6.0%, 防御力 17.1-26.0%, 回避 3.1-5.0%, 被ダメージ 2.0-4.0%, 吸血 3.5-7.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
+<h4>矢筒の行（ユニーク）</h4>
+<p>最大HP 6.1-8.0%, 防御力 26.1-34.0%, 回避 5.1-6.0%, 被ダメージ 4.1-5.0%, 吸血 7.1-9.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
+<h4>矢筒の行（レジェンダリー）</h4>
+<p>最大HP 8.1-9.0%, 防御力 34.1-38.0%, 回避 6.1-7.0%, 被ダメージ 5.1-6.0%, 吸血 9.1-10.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
+<h4>魔導書の行（レア）</h4>
+<p>装備にすでにある種類は、次の行では書かれた確率の半分として計算し、合計がまた100%になるように、すべての確率を同じ割合で上げます。範囲内のどの値も同じ確率です（0.1%刻み、ポイントは1刻み）。</p>
+<p>最大HP 2.0-4.0%, 防御力 9.0-17.0%, 回避 2.0-3.0%</p>
+<table>
+<tr><td>各種類</td><td>33.3333%</td></tr>
+</table>
+<h4>魔導書の行（エピック）</h4>
+<p>最大HP 4.1-6.0%, 防御力 17.1-26.0%, 回避 3.1-5.0%, 被ダメージ 2.0-4.0%, 吸血 3.5-7.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
+<h4>魔導書の行（ユニーク）</h4>
+<p>最大HP 6.1-8.0%, 防御力 26.1-34.0%, 回避 5.1-6.0%, 被ダメージ 4.1-5.0%, 吸血 7.1-9.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
+<h4>魔導書の行（レジェンダリー）</h4>
+<p>最大HP 8.1-9.0%, 防御力 34.1-38.0%, 回避 6.1-7.0%, 被ダメージ 5.1-6.0%, 吸血 9.1-10.0%</p>
+<table>
+<tr><td>各種類</td><td>20.0000%</td></tr>
+</table>
 </section>
 <section id="battles-en" lang="en">
 <h2>Odds of the boss battle tickets</h2>
@@ -2505,6 +3649,11 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <tr><td>Uncommon</td><td>22.0000%</td></tr>
 <tr><td>Rare</td><td>7.0000%</td></tr>
 <tr><td>Epic</td><td>1.0000%</td></tr>
+<tr><td>Legendary</td><td>0.2000%</td></tr>
+</table>
+<h4>Every 14th ticket</h4>
+<table>
+<tr><td>Epic</td><td>99.8000%</td></tr>
 <tr><td>Legendary</td><td>0.2000%</td></tr>
 </table>
 <h4>Win 4</h4>
@@ -2535,14 +3684,191 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <tr><td>100% glyph</td><td>100.0000%</td></tr>
 </table>
 <h4>Win 4</h4>
-<p>The 60% glyph is in every second ticket, the first one too. The others hold Stones.</p>
+<p>The 60% glyph is in every second ticket, the first one too. The others hold Stones. If your first Glyph ticket held Stones, the 60% glyph is in your tickets 2, 4, 6, 8….</p>
 <table>
-<tr><td>60% glyph</td><td>100.0000%</td></tr>
+<tr><td>Tickets 1, 3, 5, 7…: 60% glyph</td><td>100.0000%</td></tr>
+<tr><td>Tickets 2, 4, 6, 8…: Stones</td><td>100.0000%</td></tr>
 </table>
 <h4>Win 6</h4>
 <table>
 <tr><td>10% glyph</td><td>3.0000%</td></tr>
+<tr><td>No glyph</td><td>97.0000%</td></tr>
 </table>
+<h4>First win of a stage</h4>
+<p>Once for each stage: stages 2, 6 of every region.</p>
+<table>
+<tr><td>60% glyph x1</td><td>100.0000%</td></tr>
+</table>
+<h4>100% glyph</h4>
+<table>
+<tr><td>Success</td><td>100.0000%</td></tr>
+</table>
+<h4>100% glyph: On a success</h4>
+<p>+1 is one step. The glyph screen shows how much a step is on your piece.</p>
+<p>Every second stat a piece can get is equally likely.</p>
+<p>AGI: Weapon, Guard, Helmet, Armor, Gloves, Belt, Cape, Necklace, Earrings, Ring, Face, Keepsake</p>
+<table>
+<tr><td>+1</td><td>100.0000%</td></tr>
+</table>
+<table>
+<tr><td>Second stat +1</td><td>10.0000%</td></tr>
+<tr><td>No second stat</td><td>90.0000%</td></tr>
+</table>
+<h4>100% glyph: On a success</h4>
+<p>Main stat: Weapon</p>
+<p>All stats</p>
+<p>ATK: Gloves</p>
+<table>
+<tr><td>+1</td><td>85.0000%</td></tr>
+<tr><td>+2</td><td>15.0000%</td></tr>
+</table>
+<h4>100% glyph: On a success</h4>
+<p>Every stat and piece not named above for this glyph</p>
+<table>
+<tr><td>+1</td><td>85.0000%</td></tr>
+<tr><td>+2</td><td>15.0000%</td></tr>
+</table>
+<table>
+<tr><td>Second stat +1</td><td>8.5000%</td></tr>
+<tr><td>No second stat</td><td>91.5000%</td></tr>
+</table>
+<h4>60% glyph</h4>
+<table>
+<tr><td>Success</td><td>60.0000%</td></tr>
+<tr><td>a slot burned</td><td>40.0000%</td></tr>
+</table>
+<h4>60% glyph: On a success</h4>
+<p>ATK: Weapon</p>
+<table>
+<tr><td>+1</td><td>25.0000%</td></tr>
+<tr><td>+2</td><td>50.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+</table>
+<table>
+<tr><td>Main stat +1</td><td>100.0000%</td></tr>
+</table>
+<table>
+<tr><td>Second stat +1</td><td>11.2500%</td></tr>
+<tr><td>No second stat</td><td>88.7500%</td></tr>
+</table>
+<h4>60% glyph: On a success</h4>
+<p>AGI: Weapon, Guard, Helmet, Armor, Gloves, Belt, Cape, Necklace, Earrings, Ring, Face, Keepsake</p>
+<table>
+<tr><td>+1</td><td>50.0000%</td></tr>
+<tr><td>+2</td><td>50.0000%</td></tr>
+</table>
+<table>
+<tr><td>Second stat +1</td><td>15.0000%</td></tr>
+<tr><td>No second stat</td><td>85.0000%</td></tr>
+</table>
+<h4>60% glyph: On a success</h4>
+<p>Main stat: Weapon</p>
+<p>All stats</p>
+<p>ATK: Gloves</p>
+<table>
+<tr><td>+1</td><td>25.0000%</td></tr>
+<tr><td>+2</td><td>50.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+</table>
+<h4>60% glyph: On a success</h4>
+<p>Every stat and piece not named above for this glyph</p>
+<table>
+<tr><td>+1</td><td>25.0000%</td></tr>
+<tr><td>+2</td><td>50.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+</table>
+<table>
+<tr><td>Second stat +1</td><td>15.0000%</td></tr>
+<tr><td>No second stat</td><td>85.0000%</td></tr>
+</table>
+<h4>10% glyph</h4>
+<table>
+<tr><td>Success</td><td>10.0000%</td></tr>
+<tr><td>a slot burned</td><td>90.0000%</td></tr>
+</table>
+<h4>10% glyph: On a success</h4>
+<p>ATK: Weapon</p>
+<table>
+<tr><td>+3</td><td>20.0000%</td></tr>
+<tr><td>+4</td><td>20.0000%</td></tr>
+<tr><td>+5</td><td>20.0000%</td></tr>
+<tr><td>+6</td><td>20.0000%</td></tr>
+<tr><td>+7</td><td>20.0000%</td></tr>
+</table>
+<table>
+<tr><td>Main stat +3</td><td>100.0000%</td></tr>
+</table>
+<table>
+<tr><td>Second stat +1</td><td>10.0000%</td></tr>
+<tr><td>Second stat +2</td><td>6.6667%</td></tr>
+<tr><td>Second stat +3</td><td>3.3333%</td></tr>
+<tr><td>No second stat</td><td>80.0000%</td></tr>
+</table>
+<h4>10% glyph: On a success</h4>
+<p>Main stat: Weapon</p>
+<p>All stats: Weapon, Guard, Helmet, Armor</p>
+<table>
+<tr><td>+3</td><td>20.0000%</td></tr>
+<tr><td>+4</td><td>20.0000%</td></tr>
+<tr><td>+5</td><td>20.0000%</td></tr>
+<tr><td>+6</td><td>20.0000%</td></tr>
+<tr><td>+7</td><td>20.0000%</td></tr>
+</table>
+<h4>10% glyph: On a success</h4>
+<p>ATK: Gloves</p>
+<p>All stats: Gloves, Shoes, Belt, Cape, Necklace, Earrings, Ring, Face, Keepsake</p>
+<table>
+<tr><td>+2</td><td>45.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+<tr><td>+4</td><td>15.0000%</td></tr>
+<tr><td>+5</td><td>15.0000%</td></tr>
+</table>
+<h4>10% glyph: On a success</h4>
+<p>AGI: Weapon, Guard, Helmet, Armor, Gloves, Belt, Cape, Necklace, Earrings, Ring, Face, Keepsake</p>
+<table>
+<tr><td>+2</td><td>50.0000%</td></tr>
+<tr><td>+3</td><td>30.0000%</td></tr>
+<tr><td>+4</td><td>20.0000%</td></tr>
+</table>
+<table>
+<tr><td>Second stat +1</td><td>8.3333%</td></tr>
+<tr><td>Second stat +2</td><td>8.3333%</td></tr>
+<tr><td>Second stat +3</td><td>8.3333%</td></tr>
+<tr><td>No second stat</td><td>75.0000%</td></tr>
+</table>
+<h4>10% glyph: On a success</h4>
+<p>LUK: Weapon, Guard, Helmet, Armor</p>
+<p>HP: Weapon, Guard, Helmet, Armor</p>
+<p>DEF: Guard, Helmet, Armor</p>
+<p>Main stat: Guard, Helmet, Armor</p>
+<table>
+<tr><td>+3</td><td>20.0000%</td></tr>
+<tr><td>+4</td><td>20.0000%</td></tr>
+<tr><td>+5</td><td>20.0000%</td></tr>
+<tr><td>+6</td><td>20.0000%</td></tr>
+<tr><td>+7</td><td>20.0000%</td></tr>
+</table>
+<table>
+<tr><td>Second stat +1</td><td>8.3333%</td></tr>
+<tr><td>Second stat +2</td><td>8.3333%</td></tr>
+<tr><td>Second stat +3</td><td>8.3333%</td></tr>
+<tr><td>No second stat</td><td>75.0000%</td></tr>
+</table>
+<h4>10% glyph: On a success</h4>
+<p>Every stat and piece not named above for this glyph</p>
+<table>
+<tr><td>+2</td><td>45.0000%</td></tr>
+<tr><td>+3</td><td>25.0000%</td></tr>
+<tr><td>+4</td><td>15.0000%</td></tr>
+<tr><td>+5</td><td>15.0000%</td></tr>
+</table>
+<table>
+<tr><td>Second stat +1</td><td>8.3333%</td></tr>
+<tr><td>Second stat +2</td><td>8.3333%</td></tr>
+<tr><td>Second stat +3</td><td>8.3333%</td></tr>
+<tr><td>No second stat</td><td>75.0000%</td></tr>
+</table>
+<p>A win that is not named here gives a fixed amount of Stones.</p>
 <h3>Runes</h3>
 <h4>Win 2</h4>
 <table>
@@ -2556,6 +3882,12 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <table>
 <tr><td>Crude rune</td><td>100.0000%</td></tr>
 </table>
+<h4>First win of a stage</h4>
+<p>Once for each stage: stages 1, 3, 5, 7, 9 of every region.</p>
+<table>
+<tr><td>Crude rune x2</td><td>100.0000%</td></tr>
+</table>
+<p>A win that is not named here gives a fixed amount of Stones.</p>
 <p>The rune of win 6 comes from the boss of region 7 on. Before that it is Stones.</p>
 <h3>Stars of a piece</h3>
 <table>
@@ -2566,12 +3898,14 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <tr><td>Epic</td><td>0.0000%</td><td>60.0000%</td><td>30.0000%</td><td>9.9500%</td><td>0.0500%</td></tr>
 <tr><td>Legendary</td><td>0.0000%</td><td>0.0000%</td><td>90.0000%</td><td>9.9500%</td><td>0.0500%</td></tr>
 </table>
+<p>At 2, 3 and 4 stars, each of 101 sizes of the bonus is equally likely (0.9901%). At 1 star the smallest size has 50.4950%, at 5 stars the largest size has 50.4950%; each of the 50 other sizes has 0.9901%.</p>
 <h3>Grade of a piece&#39;s lines</h3>
 <table>
 <tr><td>Required level</td><td>Rare</td><td>Epic</td><td>Unique</td><td>Legendary</td></tr>
 <tr><td>1+</td><td>65.0000%</td><td>35.0000%</td><td>0.0000%</td><td>0.0000%</td></tr>
 <tr><td>25+</td><td>65.0000%</td><td>28.0000%</td><td>6.0000%</td><td>1.0000%</td></tr>
 </table>
+<p>The first rune line has this grade. Each further line has the same grade with 25.0000%, otherwise one grade lower, never below Rare.</p>
 <h3>Which piece it is</h3>
 <p>The level is that of the stage&#39;s boss, but at most 25 above your highest hero.</p>
 <h4>Weapon, Warrior</h4>
@@ -3281,6 +4615,388 @@ th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top;f
 <tr><td>Lv 375-379</td><td>Ash Feather Earrings, Fourth Notch Ring, Ten Seconds</td><td>33.3333%</td></tr>
 <tr><td>Lv 380-384</td><td>Ash Feather Earrings, Early Light Necklace, Fourth Notch Ring</td><td>33.3333%</td></tr>
 <tr><td>Lv 385-398</td><td>Ash Feather Earrings, Early Light Necklace, Keystone Ring</td><td>33.3333%</td></tr>
+</table>
+<p>Each win gives pieces of its own stage.</p>
+<h3>What the star line raises</h3>
+<h4>Warrior</h4>
+<table>
+<tr><td>Guard: DEF</td><td>100.0000%</td></tr>
+<tr><td>Weapon: STR</td><td>100.0000%</td></tr>
+<tr><td>Cape: Skill chance</td><td>100.0000%</td></tr>
+<tr><td>Belt: Max HP</td><td>100.0000%</td></tr>
+<tr><td>Armor: Max HP</td><td>50.0000%</td></tr>
+<tr><td>Armor: DEF</td><td>50.0000%</td></tr>
+<tr><td>Gloves: Crit</td><td>100.0000%</td></tr>
+<tr><td>Helmet: Max HP</td><td>50.0000%</td></tr>
+<tr><td>Helmet: DEF</td><td>50.0000%</td></tr>
+<tr><td>Shoes: AGI</td><td>100.0000%</td></tr>
+<tr><td>Earrings: STR</td><td>33.3333%</td></tr>
+<tr><td>Earrings: HP stat</td><td>16.6667%</td></tr>
+<tr><td>Earrings: Max HP</td><td>16.6667%</td></tr>
+<tr><td>Earrings: AGI</td><td>33.3333%</td></tr>
+<tr><td>Necklace: STR</td><td>33.3333%</td></tr>
+<tr><td>Necklace: HP stat</td><td>16.6667%</td></tr>
+<tr><td>Necklace: Max HP</td><td>16.6667%</td></tr>
+<tr><td>Necklace: AGI</td><td>33.3333%</td></tr>
+<tr><td>Ring: STR</td><td>33.3333%</td></tr>
+<tr><td>Ring: HP stat</td><td>16.6667%</td></tr>
+<tr><td>Ring: Max HP</td><td>16.6667%</td></tr>
+<tr><td>Ring: AGI</td><td>33.3333%</td></tr>
+</table>
+<h4>Archer</h4>
+<table>
+<tr><td>Quiver: Crit</td><td>100.0000%</td></tr>
+<tr><td>Weapon: DEX</td><td>100.0000%</td></tr>
+<tr><td>Cape: Skill chance</td><td>100.0000%</td></tr>
+<tr><td>Belt: Max HP</td><td>100.0000%</td></tr>
+<tr><td>Armor: Max HP</td><td>50.0000%</td></tr>
+<tr><td>Armor: DEF</td><td>50.0000%</td></tr>
+<tr><td>Gloves: Crit</td><td>100.0000%</td></tr>
+<tr><td>Helmet: Max HP</td><td>50.0000%</td></tr>
+<tr><td>Helmet: DEF</td><td>50.0000%</td></tr>
+<tr><td>Shoes: AGI</td><td>100.0000%</td></tr>
+<tr><td>Earrings: DEX</td><td>33.3333%</td></tr>
+<tr><td>Earrings: HP stat</td><td>16.6667%</td></tr>
+<tr><td>Earrings: Max HP</td><td>16.6667%</td></tr>
+<tr><td>Earrings: AGI</td><td>33.3333%</td></tr>
+<tr><td>Necklace: DEX</td><td>33.3333%</td></tr>
+<tr><td>Necklace: HP stat</td><td>16.6667%</td></tr>
+<tr><td>Necklace: Max HP</td><td>16.6667%</td></tr>
+<tr><td>Necklace: AGI</td><td>33.3333%</td></tr>
+<tr><td>Ring: DEX</td><td>33.3333%</td></tr>
+<tr><td>Ring: HP stat</td><td>16.6667%</td></tr>
+<tr><td>Ring: Max HP</td><td>16.6667%</td></tr>
+<tr><td>Ring: AGI</td><td>33.3333%</td></tr>
+</table>
+<h4>Mage</h4>
+<table>
+<tr><td>Tome: Skill chance</td><td>100.0000%</td></tr>
+<tr><td>Weapon: INT</td><td>100.0000%</td></tr>
+<tr><td>Cape: Skill chance</td><td>100.0000%</td></tr>
+<tr><td>Belt: Max HP</td><td>100.0000%</td></tr>
+<tr><td>Armor: Max HP</td><td>50.0000%</td></tr>
+<tr><td>Armor: DEF</td><td>50.0000%</td></tr>
+<tr><td>Gloves: Crit</td><td>100.0000%</td></tr>
+<tr><td>Helmet: Max HP</td><td>50.0000%</td></tr>
+<tr><td>Helmet: DEF</td><td>50.0000%</td></tr>
+<tr><td>Shoes: AGI</td><td>100.0000%</td></tr>
+<tr><td>Earrings: INT</td><td>33.3333%</td></tr>
+<tr><td>Earrings: HP stat</td><td>16.6667%</td></tr>
+<tr><td>Earrings: Max HP</td><td>16.6667%</td></tr>
+<tr><td>Earrings: AGI</td><td>33.3333%</td></tr>
+<tr><td>Necklace: INT</td><td>33.3333%</td></tr>
+<tr><td>Necklace: HP stat</td><td>16.6667%</td></tr>
+<tr><td>Necklace: Max HP</td><td>16.6667%</td></tr>
+<tr><td>Necklace: AGI</td><td>33.3333%</td></tr>
+<tr><td>Ring: INT</td><td>33.3333%</td></tr>
+<tr><td>Ring: HP stat</td><td>16.6667%</td></tr>
+<tr><td>Ring: Max HP</td><td>16.6667%</td></tr>
+<tr><td>Ring: AGI</td><td>33.3333%</td></tr>
+</table>
+<h4>Thief</h4>
+<table>
+<tr><td>Guard: DEF</td><td>100.0000%</td></tr>
+<tr><td>Weapon: LUK</td><td>100.0000%</td></tr>
+<tr><td>Cape: Skill chance</td><td>100.0000%</td></tr>
+<tr><td>Belt: Max HP</td><td>100.0000%</td></tr>
+<tr><td>Armor: Max HP</td><td>50.0000%</td></tr>
+<tr><td>Armor: DEF</td><td>50.0000%</td></tr>
+<tr><td>Gloves: Crit</td><td>100.0000%</td></tr>
+<tr><td>Helmet: Max HP</td><td>50.0000%</td></tr>
+<tr><td>Helmet: DEF</td><td>50.0000%</td></tr>
+<tr><td>Shoes: AGI</td><td>100.0000%</td></tr>
+<tr><td>Earrings: LUK</td><td>33.3333%</td></tr>
+<tr><td>Earrings: HP stat</td><td>16.6667%</td></tr>
+<tr><td>Earrings: Max HP</td><td>16.6667%</td></tr>
+<tr><td>Earrings: AGI</td><td>33.3333%</td></tr>
+<tr><td>Necklace: LUK</td><td>33.3333%</td></tr>
+<tr><td>Necklace: HP stat</td><td>16.6667%</td></tr>
+<tr><td>Necklace: Max HP</td><td>16.6667%</td></tr>
+<tr><td>Necklace: AGI</td><td>33.3333%</td></tr>
+<tr><td>Ring: LUK</td><td>33.3333%</td></tr>
+<tr><td>Ring: HP stat</td><td>16.6667%</td></tr>
+<tr><td>Ring: Max HP</td><td>16.6667%</td></tr>
+<tr><td>Ring: AGI</td><td>33.3333%</td></tr>
+</table>
+<h3>How many rune lines</h3>
+<table>
+<tr><td>Common</td><td>0</td></tr>
+<tr><td>Uncommon</td><td>0</td></tr>
+<tr><td>Rare</td><td>1</td></tr>
+<tr><td>Epic</td><td>2</td></tr>
+<tr><td>Legendary</td><td>3</td></tr>
+</table>
+<h4>Guard lines at Rare</h4>
+<p>For the next line, a kind the piece already has counts with half of the chance written here; then all chances are raised by the same factor, so that they make 100% again. Every value in a range is equally likely: steps of 0.1%, whole points steps of 1.</p>
+<p>Max HP 2.0-4.0%, DEF 9.0-17.0%, Evasion 2.0-3.0%</p>
+<table>
+<tr><td>Each kind</td><td>33.3333%</td></tr>
+</table>
+<h4>Guard lines at Epic</h4>
+<p>Max HP 4.1-6.0%, DEF 17.1-26.0%, Evasion 3.1-5.0%, Damage taken 2.0-4.0%, Lifesteal 3.5-7.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
+</table>
+<h4>Guard lines at Unique</h4>
+<p>Max HP 6.1-8.0%, DEF 26.1-34.0%, Evasion 5.1-6.0%, Damage taken 4.1-5.0%, Lifesteal 7.1-9.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
+</table>
+<h4>Guard lines at Legendary</h4>
+<p>Max HP 8.1-9.0%, DEF 34.1-38.0%, Evasion 6.1-7.0%, Damage taken 5.1-6.0%, Lifesteal 9.1-10.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
+</table>
+<h4>Weapon lines at Rare</h4>
+<p>Damage 2.0-4.0%, Crit 2.0-4.0%, Skill chance 2.0-4.0%</p>
+<table>
+<tr><td>Each kind</td><td>33.3333%</td></tr>
+</table>
+<h4>Weapon lines at Epic</h4>
+<p>Damage 4.1-6.0%, Crit 4.1-6.0%, Skill chance 4.1-7.0%, Boss damage 6.0-12.0%, Ignore DEF 3.0-6.0%, Lifesteal 3.5-7.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.6667%</td></tr>
+</table>
+<h4>Weapon lines at Unique</h4>
+<p>Damage 6.1-8.0%, Crit 6.1-8.0%, Skill chance 7.1-9.0%, Boss damage 12.1-16.0%, Ignore DEF 6.1-8.0%, Lifesteal 7.1-9.0%, Crit damage 14.0-28.0%</p>
+<table>
+<tr><td>Each kind</td><td>14.2857%</td></tr>
+</table>
+<h4>Weapon lines at Legendary</h4>
+<p>Damage 8.1-9.0%, Crit 8.1-9.0%, Skill chance 9.1-10.0%, Boss damage 16.1-18.0%, Ignore DEF 8.1-9.0%, Lifesteal 9.1-10.0%, Crit damage 28.1-31.0%</p>
+<table>
+<tr><td>Each kind</td><td>14.2857%</td></tr>
+</table>
+<h4>Cape lines at Rare</h4>
+<p>Max HP 2.0-4.0%, DEF 9.0-17.0%, Evasion 2.0-3.0%, Damage 2.0-4.0%, Skill chance 2.0-4.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
+</table>
+<h4>Cape lines at Epic</h4>
+<p>Max HP 4.1-6.0%, DEF 17.1-26.0%, Evasion 3.1-5.0%, Damage 4.1-6.0%, Skill chance 4.1-7.0%, Damage taken 2.0-4.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.6667%</td></tr>
+</table>
+<h4>Cape lines at Unique</h4>
+<p>Max HP 6.1-8.0%, DEF 26.1-34.0%, Evasion 5.1-6.0%, Damage 6.1-8.0%, Skill chance 7.1-9.0%, Damage taken 4.1-5.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.6667%</td></tr>
+</table>
+<h4>Cape lines at Legendary</h4>
+<p>Max HP 8.1-9.0%, DEF 34.1-38.0%, Evasion 6.1-7.0%, Damage 8.1-9.0%, Skill chance 9.1-10.0%, Damage taken 5.1-6.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.6667%</td></tr>
+</table>
+<h4>Belt lines at Rare</h4>
+<p>Max HP 2.0-4.0%, DEF 9.0-17.0%, Skill chance 2.0-4.0%</p>
+<table>
+<tr><td>Each kind</td><td>33.3333%</td></tr>
+</table>
+<h4>Belt lines at Epic</h4>
+<p>Max HP 4.1-6.0%, DEF 17.1-26.0%, Skill chance 4.1-7.0%, Damage taken 2.0-4.0%, Lifesteal 3.5-7.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
+</table>
+<h4>Belt lines at Unique</h4>
+<p>Max HP 6.1-8.0%, DEF 26.1-34.0%, Skill chance 7.1-9.0%, Damage taken 4.1-5.0%, Lifesteal 7.1-9.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
+</table>
+<h4>Belt lines at Legendary</h4>
+<p>Max HP 8.1-9.0%, DEF 34.1-38.0%, Skill chance 9.1-10.0%, Damage taken 5.1-6.0%, Lifesteal 9.1-10.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
+</table>
+<h4>Armor lines at Rare</h4>
+<p>Max HP 2.0-4.0%, DEF 9.0-17.0%, Evasion 2.0-3.0%, Skill chance 2.0-4.0%</p>
+<table>
+<tr><td>Each kind</td><td>25.0000%</td></tr>
+</table>
+<h4>Armor lines at Epic</h4>
+<p>Max HP 4.1-6.0%, DEF 17.1-26.0%, Evasion 3.1-5.0%, Skill chance 4.1-7.0%, Lifesteal 3.5-7.0%, Damage taken 2.0-4.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.6667%</td></tr>
+</table>
+<h4>Armor lines at Unique</h4>
+<p>Max HP 6.1-8.0%, DEF 26.1-34.0%, Evasion 5.1-6.0%, Skill chance 7.1-9.0%, Lifesteal 7.1-9.0%, Damage taken 4.1-5.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.6667%</td></tr>
+</table>
+<h4>Armor lines at Legendary</h4>
+<p>Max HP 8.1-9.0%, DEF 34.1-38.0%, Evasion 6.1-7.0%, Skill chance 9.1-10.0%, Lifesteal 9.1-10.0%, Damage taken 5.1-6.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.6667%</td></tr>
+</table>
+<h4>Gloves lines at Rare</h4>
+<p>Damage 2.0-4.0%, Crit 2.0-4.0%, Evasion 2.0-3.0%, Skill chance 2.0-4.0%</p>
+<table>
+<tr><td>Each kind</td><td>25.0000%</td></tr>
+</table>
+<h4>Gloves lines at Epic</h4>
+<p>Damage 4.1-6.0%, Crit 4.1-6.0%, Evasion 3.1-5.0%, Skill chance 4.1-7.0%, Ignore DEF 3.0-6.0%, Lifesteal 3.5-7.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.6667%</td></tr>
+</table>
+<h4>Gloves lines at Unique</h4>
+<p>Damage 6.1-8.0%, Crit 6.1-8.0%, Evasion 5.1-6.0%, Skill chance 7.1-9.0%, Ignore DEF 6.1-8.0%, Lifesteal 7.1-9.0%, Crit damage 14.0-28.0%</p>
+<table>
+<tr><td>Each kind</td><td>14.2857%</td></tr>
+</table>
+<h4>Gloves lines at Legendary</h4>
+<p>Damage 8.1-9.0%, Crit 8.1-9.0%, Evasion 6.1-7.0%, Skill chance 9.1-10.0%, Ignore DEF 8.1-9.0%, Lifesteal 9.1-10.0%, Crit damage 28.1-31.0%</p>
+<table>
+<tr><td>Each kind</td><td>14.2857%</td></tr>
+</table>
+<h4>Helmet lines at Rare</h4>
+<p>Max HP 2.0-4.0%, DEF 9.0-17.0%, Damage 2.0-4.0%, Skill chance 2.0-4.0%, Evasion 2.0-3.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
+</table>
+<h4>Helmet lines at Epic</h4>
+<p>Max HP 4.1-6.0%, DEF 17.1-26.0%, Damage 4.1-6.0%, Skill chance 4.1-7.0%, Evasion 3.1-5.0%, Lifesteal 3.5-7.0%, Damage taken 2.0-4.0%</p>
+<table>
+<tr><td>Each kind</td><td>14.2857%</td></tr>
+</table>
+<h4>Helmet lines at Unique</h4>
+<p>Max HP 6.1-8.0%, DEF 26.1-34.0%, Damage 6.1-8.0%, Skill chance 7.1-9.0%, Evasion 5.1-6.0%, Lifesteal 7.1-9.0%, Damage taken 4.1-5.0%</p>
+<table>
+<tr><td>Each kind</td><td>14.2857%</td></tr>
+</table>
+<h4>Helmet lines at Legendary</h4>
+<p>Max HP 8.1-9.0%, DEF 34.1-38.0%, Damage 8.1-9.0%, Skill chance 9.1-10.0%, Evasion 6.1-7.0%, Lifesteal 9.1-10.0%, Damage taken 5.1-6.0%</p>
+<table>
+<tr><td>Each kind</td><td>14.2857%</td></tr>
+</table>
+<h4>Shoes lines at Rare</h4>
+<p>Max HP 2.0-4.0%, DEF 9.0-17.0%, Evasion 2.0-3.0%, Damage 2.0-4.0%, Crit 2.0-4.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
+</table>
+<h4>Shoes lines at Epic</h4>
+<p>Max HP 4.1-6.0%, DEF 17.1-26.0%, Evasion 3.1-5.0%, Damage 4.1-6.0%, Crit 4.1-6.0%, Damage taken 2.0-4.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.6667%</td></tr>
+</table>
+<h4>Shoes lines at Unique</h4>
+<p>Max HP 6.1-8.0%, DEF 26.1-34.0%, Evasion 5.1-6.0%, Damage 6.1-8.0%, Crit 6.1-8.0%, Damage taken 4.1-5.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.6667%</td></tr>
+</table>
+<h4>Shoes lines at Legendary</h4>
+<p>Max HP 8.1-9.0%, DEF 34.1-38.0%, Evasion 6.1-7.0%, Damage 8.1-9.0%, Crit 8.1-9.0%, Damage taken 5.1-6.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.6667%</td></tr>
+</table>
+<h4>Earrings lines at Rare</h4>
+<p>Damage 2.0-4.0%, Crit 2.0-4.0%, Skill chance 2.0-4.0%, Evasion 2.0-3.0%</p>
+<table>
+<tr><td>Each kind</td><td>25.0000%</td></tr>
+</table>
+<h4>Earrings lines at Epic</h4>
+<p>Damage 4.1-6.0%, Crit 4.1-6.0%, Skill chance 4.1-7.0%, Evasion 3.1-5.0%, Ignore DEF 3.0-6.0%, Drop chance 0.5-1.0%, Stones 3.0-6.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.1290%</td></tr>
+<tr><td>Drop chance</td><td>3.2258%</td></tr>
+</table>
+<h4>Earrings lines at Unique</h4>
+<p>Damage 6.1-8.0%, Crit 6.1-8.0%, Skill chance 7.1-9.0%, Evasion 5.1-6.0%, Ignore DEF 6.1-8.0%, Drop chance 1.1-1.5%, Stones 6.1-8.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.1290%</td></tr>
+<tr><td>Drop chance</td><td>3.2258%</td></tr>
+</table>
+<h4>Earrings lines at Legendary</h4>
+<p>Damage 8.1-9.0%, Crit 8.1-9.0%, Skill chance 9.1-10.0%, Evasion 6.1-7.0%, Ignore DEF 8.1-9.0%, Drop chance 1.6-2.0%, Stones 8.1-9.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.1290%</td></tr>
+<tr><td>Drop chance</td><td>3.2258%</td></tr>
+</table>
+<h4>Necklace lines at Rare</h4>
+<p>Damage 2.0-4.0%, Crit 2.0-4.0%, Skill chance 2.0-4.0%, Max HP 2.0-4.0%</p>
+<table>
+<tr><td>Each kind</td><td>25.0000%</td></tr>
+</table>
+<h4>Necklace lines at Epic</h4>
+<p>Damage 4.1-6.0%, Crit 4.1-6.0%, Skill chance 4.1-7.0%, Max HP 4.1-6.0%, Lifesteal 3.5-7.0%, Boss damage 6.0-12.0%, Drop chance 0.5-1.0%, Stones 3.0-6.0%</p>
+<table>
+<tr><td>Each kind</td><td>13.8889%</td></tr>
+<tr><td>Drop chance</td><td>2.7778%</td></tr>
+</table>
+<h4>Necklace lines at Unique</h4>
+<p>Damage 6.1-8.0%, Crit 6.1-8.0%, Skill chance 7.1-9.0%, Max HP 6.1-8.0%, Lifesteal 7.1-9.0%, Boss damage 12.1-16.0%, Drop chance 1.1-1.5%, Stones 6.1-8.0%</p>
+<table>
+<tr><td>Each kind</td><td>13.8889%</td></tr>
+<tr><td>Drop chance</td><td>2.7778%</td></tr>
+</table>
+<h4>Necklace lines at Legendary</h4>
+<p>Damage 8.1-9.0%, Crit 8.1-9.0%, Skill chance 9.1-10.0%, Max HP 8.1-9.0%, Lifesteal 9.1-10.0%, Boss damage 16.1-18.0%, Drop chance 1.6-2.0%, Stones 8.1-9.0%</p>
+<table>
+<tr><td>Each kind</td><td>13.8889%</td></tr>
+<tr><td>Drop chance</td><td>2.7778%</td></tr>
+</table>
+<h4>Ring lines at Rare</h4>
+<p>Damage 2.0-4.0%, Crit 2.0-4.0%, Max HP 2.0-4.0%, Skill chance 2.0-4.0%</p>
+<table>
+<tr><td>Each kind</td><td>25.0000%</td></tr>
+</table>
+<h4>Ring lines at Epic</h4>
+<p>Damage 4.1-6.0%, Crit 4.1-6.0%, Max HP 4.1-6.0%, Skill chance 4.1-7.0%, Lifesteal 3.5-7.0%, Drop chance 0.5-1.0%, Stones 3.0-6.0%</p>
+<table>
+<tr><td>Each kind</td><td>16.1290%</td></tr>
+<tr><td>Drop chance</td><td>3.2258%</td></tr>
+</table>
+<h4>Ring lines at Unique</h4>
+<p>Damage 6.1-8.0%, Crit 6.1-8.0%, Max HP 6.1-8.0%, Skill chance 7.1-9.0%, Lifesteal 7.1-9.0%, Crit damage 14.0-28.0%, Drop chance 1.1-1.5%, Stones 6.1-8.0%</p>
+<table>
+<tr><td>Each kind</td><td>13.8889%</td></tr>
+<tr><td>Drop chance</td><td>2.7778%</td></tr>
+</table>
+<h4>Ring lines at Legendary</h4>
+<p>Damage 8.1-9.0%, Crit 8.1-9.0%, Max HP 8.1-9.0%, Skill chance 9.1-10.0%, Lifesteal 9.1-10.0%, Crit damage 28.1-31.0%, Drop chance 1.6-2.0%, Stones 8.1-9.0%</p>
+<table>
+<tr><td>Each kind</td><td>13.8889%</td></tr>
+<tr><td>Drop chance</td><td>2.7778%</td></tr>
+</table>
+<h4>Quiver lines at Rare</h4>
+<p>For the next line, a kind the piece already has counts with half of the chance written here; then all chances are raised by the same factor, so that they make 100% again. Every value in a range is equally likely: steps of 0.1%, whole points steps of 1.</p>
+<p>Max HP 2.0-4.0%, DEF 9.0-17.0%, Evasion 2.0-3.0%</p>
+<table>
+<tr><td>Each kind</td><td>33.3333%</td></tr>
+</table>
+<h4>Quiver lines at Epic</h4>
+<p>Max HP 4.1-6.0%, DEF 17.1-26.0%, Evasion 3.1-5.0%, Damage taken 2.0-4.0%, Lifesteal 3.5-7.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
+</table>
+<h4>Quiver lines at Unique</h4>
+<p>Max HP 6.1-8.0%, DEF 26.1-34.0%, Evasion 5.1-6.0%, Damage taken 4.1-5.0%, Lifesteal 7.1-9.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
+</table>
+<h4>Quiver lines at Legendary</h4>
+<p>Max HP 8.1-9.0%, DEF 34.1-38.0%, Evasion 6.1-7.0%, Damage taken 5.1-6.0%, Lifesteal 9.1-10.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
+</table>
+<h4>Tome lines at Rare</h4>
+<p>For the next line, a kind the piece already has counts with half of the chance written here; then all chances are raised by the same factor, so that they make 100% again. Every value in a range is equally likely: steps of 0.1%, whole points steps of 1.</p>
+<p>Max HP 2.0-4.0%, DEF 9.0-17.0%, Evasion 2.0-3.0%</p>
+<table>
+<tr><td>Each kind</td><td>33.3333%</td></tr>
+</table>
+<h4>Tome lines at Epic</h4>
+<p>Max HP 4.1-6.0%, DEF 17.1-26.0%, Evasion 3.1-5.0%, Damage taken 2.0-4.0%, Lifesteal 3.5-7.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
+</table>
+<h4>Tome lines at Unique</h4>
+<p>Max HP 6.1-8.0%, DEF 26.1-34.0%, Evasion 5.1-6.0%, Damage taken 4.1-5.0%, Lifesteal 7.1-9.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
+</table>
+<h4>Tome lines at Legendary</h4>
+<p>Max HP 8.1-9.0%, DEF 34.1-38.0%, Evasion 6.1-7.0%, Damage taken 5.1-6.0%, Lifesteal 9.1-10.0%</p>
+<table>
+<tr><td>Each kind</td><td>20.0000%</td></tr>
 </table>
 </section>
 </section>
