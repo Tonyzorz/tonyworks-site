@@ -1,0 +1,2132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>All chances – The Nth Loop / 모든 확률 – N번째 루프</title>
+<meta name="description" content="Every drop chance in The Nth Loop: Incremental RPG, before and after a purchase.">
+<!-- Made by a command (tools/balance, odds) from the game's own rules. Never change a figure here by hand. -->
+<style>
+  :root { --bg: #f7f5ef; --fg: #1f1d1a; --muted: #5e5a52; --line: #dcd6c8; --card: #ffffff; --accent: #7a4a12; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #18130e; --fg: #ece9e1; --muted: #a9a59b; --line: #3a3228; --card: #221b14; --accent: #e6b45c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 8px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 32px 0 4px; }
+  p, li { overflow-wrap: anywhere; }
+  .meta { color: var(--muted); margin: 0 0 16px; }
+  .note { color: var(--muted); font-size: .85rem; margin: 0 0 16px; }
+  .summary { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 16px; }
+  a { color: var(--accent); }
+  nav { margin: 0 0 24px; }
+  nav a { display: inline-block; margin: 0 12px 4px 0; }
+  section + section { margin-top: 64px; }
+  table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); margin: 8px 0 16px; font-size: .8rem; line-height: 1.35; font-variant-numeric: tabular-nums; }
+  caption { text-align: left; font-size: .95rem; font-weight: 600; padding: 4px 0; }
+  caption span { color: var(--muted); font-weight: 400; }
+  th, td { border-top: 1px solid var(--line); padding: 6px 3px; text-align: right; vertical-align: top; }
+  th:first-child { text-align: left; font-weight: 400; color: var(--muted); padding-left: 8px; width: 18%; }
+  .lv tr { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); }
+  .lv th, .lv td { border: 0; }
+  .lv tbody th { grid-column: 1 / -1; width: auto; padding-bottom: 0; }
+  .lv thead th:first-child { display: none; }
+  small { display: block; color: var(--muted); font-size: .7rem; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#en">English</a><a href="#ko" lang="ko">한국어</a></nav>
+
+<section id="en">
+<h1>All chances: The Nth Loop</h1>
+<p class="meta">The Nth Loop: Incremental RPG, for iPhone and Android · made by Tony Works · version 3.0.0 · 2026-12-31 · World 4, Rotten Swamp</p>
+<nav><a href="#rules">What changes a chance</a><a href="#bosses">Bosses</a><a href="#monsters">Monsters</a><a href="../support.html">Support</a></nav>
+<nav><a href="odds.html">World 1, Home Valley</a><a href="odds_2.html">World 2, Crystal Caves</a><a href="odds_3.html">World 3, Jungle River</a><strong>World 4, Rotten Swamp</strong><a href="odds_5.html">World 5, Frozen Spiral</a><a href="odds_6.html">World 6, Sunken Islands</a><a href="odds_7.html">World 7, Fire Mountain</a><a href="odds_8.html">World 8, Sky Islands</a><a href="odds_9.html">World 9, Hedge Maze</a><a href="odds_10.html">World 10</a><a href="odds_11.html">World 11, The Season Wheel</a><a href="odds_12.html">World 12, The Giant's Kitchen</a><a href="odds_13.html">World 13, Mirror Lake</a><a href="odds_14.html">World 14, The Walking Town</a><a href="odds_15.html">World 15, Sugar Fair</a><a href="odds_16.html">World 16, Marigold Night</a><a href="odds_17.html">World 17, Museum of Yesterday</a><a href="odds_18.html">World 18, The White Page</a><a href="odds_19.html">World 19, The Moon</a><a href="odds_20.html">World 20</a></nav>
+<p class="summary">Every figure is the chance for one win, for a hero without LUCK points. The game itself wrote this page, with the same rules that decide a win. In the game, the fight card and the book show the exact chance for your own hero.</p>
+
+<h2 id="rules">What changes a chance</h2>
+<ul>
+<li>Lutti, goods, wins without a piece, LUCK, stars and equipment change the chances of every world in the same way: <a href="odds.html#rules">it stands on the first page</a>.</li>
+<li><strong>Night piece:</strong> Wisp Boots comes only at night and only from Hollow King: 10%, and 5% more after every win without it. These figures are the night's own; the night does not raise them once more.</li>
+<li>What is not listed here shows its exact chances on its own fight card.</li>
+</ul>
+<p>How to read a figure: at least four digits, counted from the first that is not 0. Shorter figures are exact.</p>
+
+<h2 id="bosses">Bosses</h2>
+<nav><a href="#blight_rat">Blight Rat</a><a href="#twelfth_owl">Twelfth Owl</a><a href="#orchard_mother">Orchard Mother</a><a href="#toll_scorpion">Toll Scorpion</a><a href="#hollow_king">Hollow King</a></nav>
+<p>At night the monsters have higher levels, and from Lv 5,000 up a higher level makes the shared pieces of a boss rarer too. After that, every chance is x1.5. The tables have it all in them. Where all pieces of a boss together pass 100%, a win can bring more than one: "1 + 50%" means one for certain and one more with 50%. The same piece can come twice, and the figure of each piece counts that.</p>
+
+<h3 id="blight_rat">Blight Rat</h3>
+<p class="meta">Boss · by day Lv 37,000 · at night Lv 80,000</p>
+<table>
+<caption>Key piece: Rat King Ring <span>by day</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1%<small>+0.5%</small></td><td>1.5%<small>+0.75%</small></td><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td></tr>
+<tr><th>1</th><td>1.2%<small>+0.6%</small></td><td>1.8%<small>+0.9%</small></td><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td></tr>
+<tr><th>2</th><td>1.4%<small>+0.7%</small></td><td>2.1%<small>+1.05%</small></td><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td></tr>
+<tr><th>3</th><td>1.6%<small>+0.8%</small></td><td>2.4%<small>+1.2%</small></td><td>3.2%<small>+1.6%</small></td><td>4.8%<small>+2.4%</small></td></tr>
+<tr><th>4</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>5</th><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td><td>4%<small>+2%</small></td><td>6%<small>+3%</small></td></tr>
+<tr><th>6</th><td>2.2%<small>+1.1%</small></td><td>3.3%<small>+1.65%</small></td><td>4.4%<small>+2.2%</small></td><td>6.6%<small>+3.3%</small></td></tr>
+<tr><th>7</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>8</th><td>2.6%<small>+1.3%</small></td><td>3.9%<small>+1.95%</small></td><td>5.2%<small>+2.6%</small></td><td>7.8%<small>+3.9%</small></td></tr>
+<tr><th>9</th><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td><td>5.6%<small>+2.8%</small></td><td>8.4%<small>+4.2%</small></td></tr>
+<tr><th>10</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>Certain at</th><td>win 199</td><td>win 133</td><td>win 99</td><td>win 66</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Key piece: Rat King Ring <span>at night</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1.5%<small>+0.75%</small></td><td>2.25%<small>+1.125%</small></td><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td></tr>
+<tr><th>1</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>2</th><td>2.1%<small>+1.05%</small></td><td>3.15%<small>+1.575%</small></td><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td></tr>
+<tr><th>3</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>4</th><td>2.7%<small>+1.35%</small></td><td>4.05%<small>+2.025%</small></td><td>5.4%<small>+2.7%</small></td><td>8.1%<small>+4.05%</small></td></tr>
+<tr><th>5</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>6</th><td>3.3%<small>+1.65%</small></td><td>4.95%<small>+2.475%</small></td><td>6.6%<small>+3.3%</small></td><td>9.9%<small>+4.95%</small></td></tr>
+<tr><th>7</th><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td><td>7.2%<small>+3.6%</small></td><td>10.8%<small>+5.4%</small></td></tr>
+<tr><th>8</th><td>3.9%<small>+1.95%</small></td><td>5.85%<small>+2.925%</small></td><td>7.8%<small>+3.9%</small></td><td>11.7%<small>+5.85%</small></td></tr>
+<tr><th>9</th><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td><td>8.4%<small>+4.2%</small></td><td>12.6%<small>+6.3%</small></td></tr>
+<tr><th>10</th><td>4.5%<small>+2.25%</small></td><td>6.75%<small>+3.375%</small></td><td>9%<small>+4.5%</small></td><td>13.5%<small>+6.75%</small></td></tr>
+<tr><th>Certain at</th><td>win 133</td><td>win 88</td><td>win 66</td><td>win 44</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Its spirit <span>by day</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>3%<small>+1%</small></td><td>4.5%<small>+1.5%</small></td><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td></tr>
+<tr><th>1</th><td>3.6%<small>+1.2%</small></td><td>5.4%<small>+1.8%</small></td><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td></tr>
+<tr><th>2</th><td>4.2%<small>+1.4%</small></td><td>6.3%<small>+2.1%</small></td><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td></tr>
+<tr><th>3</th><td>4.8%<small>+1.6%</small></td><td>7.2%<small>+2.4%</small></td><td>9.6%<small>+3.2%</small></td><td>14.4%<small>+4.8%</small></td></tr>
+<tr><th>4</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>5</th><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td><td>12%<small>+4%</small></td><td>18%<small>+6%</small></td></tr>
+<tr><th>6</th><td>6.6%<small>+2.2%</small></td><td>9.9%<small>+3.3%</small></td><td>13.2%<small>+4.4%</small></td><td>19.8%<small>+6.6%</small></td></tr>
+<tr><th>7</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>8</th><td>7.8%<small>+2.6%</small></td><td>11.7%<small>+3.9%</small></td><td>15.6%<small>+5.2%</small></td><td>23.4%<small>+7.8%</small></td></tr>
+<tr><th>9</th><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td><td>16.8%<small>+5.6%</small></td><td>25.2%<small>+8.4%</small></td></tr>
+<tr><th>10</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>Certain at</th><td>win 98</td><td>win 65</td><td>win 48</td><td>win 32</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Its spirit <span>at night</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>4.5%<small>+1.5%</small></td><td>6.75%<small>+2.25%</small></td><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td></tr>
+<tr><th>1</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>2</th><td>6.3%<small>+2.1%</small></td><td>9.45%<small>+3.15%</small></td><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td></tr>
+<tr><th>3</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>4</th><td>8.1%<small>+2.7%</small></td><td>12.15%<small>+4.05%</small></td><td>16.2%<small>+5.4%</small></td><td>24.3%<small>+8.1%</small></td></tr>
+<tr><th>5</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>6</th><td>9.9%<small>+3.3%</small></td><td>14.85%<small>+4.95%</small></td><td>19.8%<small>+6.6%</small></td><td>29.7%<small>+9.9%</small></td></tr>
+<tr><th>7</th><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td><td>21.6%<small>+7.2%</small></td><td>32.4%<small>+10.8%</small></td></tr>
+<tr><th>8</th><td>11.7%<small>+3.9%</small></td><td>17.55%<small>+5.85%</small></td><td>23.4%<small>+7.8%</small></td><td>35.1%<small>+11.7%</small></td></tr>
+<tr><th>9</th><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td><td>25.2%<small>+8.4%</small></td><td>37.8%<small>+12.2%</small></td></tr>
+<tr><th>10</th><td>13.5%<small>+4.5%</small></td><td>20.25%<small>+6.75%</small></td><td>27%<small>+9%</small></td><td>40.5%<small>+9.5%</small></td></tr>
+<tr><th>Certain at</th><td>win 65</td><td>win 43</td><td>win 32</td><td>win 21</td></tr>
+</tbody>
+</table>
+<p>9 pieces: Iron Morion, Bogspore Katana, Teal Waistband, Navy Mail Coat, Plated Boots, Leaf Mask, Iron Bauldron, Sporebloom Flail, Spore Ring. Not raised by Lutti.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 37,000</th><td>4.2587%</td><td>6.388%</td><td>8.5173%</td><td>12.591%</td></tr>
+<tr><th>Night Lv 80,000</th><td>5.7676%</td><td>8.6513%</td><td>11.488%</td><td>16.6147%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>All of them together</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 37,000</th><td>38.328%</td><td>57.492%</td><td>76.6561%</td><td>1 + 14.9841%</td></tr>
+<tr><th>Night Lv 80,000</th><td>51.9081%</td><td>77.8621%</td><td>1 + 3.8162%</td><td>1 + 55.7243%</td></tr>
+</tbody>
+</table>
+
+<h3 id="twelfth_owl">Twelfth Owl</h3>
+<p class="meta">Boss · by day Lv 45,000 · at night Lv 140,000</p>
+<table>
+<caption>Key piece: Owl Ring <span>by day</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1%<small>+0.5%</small></td><td>1.5%<small>+0.75%</small></td><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td></tr>
+<tr><th>1</th><td>1.2%<small>+0.6%</small></td><td>1.8%<small>+0.9%</small></td><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td></tr>
+<tr><th>2</th><td>1.4%<small>+0.7%</small></td><td>2.1%<small>+1.05%</small></td><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td></tr>
+<tr><th>3</th><td>1.6%<small>+0.8%</small></td><td>2.4%<small>+1.2%</small></td><td>3.2%<small>+1.6%</small></td><td>4.8%<small>+2.4%</small></td></tr>
+<tr><th>4</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>5</th><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td><td>4%<small>+2%</small></td><td>6%<small>+3%</small></td></tr>
+<tr><th>6</th><td>2.2%<small>+1.1%</small></td><td>3.3%<small>+1.65%</small></td><td>4.4%<small>+2.2%</small></td><td>6.6%<small>+3.3%</small></td></tr>
+<tr><th>7</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>8</th><td>2.6%<small>+1.3%</small></td><td>3.9%<small>+1.95%</small></td><td>5.2%<small>+2.6%</small></td><td>7.8%<small>+3.9%</small></td></tr>
+<tr><th>9</th><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td><td>5.6%<small>+2.8%</small></td><td>8.4%<small>+4.2%</small></td></tr>
+<tr><th>10</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>Certain at</th><td>win 199</td><td>win 133</td><td>win 99</td><td>win 66</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Key piece: Owl Ring <span>at night</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1.5%<small>+0.75%</small></td><td>2.25%<small>+1.125%</small></td><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td></tr>
+<tr><th>1</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>2</th><td>2.1%<small>+1.05%</small></td><td>3.15%<small>+1.575%</small></td><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td></tr>
+<tr><th>3</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>4</th><td>2.7%<small>+1.35%</small></td><td>4.05%<small>+2.025%</small></td><td>5.4%<small>+2.7%</small></td><td>8.1%<small>+4.05%</small></td></tr>
+<tr><th>5</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>6</th><td>3.3%<small>+1.65%</small></td><td>4.95%<small>+2.475%</small></td><td>6.6%<small>+3.3%</small></td><td>9.9%<small>+4.95%</small></td></tr>
+<tr><th>7</th><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td><td>7.2%<small>+3.6%</small></td><td>10.8%<small>+5.4%</small></td></tr>
+<tr><th>8</th><td>3.9%<small>+1.95%</small></td><td>5.85%<small>+2.925%</small></td><td>7.8%<small>+3.9%</small></td><td>11.7%<small>+5.85%</small></td></tr>
+<tr><th>9</th><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td><td>8.4%<small>+4.2%</small></td><td>12.6%<small>+6.3%</small></td></tr>
+<tr><th>10</th><td>4.5%<small>+2.25%</small></td><td>6.75%<small>+3.375%</small></td><td>9%<small>+4.5%</small></td><td>13.5%<small>+6.75%</small></td></tr>
+<tr><th>Certain at</th><td>win 133</td><td>win 88</td><td>win 66</td><td>win 44</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Rare piece: Tally Bone <span>by day</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>3%<small>+1%</small></td><td>4.5%<small>+1.5%</small></td><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td></tr>
+<tr><th>1</th><td>3.6%<small>+1.2%</small></td><td>5.4%<small>+1.8%</small></td><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td></tr>
+<tr><th>2</th><td>4.2%<small>+1.4%</small></td><td>6.3%<small>+2.1%</small></td><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td></tr>
+<tr><th>3</th><td>4.8%<small>+1.6%</small></td><td>7.2%<small>+2.4%</small></td><td>9.6%<small>+3.2%</small></td><td>14.4%<small>+4.8%</small></td></tr>
+<tr><th>4</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>5</th><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td><td>12%<small>+4%</small></td><td>18%<small>+6%</small></td></tr>
+<tr><th>6</th><td>6.6%<small>+2.2%</small></td><td>9.9%<small>+3.3%</small></td><td>13.2%<small>+4.4%</small></td><td>19.8%<small>+6.6%</small></td></tr>
+<tr><th>7</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>8</th><td>7.8%<small>+2.6%</small></td><td>11.7%<small>+3.9%</small></td><td>15.6%<small>+5.2%</small></td><td>23.4%<small>+7.8%</small></td></tr>
+<tr><th>9</th><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td><td>16.8%<small>+5.6%</small></td><td>25.2%<small>+8.4%</small></td></tr>
+<tr><th>10</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>Certain at</th><td>win 98</td><td>win 65</td><td>win 48</td><td>win 32</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Rare piece: Tally Bone <span>at night</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>4.5%<small>+1.5%</small></td><td>6.75%<small>+2.25%</small></td><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td></tr>
+<tr><th>1</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>2</th><td>6.3%<small>+2.1%</small></td><td>9.45%<small>+3.15%</small></td><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td></tr>
+<tr><th>3</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>4</th><td>8.1%<small>+2.7%</small></td><td>12.15%<small>+4.05%</small></td><td>16.2%<small>+5.4%</small></td><td>24.3%<small>+8.1%</small></td></tr>
+<tr><th>5</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>6</th><td>9.9%<small>+3.3%</small></td><td>14.85%<small>+4.95%</small></td><td>19.8%<small>+6.6%</small></td><td>29.7%<small>+9.9%</small></td></tr>
+<tr><th>7</th><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td><td>21.6%<small>+7.2%</small></td><td>32.4%<small>+10.8%</small></td></tr>
+<tr><th>8</th><td>11.7%<small>+3.9%</small></td><td>17.55%<small>+5.85%</small></td><td>23.4%<small>+7.8%</small></td><td>35.1%<small>+11.7%</small></td></tr>
+<tr><th>9</th><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td><td>25.2%<small>+8.4%</small></td><td>37.8%<small>+12.2%</small></td></tr>
+<tr><th>10</th><td>13.5%<small>+4.5%</small></td><td>20.25%<small>+6.75%</small></td><td>27%<small>+9%</small></td><td>40.5%<small>+9.5%</small></td></tr>
+<tr><th>Certain at</th><td>win 65</td><td>win 43</td><td>win 32</td><td>win 21</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Its spirit <span>by day</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>3%<small>+1%</small></td><td>4.5%<small>+1.5%</small></td><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td></tr>
+<tr><th>1</th><td>3.6%<small>+1.2%</small></td><td>5.4%<small>+1.8%</small></td><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td></tr>
+<tr><th>2</th><td>4.2%<small>+1.4%</small></td><td>6.3%<small>+2.1%</small></td><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td></tr>
+<tr><th>3</th><td>4.8%<small>+1.6%</small></td><td>7.2%<small>+2.4%</small></td><td>9.6%<small>+3.2%</small></td><td>14.4%<small>+4.8%</small></td></tr>
+<tr><th>4</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>5</th><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td><td>12%<small>+4%</small></td><td>18%<small>+6%</small></td></tr>
+<tr><th>6</th><td>6.6%<small>+2.2%</small></td><td>9.9%<small>+3.3%</small></td><td>13.2%<small>+4.4%</small></td><td>19.8%<small>+6.6%</small></td></tr>
+<tr><th>7</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>8</th><td>7.8%<small>+2.6%</small></td><td>11.7%<small>+3.9%</small></td><td>15.6%<small>+5.2%</small></td><td>23.4%<small>+7.8%</small></td></tr>
+<tr><th>9</th><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td><td>16.8%<small>+5.6%</small></td><td>25.2%<small>+8.4%</small></td></tr>
+<tr><th>10</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>Certain at</th><td>win 98</td><td>win 65</td><td>win 48</td><td>win 32</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Its spirit <span>at night</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>4.5%<small>+1.5%</small></td><td>6.75%<small>+2.25%</small></td><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td></tr>
+<tr><th>1</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>2</th><td>6.3%<small>+2.1%</small></td><td>9.45%<small>+3.15%</small></td><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td></tr>
+<tr><th>3</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>4</th><td>8.1%<small>+2.7%</small></td><td>12.15%<small>+4.05%</small></td><td>16.2%<small>+5.4%</small></td><td>24.3%<small>+8.1%</small></td></tr>
+<tr><th>5</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>6</th><td>9.9%<small>+3.3%</small></td><td>14.85%<small>+4.95%</small></td><td>19.8%<small>+6.6%</small></td><td>29.7%<small>+9.9%</small></td></tr>
+<tr><th>7</th><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td><td>21.6%<small>+7.2%</small></td><td>32.4%<small>+10.8%</small></td></tr>
+<tr><th>8</th><td>11.7%<small>+3.9%</small></td><td>17.55%<small>+5.85%</small></td><td>23.4%<small>+7.8%</small></td><td>35.1%<small>+11.7%</small></td></tr>
+<tr><th>9</th><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td><td>25.2%<small>+8.4%</small></td><td>37.8%<small>+12.2%</small></td></tr>
+<tr><th>10</th><td>13.5%<small>+4.5%</small></td><td>20.25%<small>+6.75%</small></td><td>27%<small>+9%</small></td><td>40.5%<small>+9.5%</small></td></tr>
+<tr><th>Certain at</th><td>win 65</td><td>win 43</td><td>win 32</td><td>win 21</td></tr>
+</tbody>
+</table>
+<p>6 pieces: Thicket Bracer, Ember Cloak, Sump Pearl, Leather Cap, Bogtooth Bow, Leather Shoes. Not raised by Lutti.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 45,000</th><td>6.2245%</td><td>9.3367%</td><td>12.4489%</td><td>18.3389%</td></tr>
+<tr><th>Night Lv 140,000</th><td>8.0331%</td><td>12.0496%</td><td>16.0661%</td><td>22.8604%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>All of them together</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 45,000</th><td>37.3467%</td><td>56.0201%</td><td>74.6935%</td><td>1 + 12.0402%</td></tr>
+<tr><th>Night Lv 140,000</th><td>48.1984%</td><td>72.2976%</td><td>96.3968%</td><td>1 + 44.5952%</td></tr>
+</tbody>
+</table>
+
+<h3 id="orchard_mother">Orchard Mother</h3>
+<p class="meta">Boss · by day Lv 54,000 · at night Lv 250,000</p>
+<table>
+<caption>Key piece: Orchard Root Ring <span>by day</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1%<small>+0.5%</small></td><td>1.5%<small>+0.75%</small></td><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td></tr>
+<tr><th>1</th><td>1.2%<small>+0.6%</small></td><td>1.8%<small>+0.9%</small></td><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td></tr>
+<tr><th>2</th><td>1.4%<small>+0.7%</small></td><td>2.1%<small>+1.05%</small></td><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td></tr>
+<tr><th>3</th><td>1.6%<small>+0.8%</small></td><td>2.4%<small>+1.2%</small></td><td>3.2%<small>+1.6%</small></td><td>4.8%<small>+2.4%</small></td></tr>
+<tr><th>4</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>5</th><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td><td>4%<small>+2%</small></td><td>6%<small>+3%</small></td></tr>
+<tr><th>6</th><td>2.2%<small>+1.1%</small></td><td>3.3%<small>+1.65%</small></td><td>4.4%<small>+2.2%</small></td><td>6.6%<small>+3.3%</small></td></tr>
+<tr><th>7</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>8</th><td>2.6%<small>+1.3%</small></td><td>3.9%<small>+1.95%</small></td><td>5.2%<small>+2.6%</small></td><td>7.8%<small>+3.9%</small></td></tr>
+<tr><th>9</th><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td><td>5.6%<small>+2.8%</small></td><td>8.4%<small>+4.2%</small></td></tr>
+<tr><th>10</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>Certain at</th><td>win 199</td><td>win 133</td><td>win 99</td><td>win 66</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Key piece: Orchard Root Ring <span>at night</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1.5%<small>+0.75%</small></td><td>2.25%<small>+1.125%</small></td><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td></tr>
+<tr><th>1</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>2</th><td>2.1%<small>+1.05%</small></td><td>3.15%<small>+1.575%</small></td><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td></tr>
+<tr><th>3</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>4</th><td>2.7%<small>+1.35%</small></td><td>4.05%<small>+2.025%</small></td><td>5.4%<small>+2.7%</small></td><td>8.1%<small>+4.05%</small></td></tr>
+<tr><th>5</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>6</th><td>3.3%<small>+1.65%</small></td><td>4.95%<small>+2.475%</small></td><td>6.6%<small>+3.3%</small></td><td>9.9%<small>+4.95%</small></td></tr>
+<tr><th>7</th><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td><td>7.2%<small>+3.6%</small></td><td>10.8%<small>+5.4%</small></td></tr>
+<tr><th>8</th><td>3.9%<small>+1.95%</small></td><td>5.85%<small>+2.925%</small></td><td>7.8%<small>+3.9%</small></td><td>11.7%<small>+5.85%</small></td></tr>
+<tr><th>9</th><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td><td>8.4%<small>+4.2%</small></td><td>12.6%<small>+6.3%</small></td></tr>
+<tr><th>10</th><td>4.5%<small>+2.25%</small></td><td>6.75%<small>+3.375%</small></td><td>9%<small>+4.5%</small></td><td>13.5%<small>+6.75%</small></td></tr>
+<tr><th>Certain at</th><td>win 133</td><td>win 88</td><td>win 66</td><td>win 44</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Rare piece: Twin Seed Earrings <span>by day</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1%<small>+0.5%</small></td><td>1.5%<small>+0.75%</small></td><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td></tr>
+<tr><th>1</th><td>1.2%<small>+0.6%</small></td><td>1.8%<small>+0.9%</small></td><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td></tr>
+<tr><th>2</th><td>1.4%<small>+0.7%</small></td><td>2.1%<small>+1.05%</small></td><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td></tr>
+<tr><th>3</th><td>1.6%<small>+0.8%</small></td><td>2.4%<small>+1.2%</small></td><td>3.2%<small>+1.6%</small></td><td>4.8%<small>+2.4%</small></td></tr>
+<tr><th>4</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>5</th><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td><td>4%<small>+2%</small></td><td>6%<small>+3%</small></td></tr>
+<tr><th>6</th><td>2.2%<small>+1.1%</small></td><td>3.3%<small>+1.65%</small></td><td>4.4%<small>+2.2%</small></td><td>6.6%<small>+3.3%</small></td></tr>
+<tr><th>7</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>8</th><td>2.6%<small>+1.3%</small></td><td>3.9%<small>+1.95%</small></td><td>5.2%<small>+2.6%</small></td><td>7.8%<small>+3.9%</small></td></tr>
+<tr><th>9</th><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td><td>5.6%<small>+2.8%</small></td><td>8.4%<small>+4.2%</small></td></tr>
+<tr><th>10</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>Certain at</th><td>win 199</td><td>win 133</td><td>win 99</td><td>win 66</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Rare piece: Twin Seed Earrings <span>at night</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1.5%<small>+0.75%</small></td><td>2.25%<small>+1.125%</small></td><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td></tr>
+<tr><th>1</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>2</th><td>2.1%<small>+1.05%</small></td><td>3.15%<small>+1.575%</small></td><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td></tr>
+<tr><th>3</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>4</th><td>2.7%<small>+1.35%</small></td><td>4.05%<small>+2.025%</small></td><td>5.4%<small>+2.7%</small></td><td>8.1%<small>+4.05%</small></td></tr>
+<tr><th>5</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>6</th><td>3.3%<small>+1.65%</small></td><td>4.95%<small>+2.475%</small></td><td>6.6%<small>+3.3%</small></td><td>9.9%<small>+4.95%</small></td></tr>
+<tr><th>7</th><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td><td>7.2%<small>+3.6%</small></td><td>10.8%<small>+5.4%</small></td></tr>
+<tr><th>8</th><td>3.9%<small>+1.95%</small></td><td>5.85%<small>+2.925%</small></td><td>7.8%<small>+3.9%</small></td><td>11.7%<small>+5.85%</small></td></tr>
+<tr><th>9</th><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td><td>8.4%<small>+4.2%</small></td><td>12.6%<small>+6.3%</small></td></tr>
+<tr><th>10</th><td>4.5%<small>+2.25%</small></td><td>6.75%<small>+3.375%</small></td><td>9%<small>+4.5%</small></td><td>13.5%<small>+6.75%</small></td></tr>
+<tr><th>Certain at</th><td>win 133</td><td>win 88</td><td>win 66</td><td>win 44</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Its spirit <span>by day</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>3%<small>+1%</small></td><td>4.5%<small>+1.5%</small></td><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td></tr>
+<tr><th>1</th><td>3.6%<small>+1.2%</small></td><td>5.4%<small>+1.8%</small></td><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td></tr>
+<tr><th>2</th><td>4.2%<small>+1.4%</small></td><td>6.3%<small>+2.1%</small></td><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td></tr>
+<tr><th>3</th><td>4.8%<small>+1.6%</small></td><td>7.2%<small>+2.4%</small></td><td>9.6%<small>+3.2%</small></td><td>14.4%<small>+4.8%</small></td></tr>
+<tr><th>4</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>5</th><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td><td>12%<small>+4%</small></td><td>18%<small>+6%</small></td></tr>
+<tr><th>6</th><td>6.6%<small>+2.2%</small></td><td>9.9%<small>+3.3%</small></td><td>13.2%<small>+4.4%</small></td><td>19.8%<small>+6.6%</small></td></tr>
+<tr><th>7</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>8</th><td>7.8%<small>+2.6%</small></td><td>11.7%<small>+3.9%</small></td><td>15.6%<small>+5.2%</small></td><td>23.4%<small>+7.8%</small></td></tr>
+<tr><th>9</th><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td><td>16.8%<small>+5.6%</small></td><td>25.2%<small>+8.4%</small></td></tr>
+<tr><th>10</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>Certain at</th><td>win 98</td><td>win 65</td><td>win 48</td><td>win 32</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Its spirit <span>at night</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>4.5%<small>+1.5%</small></td><td>6.75%<small>+2.25%</small></td><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td></tr>
+<tr><th>1</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>2</th><td>6.3%<small>+2.1%</small></td><td>9.45%<small>+3.15%</small></td><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td></tr>
+<tr><th>3</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>4</th><td>8.1%<small>+2.7%</small></td><td>12.15%<small>+4.05%</small></td><td>16.2%<small>+5.4%</small></td><td>24.3%<small>+8.1%</small></td></tr>
+<tr><th>5</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>6</th><td>9.9%<small>+3.3%</small></td><td>14.85%<small>+4.95%</small></td><td>19.8%<small>+6.6%</small></td><td>29.7%<small>+9.9%</small></td></tr>
+<tr><th>7</th><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td><td>21.6%<small>+7.2%</small></td><td>32.4%<small>+10.8%</small></td></tr>
+<tr><th>8</th><td>11.7%<small>+3.9%</small></td><td>17.55%<small>+5.85%</small></td><td>23.4%<small>+7.8%</small></td><td>35.1%<small>+11.7%</small></td></tr>
+<tr><th>9</th><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td><td>25.2%<small>+8.4%</small></td><td>37.8%<small>+12.2%</small></td></tr>
+<tr><th>10</th><td>13.5%<small>+4.5%</small></td><td>20.25%<small>+6.75%</small></td><td>27%<small>+9%</small></td><td>40.5%<small>+9.5%</small></td></tr>
+<tr><th>Certain at</th><td>win 65</td><td>win 43</td><td>win 32</td><td>win 21</td></tr>
+</tbody>
+</table>
+<p>6 pieces: Leather Vest, Travel Cloak, Rainmire Pike, Leather Cuffs, Bogtooth Dagger, Leather Belt. Not raised by Lutti.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 54,000</th><td>6.0759%</td><td>9.1138%</td><td>12.1518%</td><td>17.9675%</td></tr>
+<tr><th>Night Lv 250,000</th><td>7.439%</td><td>11.1585%</td><td>14.8781%</td><td>21.3753%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>All of them together</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 54,000</th><td>36.4553%</td><td>54.683%</td><td>72.9107%</td><td>1 + 9.366%</td></tr>
+<tr><th>Night Lv 250,000</th><td>44.6342%</td><td>66.9513%</td><td>89.2683%</td><td>1 + 33.9025%</td></tr>
+</tbody>
+</table>
+
+<h3 id="toll_scorpion">Toll Scorpion</h3>
+<p class="meta">Boss · by day Lv 67,000 · at night Lv 480,000</p>
+<table>
+<caption>Key piece: Scorpion's Toll Ring <span>by day</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1%<small>+0.5%</small></td><td>1.5%<small>+0.75%</small></td><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td></tr>
+<tr><th>1</th><td>1.2%<small>+0.6%</small></td><td>1.8%<small>+0.9%</small></td><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td></tr>
+<tr><th>2</th><td>1.4%<small>+0.7%</small></td><td>2.1%<small>+1.05%</small></td><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td></tr>
+<tr><th>3</th><td>1.6%<small>+0.8%</small></td><td>2.4%<small>+1.2%</small></td><td>3.2%<small>+1.6%</small></td><td>4.8%<small>+2.4%</small></td></tr>
+<tr><th>4</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>5</th><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td><td>4%<small>+2%</small></td><td>6%<small>+3%</small></td></tr>
+<tr><th>6</th><td>2.2%<small>+1.1%</small></td><td>3.3%<small>+1.65%</small></td><td>4.4%<small>+2.2%</small></td><td>6.6%<small>+3.3%</small></td></tr>
+<tr><th>7</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>8</th><td>2.6%<small>+1.3%</small></td><td>3.9%<small>+1.95%</small></td><td>5.2%<small>+2.6%</small></td><td>7.8%<small>+3.9%</small></td></tr>
+<tr><th>9</th><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td><td>5.6%<small>+2.8%</small></td><td>8.4%<small>+4.2%</small></td></tr>
+<tr><th>10</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>Certain at</th><td>win 199</td><td>win 133</td><td>win 99</td><td>win 66</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Key piece: Scorpion's Toll Ring <span>at night</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1.5%<small>+0.75%</small></td><td>2.25%<small>+1.125%</small></td><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td></tr>
+<tr><th>1</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>2</th><td>2.1%<small>+1.05%</small></td><td>3.15%<small>+1.575%</small></td><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td></tr>
+<tr><th>3</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>4</th><td>2.7%<small>+1.35%</small></td><td>4.05%<small>+2.025%</small></td><td>5.4%<small>+2.7%</small></td><td>8.1%<small>+4.05%</small></td></tr>
+<tr><th>5</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>6</th><td>3.3%<small>+1.65%</small></td><td>4.95%<small>+2.475%</small></td><td>6.6%<small>+3.3%</small></td><td>9.9%<small>+4.95%</small></td></tr>
+<tr><th>7</th><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td><td>7.2%<small>+3.6%</small></td><td>10.8%<small>+5.4%</small></td></tr>
+<tr><th>8</th><td>3.9%<small>+1.95%</small></td><td>5.85%<small>+2.925%</small></td><td>7.8%<small>+3.9%</small></td><td>11.7%<small>+5.85%</small></td></tr>
+<tr><th>9</th><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td><td>8.4%<small>+4.2%</small></td><td>12.6%<small>+6.3%</small></td></tr>
+<tr><th>10</th><td>4.5%<small>+2.25%</small></td><td>6.75%<small>+3.375%</small></td><td>9%<small>+4.5%</small></td><td>13.5%<small>+6.75%</small></td></tr>
+<tr><th>Certain at</th><td>win 133</td><td>win 88</td><td>win 66</td><td>win 44</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Its spirit <span>by day</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>3%<small>+1%</small></td><td>4.5%<small>+1.5%</small></td><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td></tr>
+<tr><th>1</th><td>3.6%<small>+1.2%</small></td><td>5.4%<small>+1.8%</small></td><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td></tr>
+<tr><th>2</th><td>4.2%<small>+1.4%</small></td><td>6.3%<small>+2.1%</small></td><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td></tr>
+<tr><th>3</th><td>4.8%<small>+1.6%</small></td><td>7.2%<small>+2.4%</small></td><td>9.6%<small>+3.2%</small></td><td>14.4%<small>+4.8%</small></td></tr>
+<tr><th>4</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>5</th><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td><td>12%<small>+4%</small></td><td>18%<small>+6%</small></td></tr>
+<tr><th>6</th><td>6.6%<small>+2.2%</small></td><td>9.9%<small>+3.3%</small></td><td>13.2%<small>+4.4%</small></td><td>19.8%<small>+6.6%</small></td></tr>
+<tr><th>7</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>8</th><td>7.8%<small>+2.6%</small></td><td>11.7%<small>+3.9%</small></td><td>15.6%<small>+5.2%</small></td><td>23.4%<small>+7.8%</small></td></tr>
+<tr><th>9</th><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td><td>16.8%<small>+5.6%</small></td><td>25.2%<small>+8.4%</small></td></tr>
+<tr><th>10</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>Certain at</th><td>win 98</td><td>win 65</td><td>win 48</td><td>win 32</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Its spirit <span>at night</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>4.5%<small>+1.5%</small></td><td>6.75%<small>+2.25%</small></td><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td></tr>
+<tr><th>1</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>2</th><td>6.3%<small>+2.1%</small></td><td>9.45%<small>+3.15%</small></td><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td></tr>
+<tr><th>3</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>4</th><td>8.1%<small>+2.7%</small></td><td>12.15%<small>+4.05%</small></td><td>16.2%<small>+5.4%</small></td><td>24.3%<small>+8.1%</small></td></tr>
+<tr><th>5</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>6</th><td>9.9%<small>+3.3%</small></td><td>14.85%<small>+4.95%</small></td><td>19.8%<small>+6.6%</small></td><td>29.7%<small>+9.9%</small></td></tr>
+<tr><th>7</th><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td><td>21.6%<small>+7.2%</small></td><td>32.4%<small>+10.8%</small></td></tr>
+<tr><th>8</th><td>11.7%<small>+3.9%</small></td><td>17.55%<small>+5.85%</small></td><td>23.4%<small>+7.8%</small></td><td>35.1%<small>+11.7%</small></td></tr>
+<tr><th>9</th><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td><td>25.2%<small>+8.4%</small></td><td>37.8%<small>+12.2%</small></td></tr>
+<tr><th>10</th><td>13.5%<small>+4.5%</small></td><td>20.25%<small>+6.75%</small></td><td>27%<small>+9%</small></td><td>40.5%<small>+9.5%</small></td></tr>
+<tr><th>Certain at</th><td>win 65</td><td>win 43</td><td>win 32</td><td>win 21</td></tr>
+</tbody>
+</table>
+<p>6 pieces: Webweave Quiver, Venomweb Kris, Spinner Earrings, Mirewarden Hood, Twelfth Greatsword, Greenwood Axe. Not raised by Lutti.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 67,000</th><td>5.9047%</td><td>8.857%</td><td>11.8094%</td><td>17.5395%</td></tr>
+<tr><th>Night Lv 480,000</th><td>6.8231%</td><td>10.2346%</td><td>13.6461%</td><td>19.8354%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>All of them together</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 67,000</th><td>35.4281%</td><td>53.1422%</td><td>70.8563%</td><td>1 + 6.2844%</td></tr>
+<tr><th>Night Lv 480,000</th><td>40.9383%</td><td>61.4075%</td><td>81.8766%</td><td>1 + 22.815%</td></tr>
+</tbody>
+</table>
+
+<h3 id="hollow_king">Hollow King</h3>
+<p class="meta">Boss · by day Lv 79,000 · at night Lv 790,000</p>
+<table>
+<caption>Key piece: Hollow King's Seal <span>by day</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1%<small>+0.5%</small></td><td>1.5%<small>+0.75%</small></td><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td></tr>
+<tr><th>1</th><td>1.2%<small>+0.6%</small></td><td>1.8%<small>+0.9%</small></td><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td></tr>
+<tr><th>2</th><td>1.4%<small>+0.7%</small></td><td>2.1%<small>+1.05%</small></td><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td></tr>
+<tr><th>3</th><td>1.6%<small>+0.8%</small></td><td>2.4%<small>+1.2%</small></td><td>3.2%<small>+1.6%</small></td><td>4.8%<small>+2.4%</small></td></tr>
+<tr><th>4</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>5</th><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td><td>4%<small>+2%</small></td><td>6%<small>+3%</small></td></tr>
+<tr><th>6</th><td>2.2%<small>+1.1%</small></td><td>3.3%<small>+1.65%</small></td><td>4.4%<small>+2.2%</small></td><td>6.6%<small>+3.3%</small></td></tr>
+<tr><th>7</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>8</th><td>2.6%<small>+1.3%</small></td><td>3.9%<small>+1.95%</small></td><td>5.2%<small>+2.6%</small></td><td>7.8%<small>+3.9%</small></td></tr>
+<tr><th>9</th><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td><td>5.6%<small>+2.8%</small></td><td>8.4%<small>+4.2%</small></td></tr>
+<tr><th>10</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>Certain at</th><td>win 199</td><td>win 133</td><td>win 99</td><td>win 66</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Key piece: Hollow King's Seal <span>at night</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1.5%<small>+0.75%</small></td><td>2.25%<small>+1.125%</small></td><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td></tr>
+<tr><th>1</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>2</th><td>2.1%<small>+1.05%</small></td><td>3.15%<small>+1.575%</small></td><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td></tr>
+<tr><th>3</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>4</th><td>2.7%<small>+1.35%</small></td><td>4.05%<small>+2.025%</small></td><td>5.4%<small>+2.7%</small></td><td>8.1%<small>+4.05%</small></td></tr>
+<tr><th>5</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>6</th><td>3.3%<small>+1.65%</small></td><td>4.95%<small>+2.475%</small></td><td>6.6%<small>+3.3%</small></td><td>9.9%<small>+4.95%</small></td></tr>
+<tr><th>7</th><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td><td>7.2%<small>+3.6%</small></td><td>10.8%<small>+5.4%</small></td></tr>
+<tr><th>8</th><td>3.9%<small>+1.95%</small></td><td>5.85%<small>+2.925%</small></td><td>7.8%<small>+3.9%</small></td><td>11.7%<small>+5.85%</small></td></tr>
+<tr><th>9</th><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td><td>8.4%<small>+4.2%</small></td><td>12.6%<small>+6.3%</small></td></tr>
+<tr><th>10</th><td>4.5%<small>+2.25%</small></td><td>6.75%<small>+3.375%</small></td><td>9%<small>+4.5%</small></td><td>13.5%<small>+6.75%</small></td></tr>
+<tr><th>Certain at</th><td>win 133</td><td>win 88</td><td>win 66</td><td>win 44</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Rare piece: Heart of the Hollow <span>by day</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1%<small>+0.5%</small></td><td>1.5%<small>+0.75%</small></td><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td></tr>
+<tr><th>1</th><td>1.2%<small>+0.6%</small></td><td>1.8%<small>+0.9%</small></td><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td></tr>
+<tr><th>2</th><td>1.4%<small>+0.7%</small></td><td>2.1%<small>+1.05%</small></td><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td></tr>
+<tr><th>3</th><td>1.6%<small>+0.8%</small></td><td>2.4%<small>+1.2%</small></td><td>3.2%<small>+1.6%</small></td><td>4.8%<small>+2.4%</small></td></tr>
+<tr><th>4</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>5</th><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td><td>4%<small>+2%</small></td><td>6%<small>+3%</small></td></tr>
+<tr><th>6</th><td>2.2%<small>+1.1%</small></td><td>3.3%<small>+1.65%</small></td><td>4.4%<small>+2.2%</small></td><td>6.6%<small>+3.3%</small></td></tr>
+<tr><th>7</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>8</th><td>2.6%<small>+1.3%</small></td><td>3.9%<small>+1.95%</small></td><td>5.2%<small>+2.6%</small></td><td>7.8%<small>+3.9%</small></td></tr>
+<tr><th>9</th><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td><td>5.6%<small>+2.8%</small></td><td>8.4%<small>+4.2%</small></td></tr>
+<tr><th>10</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>Certain at</th><td>win 199</td><td>win 133</td><td>win 99</td><td>win 66</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Rare piece: Heart of the Hollow <span>at night</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1.5%<small>+0.75%</small></td><td>2.25%<small>+1.125%</small></td><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td></tr>
+<tr><th>1</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>2</th><td>2.1%<small>+1.05%</small></td><td>3.15%<small>+1.575%</small></td><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td></tr>
+<tr><th>3</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>4</th><td>2.7%<small>+1.35%</small></td><td>4.05%<small>+2.025%</small></td><td>5.4%<small>+2.7%</small></td><td>8.1%<small>+4.05%</small></td></tr>
+<tr><th>5</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>6</th><td>3.3%<small>+1.65%</small></td><td>4.95%<small>+2.475%</small></td><td>6.6%<small>+3.3%</small></td><td>9.9%<small>+4.95%</small></td></tr>
+<tr><th>7</th><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td><td>7.2%<small>+3.6%</small></td><td>10.8%<small>+5.4%</small></td></tr>
+<tr><th>8</th><td>3.9%<small>+1.95%</small></td><td>5.85%<small>+2.925%</small></td><td>7.8%<small>+3.9%</small></td><td>11.7%<small>+5.85%</small></td></tr>
+<tr><th>9</th><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td><td>8.4%<small>+4.2%</small></td><td>12.6%<small>+6.3%</small></td></tr>
+<tr><th>10</th><td>4.5%<small>+2.25%</small></td><td>6.75%<small>+3.375%</small></td><td>9%<small>+4.5%</small></td><td>13.5%<small>+6.75%</small></td></tr>
+<tr><th>Certain at</th><td>win 133</td><td>win 88</td><td>win 66</td><td>win 44</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Its spirit <span>by day</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>3%<small>+1%</small></td><td>4.5%<small>+1.5%</small></td><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td></tr>
+<tr><th>1</th><td>3.6%<small>+1.2%</small></td><td>5.4%<small>+1.8%</small></td><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td></tr>
+<tr><th>2</th><td>4.2%<small>+1.4%</small></td><td>6.3%<small>+2.1%</small></td><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td></tr>
+<tr><th>3</th><td>4.8%<small>+1.6%</small></td><td>7.2%<small>+2.4%</small></td><td>9.6%<small>+3.2%</small></td><td>14.4%<small>+4.8%</small></td></tr>
+<tr><th>4</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>5</th><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td><td>12%<small>+4%</small></td><td>18%<small>+6%</small></td></tr>
+<tr><th>6</th><td>6.6%<small>+2.2%</small></td><td>9.9%<small>+3.3%</small></td><td>13.2%<small>+4.4%</small></td><td>19.8%<small>+6.6%</small></td></tr>
+<tr><th>7</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>8</th><td>7.8%<small>+2.6%</small></td><td>11.7%<small>+3.9%</small></td><td>15.6%<small>+5.2%</small></td><td>23.4%<small>+7.8%</small></td></tr>
+<tr><th>9</th><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td><td>16.8%<small>+5.6%</small></td><td>25.2%<small>+8.4%</small></td></tr>
+<tr><th>10</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>Certain at</th><td>win 98</td><td>win 65</td><td>win 48</td><td>win 32</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Its spirit <span>at night</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>4.5%<small>+1.5%</small></td><td>6.75%<small>+2.25%</small></td><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td></tr>
+<tr><th>1</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>2</th><td>6.3%<small>+2.1%</small></td><td>9.45%<small>+3.15%</small></td><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td></tr>
+<tr><th>3</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>4</th><td>8.1%<small>+2.7%</small></td><td>12.15%<small>+4.05%</small></td><td>16.2%<small>+5.4%</small></td><td>24.3%<small>+8.1%</small></td></tr>
+<tr><th>5</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>6</th><td>9.9%<small>+3.3%</small></td><td>14.85%<small>+4.95%</small></td><td>19.8%<small>+6.6%</small></td><td>29.7%<small>+9.9%</small></td></tr>
+<tr><th>7</th><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td><td>21.6%<small>+7.2%</small></td><td>32.4%<small>+10.8%</small></td></tr>
+<tr><th>8</th><td>11.7%<small>+3.9%</small></td><td>17.55%<small>+5.85%</small></td><td>23.4%<small>+7.8%</small></td><td>35.1%<small>+11.7%</small></td></tr>
+<tr><th>9</th><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td><td>25.2%<small>+8.4%</small></td><td>37.8%<small>+12.2%</small></td></tr>
+<tr><th>10</th><td>13.5%<small>+4.5%</small></td><td>20.25%<small>+6.75%</small></td><td>27%<small>+9%</small></td><td>40.5%<small>+9.5%</small></td></tr>
+<tr><th>Certain at</th><td>win 65</td><td>win 43</td><td>win 32</td><td>win 21</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Night piece: Wisp Boots <span>at night</span></caption>
+<thead><tr><th>Step</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>10%<small>+5%</small></td><td>15%<small>+7.5%</small></td><td>20%<small>+10%</small></td><td>30%<small>+15%</small></td></tr>
+<tr><th>1</th><td>12%<small>+6%</small></td><td>18%<small>+9%</small></td><td>24%<small>+12%</small></td><td>36%<small>+14%</small></td></tr>
+<tr><th>2</th><td>14%<small>+7%</small></td><td>21%<small>+10.5%</small></td><td>28%<small>+14%</small></td><td>42%<small>+8%</small></td></tr>
+<tr><th>3</th><td>16%<small>+8%</small></td><td>24%<small>+12%</small></td><td>32%<small>+16%</small></td><td>48%<small>+2%</small></td></tr>
+<tr><th>4</th><td>18%<small>+9%</small></td><td>27%<small>+13.5%</small></td><td>36%<small>+14%</small></td><td>50%</td></tr>
+<tr><th>5</th><td>20%<small>+10%</small></td><td>30%<small>+15%</small></td><td>40%<small>+10%</small></td><td>50%</td></tr>
+<tr><th>6</th><td>22%<small>+11%</small></td><td>33%<small>+16.5%</small></td><td>44%<small>+6%</small></td><td>50%</td></tr>
+<tr><th>7</th><td>24%<small>+12%</small></td><td>36%<small>+14%</small></td><td>48%<small>+2%</small></td><td>50%</td></tr>
+<tr><th>8</th><td>26%<small>+13%</small></td><td>39%<small>+11%</small></td><td>50%</td><td>50%</td></tr>
+<tr><th>9</th><td>28%<small>+14%</small></td><td>42%<small>+8%</small></td><td>50%</td><td>50%</td></tr>
+<tr><th>10</th><td>30%<small>+15%</small></td><td>45%<small>+5%</small></td><td>50%</td><td>50%</td></tr>
+<tr><th>Certain at</th><td>win 19</td><td>win 13</td><td>win 9</td><td>win 6</td></tr>
+</tbody>
+</table>
+<p>9 pieces: Sporebloom Staff, Mirewarden Gloves, Mirewarden Belt, Sporecap Ring, Mirewarden Cape, Thicket Tome, Mirewarden Bogcoat, Mirewarden Boots, Gravecloth Cape. Not raised by Lutti.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 79,000</th><td>3.8515%</td><td>5.7772%</td><td>7.7029%</td><td>11.5051%</td></tr>
+<tr><th>Night Lv 790,000</th><td>4.2581%</td><td>6.3872%</td><td>8.5162%</td><td>12.5895%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>All of them together</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 79,000</th><td>34.6631%</td><td>51.9947%</td><td>69.3262%</td><td>1 + 3.9894%</td></tr>
+<tr><th>Night Lv 790,000</th><td>38.3229%</td><td>57.4844%</td><td>76.6459%</td><td>1 + 14.9688%</td></tr>
+</tbody>
+</table>
+
+<h2 id="monsters">Monsters</h2>
+<p>Lutti do not change these. The chance depends on the level the monster stands at. At Lv 55,555 it is double, by day and for the same monster at night. At night the monsters have higher levels, and from Lv 5,000 up a higher level makes the shared pieces of a boss rarer too. After that, every chance is x1.5. The tables have it all in them.</p>
+
+<h3>Mud Frogman</h3>
+<p>3 pieces: Iron Morion, Bogspore Katana, Teal Waistband.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 33,300</th><td>3.1114%</td><td>4.667%</td><td>6.2227%</td><td>9.3341%</td></tr>
+<tr><th>Day Lv 35,500</th><td>3.0851%</td><td>4.6276%</td><td>6.1702%</td><td>9.2553%</td></tr>
+<tr><th>Day Lv 35,900</th><td>3.0805%</td><td>4.6208%</td><td>6.161%</td><td>9.2415%</td></tr>
+<tr><th>Day Lv 38,400</th><td>3.0532%</td><td>4.5797%</td><td>6.1063%</td><td>9.1595%</td></tr>
+<tr><th>Day Lv 40,000</th><td>3.0367%</td><td>4.555%</td><td>6.0734%</td><td>9.1101%</td></tr>
+<tr><th>Night Lv 57,400</th><td>4.3422%</td><td>6.5133%</td><td>8.6844%</td><td>13.0266%</td></tr>
+<tr><th>Night Lv 69,700</th><td>4.2319%</td><td>6.3479%</td><td>8.4638%</td><td>12.6957%</td></tr>
+<tr><th>Night Lv 72,100</th><td>4.213%</td><td>6.3195%</td><td>8.4259%</td><td>12.6389%</td></tr>
+<tr><th>Night Lv 88,400</th><td>4.1007%</td><td>6.1511%</td><td>8.2014%</td><td>12.3022%</td></tr>
+<tr><th>Night Lv 100,000</th><td>4.0343%</td><td>6.0514%</td><td>8.0685%</td><td>12.1028%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>Its spirit</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 33,300 · 35,500 · 35,900 · 38,400 · 40,000</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>Night Lv 57,400 · 69,700 · 72,100 · 88,400 · 100,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>Late Pilgrim</h3>
+<p>3 pieces: Thicket Bracer, Ember Cloak, Sump Pearl.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 33,700</th><td>3.1064%</td><td>4.6597%</td><td>6.2129%</td><td>9.3193%</td></tr>
+<tr><th>Day Lv 34,000</th><td>3.1028%</td><td>4.6542%</td><td>6.2056%</td><td>9.3084%</td></tr>
+<tr><th>Day Lv 34,400</th><td>3.098%</td><td>4.647%</td><td>6.196%</td><td>9.294%</td></tr>
+<tr><th>Day Lv 36,800</th><td>3.0704%</td><td>4.6056%</td><td>6.1409%</td><td>9.2113%</td></tr>
+<tr><th>Day Lv 40,000</th><td>3.0367%</td><td>4.555%</td><td>6.0734%</td><td>9.1101%</td></tr>
+<tr><th>Day Lv 40,500</th><td>3.0317%</td><td>4.5475%</td><td>6.0634%</td><td>9.0951%</td></tr>
+<tr><th>Day Lv 42,000</th><td>3.0171%</td><td>4.5257%</td><td>6.0342%</td><td>9.0514%</td></tr>
+<tr><th>Day Lv 42,500</th><td>3.0124%</td><td>4.5186%</td><td>6.0248%</td><td>9.0372%</td></tr>
+<tr><th>Day Lv 47,000</th><td>2.9725%</td><td>4.4587%</td><td>5.945%</td><td>8.9175%</td></tr>
+<tr><th>Day Lv 49,500</th><td>2.9521%</td><td>4.4282%</td><td>5.9043%</td><td>8.8564%</td></tr>
+<tr><th>Day Lv 50,800</th><td>2.942%</td><td>4.413%</td><td>5.8841%</td><td>8.8261%</td></tr>
+<tr><th>Night Lv 59,500</th><td>4.3216%</td><td>6.4824%</td><td>8.6431%</td><td>12.9647%</td></tr>
+<tr><th>Night Lv 61,100</th><td>4.3064%</td><td>6.4596%</td><td>8.6128%</td><td>12.9192%</td></tr>
+<tr><th>Night Lv 63,300</th><td>4.2863%</td><td>6.4294%</td><td>8.5725%</td><td>12.8588%</td></tr>
+<tr><th>Night Lv 77,700</th><td>4.1714%</td><td>6.2571%</td><td>8.3428%</td><td>12.5143%</td></tr>
+<tr><th>Night Lv 100,000</th><td>4.0343%</td><td>6.0514%</td><td>8.0685%</td><td>12.1028%</td></tr>
+<tr><th>Night Lv 104,000</th><td>4.0134%</td><td>6.02%</td><td>8.0267%</td><td>12.0401%</td></tr>
+<tr><th>Night Lv 116,000</th><td>3.9557%</td><td>5.9336%</td><td>7.9114%</td><td>11.8671%</td></tr>
+<tr><th>Night Lv 120,000</th><td>3.938%</td><td>5.907%</td><td>7.876%</td><td>11.8139%</td></tr>
+<tr><th>Night Lv 163,000</th><td>3.7814%</td><td>5.6721%</td><td>7.5628%</td><td>11.3441%</td></tr>
+<tr><th>Night Lv 191,000</th><td>3.7028%</td><td>5.5542%</td><td>7.4056%</td><td>11.1083%</td></tr>
+<tr><th>Night Lv 207,000</th><td>3.6635%</td><td>5.4953%</td><td>7.327%</td><td>10.9906%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>Its spirit</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 33,700 · 34,000 · 34,400 · 36,800 · 40,000 · 40,500 · 42,000 · 42,500 · 47,000 · 49,500 · 50,800</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>Night Lv 59,500 · 61,100 · 63,300 · 77,700 · 100,000 · 104,000 · 116,000 · 120,000 · 163,000 · 191,000 · 207,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>Rot Slime</h3>
+<p>3 pieces: Navy Mail Coat, Plated Boots, Leaf Mask.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 34,800</th><td>3.0932%</td><td>4.6399%</td><td>6.1865%</td><td>9.2797%</td></tr>
+<tr><th>Day Lv 36,900</th><td>3.0693%</td><td>4.604%</td><td>6.1386%</td><td>9.208%</td></tr>
+<tr><th>Day Lv 39,500</th><td>3.0418%</td><td>4.5626%</td><td>6.0835%</td><td>9.1253%</td></tr>
+<tr><th>Day Lv 43,000</th><td>3.0077%</td><td>4.5116%</td><td>6.0155%</td><td>9.0232%</td></tr>
+<tr><th>Night Lv 65,600</th><td>4.266%</td><td>6.3991%</td><td>8.5321%</td><td>12.7981%</td></tr>
+<tr><th>Night Lv 78,400</th><td>4.1665%</td><td>6.2497%</td><td>8.3329%</td><td>12.4994%</td></tr>
+<tr><th>Night Lv 96,300</th><td>4.0545%</td><td>6.0817%</td><td>8.1089%</td><td>12.1634%</td></tr>
+<tr><th>Night Lv 125,000</th><td>3.9167%</td><td>5.8751%</td><td>7.8335%</td><td>11.7502%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>Its spirit</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 34,800 · 36,900 · 39,500 · 43,000</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>Night Lv 65,600 · 78,400 · 96,300 · 125,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>Great Worm</h3>
+<p>3 pieces: Iron Bauldron, Sporebloom Flail, Spore Ring.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 35,100</th><td>3.0897%</td><td>4.6346%</td><td>6.1795%</td><td>9.2692%</td></tr>
+<tr><th>Day Lv 36,200</th><td>3.0771%</td><td>4.6157%</td><td>6.1542%</td><td>9.2314%</td></tr>
+<tr><th>Day Lv 36,500</th><td>3.0738%</td><td>4.6106%</td><td>6.1475%</td><td>9.2213%</td></tr>
+<tr><th>Day Lv 39,000</th><td>3.0469%</td><td>4.5703%</td><td>6.0938%</td><td>9.1407%</td></tr>
+<tr><th>Day Lv 41,000</th><td>3.0268%</td><td>4.5402%</td><td>6.0535%</td><td>9.0803%</td></tr>
+<tr><th>Day Lv 41,500</th><td>3.0219%</td><td>4.5329%</td><td>6.0438%</td><td>9.0657%</td></tr>
+<tr><th>Day Lv 48,900</th><td>2.9569%</td><td>4.4354%</td><td>5.9138%</td><td>8.8708%</td></tr>
+<tr><th>Day Lv 50,100</th><td>2.9474%</td><td>4.4212%</td><td>5.8949%</td><td>8.8423%</td></tr>
+<tr><th>Day Lv 51,400</th><td>2.9375%</td><td>4.4062%</td><td>5.8749%</td><td>8.8124%</td></tr>
+<tr><th>Day Lv 55,555</th><td>5.8147%</td><td>8.7221%</td><td>11.6294%</td><td>17.4441%</td></tr>
+<tr><th>Night Lv 67,300</th><td>4.2516%</td><td>6.3774%</td><td>8.5032%</td><td>12.7548%</td></tr>
+<tr><th>Night Lv 73,900</th><td>4.1992%</td><td>6.2988%</td><td>8.3985%</td><td>12.5977%</td></tr>
+<tr><th>Night Lv 75,800</th><td>4.1851%</td><td>6.2777%</td><td>8.3703%</td><td>12.5554%</td></tr>
+<tr><th>Night Lv 92,700</th><td>4.075%</td><td>6.1125%</td><td>8.15%</td><td>12.225%</td></tr>
+<tr><th>Night Lv 108,000</th><td>3.9933%</td><td>5.99%</td><td>7.9867%</td><td>11.98%</td></tr>
+<tr><th>Night Lv 112,000</th><td>3.9741%</td><td>5.9612%</td><td>7.9483%</td><td>11.9224%</td></tr>
+<tr><th>Night Lv 184,000</th><td>3.7211%</td><td>5.5817%</td><td>7.4423%</td><td>11.1634%</td></tr>
+<tr><th>Night Lv 198,000</th><td>3.6852%</td><td>5.5277%</td><td>7.3703%</td><td>11.0555%</td></tr>
+<tr><th>Night Lv 214,000</th><td>3.6474%</td><td>5.4711%</td><td>7.2948%</td><td>10.9422%</td></tr>
+<tr><th>Night Lv 271,000</th><td>7.0701%</td><td>10.6052%</td><td>14.1402%</td><td>21.2103%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>Its spirit</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 35,100 · 36,200 · 36,500 · 39,000 · 41,000 · 41,500 · 48,900 · 50,100 · 51,400 · 55,555</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>Night Lv 67,300 · 73,900 · 75,800 · 92,700 · 108,000 · 112,000 · 184,000 · 198,000 · 214,000 · 271,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>Sunken Zombie</h3>
+<p>3 pieces: Leather Cap, Bogtooth Bow, Leather Shoes.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 35,800</th><td>3.0817%</td><td>4.6225%</td><td>6.1633%</td><td>9.245%</td></tr>
+<tr><th>Day Lv 38,200</th><td>3.0553%</td><td>4.5829%</td><td>6.1105%</td><td>9.1658%</td></tr>
+<tr><th>Day Lv 39,100</th><td>3.0459%</td><td>4.5688%</td><td>6.0917%</td><td>9.1376%</td></tr>
+<tr><th>Day Lv 42,200</th><td>3.0152%</td><td>4.5228%</td><td>6.0304%</td><td>9.0457%</td></tr>
+<tr><th>Day Lv 43,300</th><td>3.005%</td><td>4.5074%</td><td>6.0099%</td><td>9.0149%</td></tr>
+<tr><th>Day Lv 47,600</th><td>2.9675%</td><td>4.4512%</td><td>5.935%</td><td>8.9025%</td></tr>
+<tr><th>Day Lv 52,000</th><td>2.9329%</td><td>4.3994%</td><td>5.8659%</td><td>8.7988%</td></tr>
+<tr><th>Day Lv 61,500</th><td>2.8685%</td><td>4.3027%</td><td>5.7369%</td><td>8.6054%</td></tr>
+<tr><th>Day Lv 63,000</th><td>2.8593%</td><td>4.289%</td><td>5.7186%</td><td>8.5779%</td></tr>
+<tr><th>Day Lv 64,500</th><td>2.8504%</td><td>4.2756%</td><td>5.7008%</td><td>8.5512%</td></tr>
+<tr><th>Day Lv 201,000</th><td>2.4519%</td><td>3.6778%</td><td>4.9038%</td><td>7.3557%</td></tr>
+<tr><th>Night Lv 71,500</th><td>4.2176%</td><td>6.3265%</td><td>8.4353%</td><td>12.6529%</td></tr>
+<tr><th>Night Lv 87,000</th><td>4.1094%</td><td>6.1641%</td><td>8.2188%</td><td>12.3282%</td></tr>
+<tr><th>Night Lv 93,400</th><td>4.0709%</td><td>6.1064%</td><td>8.1419%</td><td>12.2128%</td></tr>
+<tr><th>Night Lv 118,000</th><td>3.9468%</td><td>5.9201%</td><td>7.8935%</td><td>11.8403%</td></tr>
+<tr><th>Night Lv 127,000</th><td>3.9085%</td><td>5.8628%</td><td>7.817%</td><td>11.7255%</td></tr>
+<tr><th>Night Lv 170,000</th><td>3.7604%</td><td>5.6406%</td><td>7.5207%</td><td>11.2811%</td></tr>
+<tr><th>Night Lv 222,000</th><td>3.6297%</td><td>5.4446%</td><td>7.2594%</td><td>10.8892%</td></tr>
+<tr><th>Night Lv 369,000</th><td>3.3934%</td><td>5.0901%</td><td>6.7868%</td><td>10.1802%</td></tr>
+<tr><th>Night Lv 397,000</th><td>3.3607%</td><td>5.041%</td><td>6.7213%</td><td>10.082%</td></tr>
+<tr><th>Night Lv 427,000</th><td>3.3284%</td><td>4.9926%</td><td>6.6568%</td><td>9.9851%</td></tr>
+<tr><th>Night Lv 2,010,000</th><td>2.7108%</td><td>4.0661%</td><td>5.4215%</td><td>8.1323%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>Its spirit</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 35,800 · 38,200 · 39,100 · 42,200 · 43,300 · 47,600 · 52,000 · 61,500 · 63,000 · 64,500 · 201,000</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>Night Lv 71,500 · 87,000 · 93,400 · 118,000 · 127,000 · 170,000 · 222,000 · 369,000 · 397,000 · 427,000 · 2,010,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>Dusk Moth</h3>
+<p>3 pieces: Leather Cuffs, Bogtooth Dagger, Leather Belt.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 36,300</th><td>3.076%</td><td>4.614%</td><td>6.152%</td><td>9.228%</td></tr>
+<tr><th>Day Lv 37,200</th><td>3.066%</td><td>4.599%</td><td>6.1321%</td><td>9.1981%</td></tr>
+<tr><th>Day Lv 41,600</th><td>3.021%</td><td>4.5314%</td><td>6.0419%</td><td>9.0629%</td></tr>
+<tr><th>Day Lv 43,800</th><td>3.0004%</td><td>4.5006%</td><td>6.0008%</td><td>9.0012%</td></tr>
+<tr><th>Day Lv 45,000</th><td>2.9897%</td><td>4.4845%</td><td>5.9793%</td><td>8.969%</td></tr>
+<tr><th>Day Lv 46,400</th><td>2.9776%</td><td>4.4663%</td><td>5.9551%</td><td>8.9327%</td></tr>
+<tr><th>Day Lv 48,300</th><td>2.9618%</td><td>4.4426%</td><td>5.9235%</td><td>8.8853%</td></tr>
+<tr><th>Day Lv 53,900</th><td>2.919%</td><td>4.3785%</td><td>5.8381%</td><td>8.7571%</td></tr>
+<tr><th>Day Lv 59,100</th><td>2.8836%</td><td>4.3254%</td><td>5.7672%</td><td>8.6509%</td></tr>
+<tr><th>Day Lv 63,800</th><td>2.8545%</td><td>4.2818%</td><td>5.7091%</td><td>8.5636%</td></tr>
+<tr><th>Day Lv 74,500</th><td>2.7965%</td><td>4.1947%</td><td>5.593%</td><td>8.3895%</td></tr>
+<tr><th>Day Lv 75,500</th><td>2.7916%</td><td>4.1873%</td><td>5.5831%</td><td>8.3747%</td></tr>
+<tr><th>Day Lv 77,200</th><td>2.7833%</td><td>4.175%</td><td>5.5667%</td><td>8.35%</td></tr>
+<tr><th>Day Lv 190,000</th><td>2.4702%</td><td>3.7054%</td><td>4.9405%</td><td>7.4107%</td></tr>
+<tr><th>Night Lv 74,500</th><td>4.1947%</td><td>6.2921%</td><td>8.3895%</td><td>12.5842%</td></tr>
+<tr><th>Night Lv 80,300</th><td>4.1533%</td><td>6.2299%</td><td>8.3065%</td><td>12.4598%</td></tr>
+<tr><th>Night Lv 113,000</th><td>3.9695%</td><td>5.9542%</td><td>7.9389%</td><td>11.9084%</td></tr>
+<tr><th>Night Lv 132,000</th><td>3.8886%</td><td>5.8328%</td><td>7.7771%</td><td>11.6657%</td></tr>
+<tr><th>Night Lv 140,000</th><td>3.8584%</td><td>5.7875%</td><td>7.7167%</td><td>11.5751%</td></tr>
+<tr><th>Night Lv 157,000</th><td>3.8002%</td><td>5.7003%</td><td>7.6004%</td><td>11.4006%</td></tr>
+<tr><th>Night Lv 177,000</th><td>3.7403%</td><td>5.6105%</td><td>7.4806%</td><td>11.2209%</td></tr>
+<tr><th>Night Lv 248,000</th><td>3.5768%</td><td>5.3653%</td><td>7.1537%</td><td>10.7305%</td></tr>
+<tr><th>Night Lv 327,000</th><td>3.4482%</td><td>5.1722%</td><td>6.8963%</td><td>10.3445%</td></tr>
+<tr><th>Night Lv 413,000</th><td>3.3431%</td><td>5.0147%</td><td>6.6862%</td><td>10.0293%</td></tr>
+<tr><th>Night Lv 661,000</th><td>3.1411%</td><td>4.7117%</td><td>6.2823%</td><td>9.4234%</td></tr>
+<tr><th>Night Lv 688,000</th><td>3.1245%</td><td>4.6868%</td><td>6.2491%</td><td>9.3736%</td></tr>
+<tr><th>Night Lv 737,000</th><td>3.0962%</td><td>4.6443%</td><td>6.1923%</td><td>9.2885%</td></tr>
+<tr><th>Night Lv 1,900,000</th><td>2.7311%</td><td>4.0966%</td><td>5.4621%</td><td>8.1932%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>Its spirit</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 36,300 · 37,200 · 41,600 · 43,800 · 45,000 · 46,400 · 48,300 · 53,900 · 59,100 · 63,800 · 74,500 · 75,500 · 77,200 · 190,000</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>Night Lv 74,500 · 80,300 · 113,000 · 132,000 · 140,000 · 157,000 · 177,000 · 248,000 · 327,000 · 413,000 · 661,000 · 688,000 · 737,000 · 1,900,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>Sapling Ent</h3>
+<p>3 pieces: Leather Vest, Travel Cloak, Rainmire Pike.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 37,700</th><td>3.0606%</td><td>4.5909%</td><td>6.1212%</td><td>9.1818%</td></tr>
+<tr><th>Day Lv 38,700</th><td>3.05%</td><td>4.575%</td><td>6.1%</td><td>9.15%</td></tr>
+<tr><th>Day Lv 39,600</th><td>3.0407%</td><td>4.5611%</td><td>6.0815%</td><td>9.1222%</td></tr>
+<tr><th>Day Lv 42,700</th><td>3.0105%</td><td>4.5158%</td><td>6.021%</td><td>9.0316%</td></tr>
+<tr><th>Day Lv 46,000</th><td>2.981%</td><td>4.4715%</td><td>5.9619%</td><td>8.9429%</td></tr>
+<tr><th>Day Lv 57,200</th><td>2.8961%</td><td>4.3442%</td><td>5.7923%</td><td>8.6884%</td></tr>
+<tr><th>Day Lv 58,500</th><td>2.8875%</td><td>4.3313%</td><td>5.775%</td><td>8.6626%</td></tr>
+<tr><th>Day Lv 60,700</th><td>2.8734%</td><td>4.3101%</td><td>5.7469%</td><td>8.6203%</td></tr>
+<tr><th>Day Lv 62,200</th><td>2.8642%</td><td>4.2962%</td><td>5.7283%</td><td>8.5925%</td></tr>
+<tr><th>Day Lv 64,000</th><td>2.8533%</td><td>4.28%</td><td>5.7067%</td><td>8.56%</td></tr>
+<tr><th>Day Lv 66,500</th><td>2.8389%</td><td>4.2583%</td><td>5.6778%</td><td>8.5167%</td></tr>
+<tr><th>Day Lv 196,000</th><td>2.4601%</td><td>3.6901%</td><td>4.9202%</td><td>7.3802%</td></tr>
+<tr><th>Night Lv 83,600</th><td>4.1312%</td><td>6.1967%</td><td>8.2623%</td><td>12.3935%</td></tr>
+<tr><th>Night Lv 90,500</th><td>4.088%</td><td>6.132%</td><td>8.176%</td><td>12.2639%</td></tr>
+<tr><th>Night Lv 97,100</th><td>4.05%</td><td>6.075%</td><td>8.1001%</td><td>12.1501%</td></tr>
+<tr><th>Night Lv 122,000</th><td>3.9294%</td><td>5.894%</td><td>7.8587%</td><td>11.7881%</td></tr>
+<tr><th>Night Lv 153,000</th><td>3.8132%</td><td>5.7198%</td><td>7.6265%</td><td>11.4397%</td></tr>
+<tr><th>Night Lv 296,000</th><td>3.494%</td><td>5.2409%</td><td>6.9879%</td><td>10.4819%</td></tr>
+<tr><th>Night Lv 317,000</th><td>3.4624%</td><td>5.1936%</td><td>6.9248%</td><td>10.3871%</td></tr>
+<tr><th>Night Lv 355,000</th><td>3.4108%</td><td>5.1162%</td><td>6.8217%</td><td>10.2325%</td></tr>
+<tr><th>Night Lv 382,000</th><td>3.3779%</td><td>5.0668%</td><td>6.7557%</td><td>10.1336%</td></tr>
+<tr><th>Night Lv 417,000</th><td>3.3388%</td><td>5.0083%</td><td>6.6777%</td><td>10.0165%</td></tr>
+<tr><th>Night Lv 468,000</th><td>3.2882%</td><td>4.9323%</td><td>6.5764%</td><td>9.8646%</td></tr>
+<tr><th>Night Lv 1,960,000</th><td>2.7198%</td><td>4.0797%</td><td>5.4396%</td><td>8.1595%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>Its spirit</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 37,700 · 38,700 · 39,600 · 42,700 · 46,000 · 57,200 · 58,500 · 60,700 · 62,200 · 64,000 · 66,500 · 196,000</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>Night Lv 83,600 · 90,500 · 97,100 · 122,000 · 153,000 · 296,000 · 317,000 · 355,000 · 382,000 · 417,000 · 468,000 · 1,960,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>Thread Spinner</h3>
+<p>3 pieces: Webweave Quiver, Venomweb Kris, Spinner Earrings.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 44,400</th><td>2.995%</td><td>4.4925%</td><td>5.99%</td><td>8.985%</td></tr>
+<tr><th>Day Lv 45,500</th><td>2.9853%</td><td>4.4779%</td><td>5.9706%</td><td>8.9559%</td></tr>
+<tr><th>Day Lv 46,500</th><td>2.9767%</td><td>4.4651%</td><td>5.9534%</td><td>8.9301%</td></tr>
+<tr><th>Day Lv 52,500</th><td>2.9292%</td><td>4.3938%</td><td>5.8584%</td><td>8.7877%</td></tr>
+<tr><th>Day Lv 57,300</th><td>2.8955%</td><td>4.3432%</td><td>5.7909%</td><td>8.6864%</td></tr>
+<tr><th>Day Lv 57,600</th><td>2.8935%</td><td>4.3402%</td><td>5.7869%</td><td>8.6804%</td></tr>
+<tr><th>Day Lv 59,000</th><td>2.8843%</td><td>4.3264%</td><td>5.7685%</td><td>8.6528%</td></tr>
+<tr><th>Day Lv 60,000</th><td>2.8779%</td><td>4.3168%</td><td>5.7557%</td><td>8.6336%</td></tr>
+<tr><th>Day Lv 72,500</th><td>2.8066%</td><td>4.2099%</td><td>5.6132%</td><td>8.4198%</td></tr>
+<tr><th>Day Lv 73,300</th><td>2.8025%</td><td>4.2038%</td><td>5.605%</td><td>8.4075%</td></tr>
+<tr><th>Day Lv 74,800</th><td>2.795%</td><td>4.1925%</td><td>5.59%</td><td>8.385%</td></tr>
+<tr><th>Day Lv 75,000</th><td>2.794%</td><td>4.191%</td><td>5.588%</td><td>8.382%</td></tr>
+<tr><th>Day Lv 76,000</th><td>2.7891%</td><td>4.1837%</td><td>5.5782%</td><td>8.3673%</td></tr>
+<tr><th>Day Lv 207,000</th><td>2.4423%</td><td>3.6635%</td><td>4.8847%</td><td>7.327%</td></tr>
+<tr><th>Night Lv 137,000</th><td>3.8695%</td><td>5.8042%</td><td>7.7389%</td><td>11.6084%</td></tr>
+<tr><th>Night Lv 148,000</th><td>3.8301%</td><td>5.7451%</td><td>7.6601%</td><td>11.4902%</td></tr>
+<tr><th>Night Lv 158,000</th><td>3.797%</td><td>5.6955%</td><td>7.594%</td><td>11.3911%</td></tr>
+<tr><th>Night Lv 229,000</th><td>3.6148%</td><td>5.4222%</td><td>7.2296%</td><td>10.8445%</td></tr>
+<tr><th>Night Lv 298,000</th><td>3.4908%</td><td>5.2363%</td><td>6.9817%</td><td>10.4725%</td></tr>
+<tr><th>Night Lv 303,000</th><td>3.4832%</td><td>5.2247%</td><td>6.9663%</td><td>10.4495%</td></tr>
+<tr><th>Night Lv 326,000</th><td>3.4496%</td><td>5.1743%</td><td>6.8991%</td><td>10.3487%</td></tr>
+<tr><th>Night Lv 343,000</th><td>3.4264%</td><td>5.1396%</td><td>6.8528%</td><td>10.2792%</td></tr>
+<tr><th>Night Lv 609,000</th><td>3.1754%</td><td>4.7631%</td><td>6.3509%</td><td>9.5263%</td></tr>
+<tr><th>Night Lv 629,000</th><td>3.1619%</td><td>4.7428%</td><td>6.3237%</td><td>9.4856%</td></tr>
+<tr><th>Night Lv 669,000</th><td>3.1361%</td><td>4.7042%</td><td>6.2723%</td><td>9.4084%</td></tr>
+<tr><th>Night Lv 675,000</th><td>3.1324%</td><td>4.6987%</td><td>6.2649%</td><td>9.3973%</td></tr>
+<tr><th>Night Lv 702,000</th><td>3.1162%</td><td>4.6743%</td><td>6.2324%</td><td>9.3486%</td></tr>
+<tr><th>Night Lv 2,070,000</th><td>2.7002%</td><td>4.0503%</td><td>5.4004%</td><td>8.1007%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>Its spirit</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 44,400 · 45,500 · 46,500 · 52,500 · 57,300 · 57,600 · 59,000 · 60,000 · 72,500 · 73,300 · 74,800 · 75,000 · 76,000 · 207,000</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>Night Lv 137,000 · 148,000 · 158,000 · 229,000 · 298,000 · 303,000 · 326,000 · 343,000 · 609,000 · 629,000 · 669,000 · 675,000 · 702,000 · 2,070,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>Rot Bat</h3>
+<p>3 pieces: Mirewarden Hood, Twelfth Greatsword, Greenwood Axe.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 51,200</th><td>2.939%</td><td>4.4085%</td><td>5.8779%</td><td>8.8169%</td></tr>
+<tr><th>Day Lv 54,000</th><td>2.9183%</td><td>4.3775%</td><td>5.8366%</td><td>8.7549%</td></tr>
+<tr><th>Day Lv 55,300</th><td>2.9091%</td><td>4.3637%</td><td>5.8183%</td><td>8.7274%</td></tr>
+<tr><th>Day Lv 68,300</th><td>2.8289%</td><td>4.2433%</td><td>5.6577%</td><td>8.4866%</td></tr>
+<tr><th>Day Lv 70,000</th><td>2.8197%</td><td>4.2295%</td><td>5.6393%</td><td>8.459%</td></tr>
+<tr><th>Day Lv 71,700</th><td>2.8107%</td><td>4.2161%</td><td>5.6214%</td><td>8.4322%</td></tr>
+<tr><th>Day Lv 73,200</th><td>2.803%</td><td>4.2045%</td><td>5.606%</td><td>8.4091%</td></tr>
+<tr><th>Day Lv 75,000</th><td>2.794%</td><td>4.191%</td><td>5.588%</td><td>8.382%</td></tr>
+<tr><th>Day Lv 76,700</th><td>2.7857%</td><td>4.1786%</td><td>5.5714%</td><td>8.3572%</td></tr>
+<tr><th>Night Lv 212,000</th><td>3.652%</td><td>5.4779%</td><td>7.3039%</td><td>10.9559%</td></tr>
+<tr><th>Night Lv 250,000</th><td>3.573%</td><td>5.3596%</td><td>7.1461%</td><td>10.7191%</td></tr>
+<tr><th>Night Lv 268,000</th><td>3.5403%</td><td>5.3104%</td><td>7.0805%</td><td>10.6208%</td></tr>
+<tr><th>Night Lv 508,000</th><td>3.2527%</td><td>4.879%</td><td>6.5053%</td><td>9.758%</td></tr>
+<tr><th>Night Lv 547,000</th><td>3.2209%</td><td>4.8314%</td><td>6.4419%</td><td>9.6628%</td></tr>
+<tr><th>Night Lv 589,000</th><td>3.1895%</td><td>4.7843%</td><td>6.379%</td><td>9.5685%</td></tr>
+<tr><th>Night Lv 627,000</th><td>3.1632%</td><td>4.7448%</td><td>6.3264%</td><td>9.4896%</td></tr>
+<tr><th>Night Lv 675,000</th><td>3.1324%</td><td>4.6987%</td><td>6.2649%</td><td>9.3973%</td></tr>
+<tr><th>Night Lv 722,000</th><td>3.1046%</td><td>4.6569%</td><td>6.2092%</td><td>9.3139%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>Its spirit</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 51,200 · 54,000 · 55,300 · 68,300 · 70,000 · 71,700 · 73,200 · 75,000 · 76,700</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>Night Lv 212,000 · 250,000 · 268,000 · 508,000 · 547,000 · 589,000 · 627,000 · 675,000 · 722,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>Redcap</h3>
+<p>3 pieces: Sporecap Ring, Mirewarden Cape, Thicket Tome.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 51,900</th><td>2.9337%</td><td>4.4005%</td><td>5.8674%</td><td>8.8011%</td></tr>
+<tr><th>Day Lv 53,200</th><td>2.9241%</td><td>4.3861%</td><td>5.8482%</td><td>8.7723%</td></tr>
+<tr><th>Day Lv 65,700</th><td>2.8435%</td><td>4.2652%</td><td>5.6869%</td><td>8.5304%</td></tr>
+<tr><th>Day Lv 70,800</th><td>2.8154%</td><td>4.2231%</td><td>5.6309%</td><td>8.4463%</td></tr>
+<tr><th>Day Lv 72,000</th><td>2.8092%</td><td>4.2137%</td><td>5.6183%</td><td>8.4275%</td></tr>
+<tr><th>Day Lv 73,000</th><td>2.804%</td><td>4.2061%</td><td>5.6081%</td><td>8.4121%</td></tr>
+<tr><th>Day Lv 73,800</th><td>2.8%</td><td>4.2%</td><td>5.6%</td><td>8.4%</td></tr>
+<tr><th>Day Lv 74,000</th><td>2.799%</td><td>4.1985%</td><td>5.598%</td><td>8.397%</td></tr>
+<tr><th>Day Lv 76,000</th><td>2.7891%</td><td>4.1837%</td><td>5.5782%</td><td>8.3673%</td></tr>
+<tr><th>Day Lv 78,900</th><td>2.7753%</td><td>4.163%</td><td>5.5506%</td><td>8.3259%</td></tr>
+<tr><th>Night Lv 221,000</th><td>3.6319%</td><td>5.4478%</td><td>7.2638%</td><td>10.8957%</td></tr>
+<tr><th>Night Lv 238,000</th><td>3.5964%</td><td>5.3946%</td><td>7.1928%</td><td>10.7892%</td></tr>
+<tr><th>Night Lv 451,000</th><td>3.3044%</td><td>4.9565%</td><td>6.6087%</td><td>9.9131%</td></tr>
+<tr><th>Night Lv 566,000</th><td>3.2064%</td><td>4.8096%</td><td>6.4128%</td><td>9.6192%</td></tr>
+<tr><th>Night Lv 596,000</th><td>3.1845%</td><td>4.7768%</td><td>6.369%</td><td>9.5536%</td></tr>
+<tr><th>Night Lv 622,000</th><td>3.1666%</td><td>4.7498%</td><td>6.3331%</td><td>9.4997%</td></tr>
+<tr><th>Night Lv 642,000</th><td>3.1533%</td><td>4.73%</td><td>6.3066%</td><td>9.4599%</td></tr>
+<tr><th>Night Lv 648,000</th><td>3.1494%</td><td>4.7241%</td><td>6.2988%</td><td>9.4483%</td></tr>
+<tr><th>Night Lv 702,000</th><td>3.1162%</td><td>4.6743%</td><td>6.2324%</td><td>9.3486%</td></tr>
+<tr><th>Night Lv 787,000</th><td>3.0694%</td><td>4.604%</td><td>6.1387%</td><td>9.2081%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>Its spirit</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 51,900 · 53,200 · 65,700 · 70,800 · 72,000 · 73,000 · 73,800 · 74,000 · 76,000 · 78,900</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>Night Lv 221,000 · 238,000 · 451,000 · 566,000 · 596,000 · 622,000 · 642,000 · 648,000 · 702,000 · 787,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>Spore Puff</h3>
+<p>3 pieces: Sporebloom Staff, Mirewarden Gloves, Mirewarden Belt.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 54,500</th><td>2.9147%</td><td>4.3721%</td><td>5.8295%</td><td>8.7442%</td></tr>
+<tr><th>Day Lv 56,000</th><td>2.9043%</td><td>4.3564%</td><td>5.8086%</td><td>8.7128%</td></tr>
+<tr><th>Day Lv 56,600</th><td>2.9002%</td><td>4.3503%</td><td>5.8004%</td><td>8.7005%</td></tr>
+<tr><th>Day Lv 65,000</th><td>2.8475%</td><td>4.2712%</td><td>5.695%</td><td>8.5425%</td></tr>
+<tr><th>Day Lv 66,000</th><td>2.8417%</td><td>4.2626%</td><td>5.6835%</td><td>8.5252%</td></tr>
+<tr><th>Day Lv 67,500</th><td>2.8333%</td><td>4.2499%</td><td>5.6666%</td><td>8.4999%</td></tr>
+<tr><th>Day Lv 69,000</th><td>2.825%</td><td>4.2376%</td><td>5.6501%</td><td>8.4751%</td></tr>
+<tr><th>Day Lv 72,600</th><td>2.8061%</td><td>4.2091%</td><td>5.6122%</td><td>8.4182%</td></tr>
+<tr><th>Day Lv 76,200</th><td>2.7881%</td><td>4.1822%</td><td>5.5763%</td><td>8.3644%</td></tr>
+<tr><th>Day Lv 77,500</th><td>2.7819%</td><td>4.1728%</td><td>5.5638%</td><td>8.3457%</td></tr>
+<tr><th>Night Lv 256,000</th><td>3.5618%</td><td>5.3427%</td><td>7.1237%</td><td>10.6855%</td></tr>
+<tr><th>Night Lv 278,000</th><td>3.5231%</td><td>5.2847%</td><td>7.0463%</td><td>10.5694%</td></tr>
+<tr><th>Night Lv 287,000</th><td>3.5083%</td><td>5.2624%</td><td>7.0166%</td><td>10.5249%</td></tr>
+<tr><th>Night Lv 437,000</th><td>3.3182%</td><td>4.9773%</td><td>6.6364%</td><td>9.9546%</td></tr>
+<tr><th>Night Lv 458,000</th><td>3.2976%</td><td>4.9464%</td><td>6.5952%</td><td>9.8928%</td></tr>
+<tr><th>Night Lv 490,000</th><td>3.2682%</td><td>4.9024%</td><td>6.5365%</td><td>9.8047%</td></tr>
+<tr><th>Night Lv 524,000</th><td>3.2393%</td><td>4.859%</td><td>6.4786%</td><td>9.7179%</td></tr>
+<tr><th>Night Lv 611,000</th><td>3.1741%</td><td>4.7611%</td><td>6.3481%</td><td>9.5222%</td></tr>
+<tr><th>Night Lv 708,000</th><td>3.1127%</td><td>4.669%</td><td>6.2254%</td><td>9.3381%</td></tr>
+<tr><th>Night Lv 745,000</th><td>3.0917%</td><td>4.6376%</td><td>6.1835%</td><td>9.2752%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>Its spirit</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 54,500 · 56,000 · 56,600 · 65,000 · 66,000 · 67,500 · 69,000 · 72,600 · 76,200 · 77,500</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>Night Lv 256,000 · 278,000 · 287,000 · 437,000 · 458,000 · 490,000 · 524,000 · 611,000 · 708,000 · 745,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>Toadstool Spider</h3>
+<p>3 pieces: Mirewarden Bogcoat, Mirewarden Boots, Gravecloth Cape.</p>
+<table class="lv">
+<caption>Each of these pieces</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 71,000</th><td>2.8144%</td><td>4.2216%</td><td>5.6287%</td><td>8.4431%</td></tr>
+<tr><th>Day Lv 75,500</th><td>2.7916%</td><td>4.1873%</td><td>5.5831%</td><td>8.3747%</td></tr>
+<tr><th>Day Lv 77,000</th><td>2.7843%</td><td>4.1764%</td><td>5.5686%</td><td>8.3529%</td></tr>
+<tr><th>Day Lv 78,000</th><td>2.7795%</td><td>4.1693%</td><td>5.5591%</td><td>8.3386%</td></tr>
+<tr><th>Day Lv 78,500</th><td>2.7772%</td><td>4.1658%</td><td>5.5544%</td><td>8.3315%</td></tr>
+<tr><th>Night Lv 571,000</th><td>3.2027%</td><td>4.804%</td><td>6.4053%</td><td>9.608%</td></tr>
+<tr><th>Night Lv 688,000</th><td>3.1245%</td><td>4.6868%</td><td>6.2491%</td><td>9.3736%</td></tr>
+<tr><th>Night Lv 731,000</th><td>3.0995%</td><td>4.6493%</td><td>6.1991%</td><td>9.2986%</td></tr>
+<tr><th>Night Lv 760,000</th><td>3.0836%</td><td>4.6254%</td><td>6.1672%</td><td>9.2508%</td></tr>
+<tr><th>Night Lv 775,000</th><td>3.0756%</td><td>4.6134%</td><td>6.1512%</td><td>9.2269%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>Its spirit</caption>
+<thead><tr><th>Level</th><th>Without</th><th>x1.5</th><th>x2</th><th>both</th></tr></thead>
+<tbody>
+<tr><th>Day Lv 71,000 · 75,500 · 77,000 · 78,000 · 78,500</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>Night Lv 571,000 · 688,000 · 731,000 · 760,000 · 775,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+</section>
+
+<section id="ko" lang="ko">
+<h1>모든 확률: N번째 루프</h1>
+<p class="meta">N번째 루프: 반복 성장 RPG (iPhone, Android) · 제작: Tony Works · 버전 3.0.0 · 2026-12-31 · 월드 4, 썩은 늪</p>
+<nav><a href="#ko-rules">확률을 바꾸는 것</a><a href="#ko-bosses">보스</a><a href="#ko-monsters">몬스터</a><a href="../support.html#ko">고객 지원</a></nav>
+<nav><a href="odds.html#ko">월드 1, 고향 골짜기</a><a href="odds_2.html#ko">월드 2, 수정 동굴</a><a href="odds_3.html#ko">월드 3, 정글 강</a><strong>월드 4, 썩은 늪</strong><a href="odds_5.html#ko">월드 5, 얼어붙은 소용돌이</a><a href="odds_6.html#ko">월드 6, 가라앉은 섬</a><a href="odds_7.html#ko">월드 7, 불의 산</a><a href="odds_8.html#ko">월드 8, 하늘 섬</a><a href="odds_9.html#ko">월드 9, 산울타리 미로</a><a href="odds_10.html#ko">월드 10</a><a href="odds_11.html#ko">월드 11, 계절의 수레바퀴</a><a href="odds_12.html#ko">월드 12, 거인의 부엌</a><a href="odds_13.html#ko">월드 13, 거울 호수</a><a href="odds_14.html#ko">월드 14, 걸어 다니는 마을</a><a href="odds_15.html#ko">월드 15, 설탕 축제</a><a href="odds_16.html#ko">월드 16, 금잔화 밤</a><a href="odds_17.html#ko">월드 17, 어제 박물관</a><a href="odds_18.html#ko">월드 18, 하얀 도화지</a><a href="odds_19.html#ko">월드 19, 달</a><a href="odds_20.html#ko">월드 20</a></nav>
+<p class="summary">모든 숫자는 한 번 이길 때의 확률이고, 행운 포인트가 없는 영웅 기준이에요. 실제 게임 규칙을 그대로 계산해서 만든 페이지예요. 게임 안의 전투 카드와 도감에서는 내 영웅의 정확한 확률을 볼 수 있어요.</p>
+
+<h2 id="ko-rules">확률을 바꾸는 것</h2>
+<ul>
+<li>루띠, 상품, 못 얻고 이긴 횟수, 행운, 별, 장비가 확률을 바꾸는 방법은 모든 월드가 같아요. <a href="odds.html#ko-rules">첫 페이지에 있어요</a>.</li>
+<li><strong>밤 장비:</strong> 도깨비불 장화: 밤에 텅 빈 왕에게서만 나와요. 10%이고, 못 얻고 이길 때마다 5%씩 올라가요. 이미 밤의 확률이라서 밤이라고 더 올라가지 않아요.</li>
+<li>여기에 없는 것은 게임 안의 전투 카드에 정확한 확률이 나와요.</li>
+</ul>
+<p>숫자 읽는 법: 0이 아닌 첫 숫자부터 네 자리 이상 적었어요. 더 짧은 숫자는 정확한 값이에요.</p>
+
+<h2 id="ko-bosses">보스</h2>
+<nav><a href="#ko-blight_rat">역병쥐</a><a href="#ko-twelfth_owl">열두 번째 올빼미</a><a href="#ko-orchard_mother">과수원의 어머니</a><a href="#ko-toll_scorpion">통행료 전갈</a><a href="#ko-hollow_king">텅 빈 왕</a></nav>
+<p>밤에는 몬스터의 레벨이 더 높아요. Lv 5,000을 넘으면 보스가 나눠 주는 장비도 레벨이 높을수록 드물어져요. 그다음 모든 확률이 x1.5가 돼요. 표에 모두 들어 있어요. 보스의 장비 확률을 모두 합해 100%를 넘으면 한 번에 여러 개가 나올 수 있어요. "1 + 50%"는 1개는 반드시, 1개 더는 50%라는 뜻이에요. 같은 장비가 두 번 나올 수도 있고, 각 장비의 숫자에는 그것도 들어 있어요.</p>
+
+<h3 id="ko-blight_rat">역병쥐</h3>
+<p class="meta">보스 · 낮 Lv 37,000 · 밤 Lv 80,000</p>
+<table>
+<caption>핵심 장비: 쥐 왕의 반지 <span>낮</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1%<small>+0.5%</small></td><td>1.5%<small>+0.75%</small></td><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td></tr>
+<tr><th>1</th><td>1.2%<small>+0.6%</small></td><td>1.8%<small>+0.9%</small></td><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td></tr>
+<tr><th>2</th><td>1.4%<small>+0.7%</small></td><td>2.1%<small>+1.05%</small></td><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td></tr>
+<tr><th>3</th><td>1.6%<small>+0.8%</small></td><td>2.4%<small>+1.2%</small></td><td>3.2%<small>+1.6%</small></td><td>4.8%<small>+2.4%</small></td></tr>
+<tr><th>4</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>5</th><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td><td>4%<small>+2%</small></td><td>6%<small>+3%</small></td></tr>
+<tr><th>6</th><td>2.2%<small>+1.1%</small></td><td>3.3%<small>+1.65%</small></td><td>4.4%<small>+2.2%</small></td><td>6.6%<small>+3.3%</small></td></tr>
+<tr><th>7</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>8</th><td>2.6%<small>+1.3%</small></td><td>3.9%<small>+1.95%</small></td><td>5.2%<small>+2.6%</small></td><td>7.8%<small>+3.9%</small></td></tr>
+<tr><th>9</th><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td><td>5.6%<small>+2.8%</small></td><td>8.4%<small>+4.2%</small></td></tr>
+<tr><th>10</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>확정</th><td>199승째</td><td>133승째</td><td>99승째</td><td>66승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>핵심 장비: 쥐 왕의 반지 <span>밤</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1.5%<small>+0.75%</small></td><td>2.25%<small>+1.125%</small></td><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td></tr>
+<tr><th>1</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>2</th><td>2.1%<small>+1.05%</small></td><td>3.15%<small>+1.575%</small></td><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td></tr>
+<tr><th>3</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>4</th><td>2.7%<small>+1.35%</small></td><td>4.05%<small>+2.025%</small></td><td>5.4%<small>+2.7%</small></td><td>8.1%<small>+4.05%</small></td></tr>
+<tr><th>5</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>6</th><td>3.3%<small>+1.65%</small></td><td>4.95%<small>+2.475%</small></td><td>6.6%<small>+3.3%</small></td><td>9.9%<small>+4.95%</small></td></tr>
+<tr><th>7</th><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td><td>7.2%<small>+3.6%</small></td><td>10.8%<small>+5.4%</small></td></tr>
+<tr><th>8</th><td>3.9%<small>+1.95%</small></td><td>5.85%<small>+2.925%</small></td><td>7.8%<small>+3.9%</small></td><td>11.7%<small>+5.85%</small></td></tr>
+<tr><th>9</th><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td><td>8.4%<small>+4.2%</small></td><td>12.6%<small>+6.3%</small></td></tr>
+<tr><th>10</th><td>4.5%<small>+2.25%</small></td><td>6.75%<small>+3.375%</small></td><td>9%<small>+4.5%</small></td><td>13.5%<small>+6.75%</small></td></tr>
+<tr><th>확정</th><td>133승째</td><td>88승째</td><td>66승째</td><td>44승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>정령 <span>낮</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>3%<small>+1%</small></td><td>4.5%<small>+1.5%</small></td><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td></tr>
+<tr><th>1</th><td>3.6%<small>+1.2%</small></td><td>5.4%<small>+1.8%</small></td><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td></tr>
+<tr><th>2</th><td>4.2%<small>+1.4%</small></td><td>6.3%<small>+2.1%</small></td><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td></tr>
+<tr><th>3</th><td>4.8%<small>+1.6%</small></td><td>7.2%<small>+2.4%</small></td><td>9.6%<small>+3.2%</small></td><td>14.4%<small>+4.8%</small></td></tr>
+<tr><th>4</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>5</th><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td><td>12%<small>+4%</small></td><td>18%<small>+6%</small></td></tr>
+<tr><th>6</th><td>6.6%<small>+2.2%</small></td><td>9.9%<small>+3.3%</small></td><td>13.2%<small>+4.4%</small></td><td>19.8%<small>+6.6%</small></td></tr>
+<tr><th>7</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>8</th><td>7.8%<small>+2.6%</small></td><td>11.7%<small>+3.9%</small></td><td>15.6%<small>+5.2%</small></td><td>23.4%<small>+7.8%</small></td></tr>
+<tr><th>9</th><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td><td>16.8%<small>+5.6%</small></td><td>25.2%<small>+8.4%</small></td></tr>
+<tr><th>10</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>확정</th><td>98승째</td><td>65승째</td><td>48승째</td><td>32승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>정령 <span>밤</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>4.5%<small>+1.5%</small></td><td>6.75%<small>+2.25%</small></td><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td></tr>
+<tr><th>1</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>2</th><td>6.3%<small>+2.1%</small></td><td>9.45%<small>+3.15%</small></td><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td></tr>
+<tr><th>3</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>4</th><td>8.1%<small>+2.7%</small></td><td>12.15%<small>+4.05%</small></td><td>16.2%<small>+5.4%</small></td><td>24.3%<small>+8.1%</small></td></tr>
+<tr><th>5</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>6</th><td>9.9%<small>+3.3%</small></td><td>14.85%<small>+4.95%</small></td><td>19.8%<small>+6.6%</small></td><td>29.7%<small>+9.9%</small></td></tr>
+<tr><th>7</th><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td><td>21.6%<small>+7.2%</small></td><td>32.4%<small>+10.8%</small></td></tr>
+<tr><th>8</th><td>11.7%<small>+3.9%</small></td><td>17.55%<small>+5.85%</small></td><td>23.4%<small>+7.8%</small></td><td>35.1%<small>+11.7%</small></td></tr>
+<tr><th>9</th><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td><td>25.2%<small>+8.4%</small></td><td>37.8%<small>+12.2%</small></td></tr>
+<tr><th>10</th><td>13.5%<small>+4.5%</small></td><td>20.25%<small>+6.75%</small></td><td>27%<small>+9%</small></td><td>40.5%<small>+9.5%</small></td></tr>
+<tr><th>확정</th><td>65승째</td><td>43승째</td><td>32승째</td><td>21승째</td></tr>
+</tbody>
+</table>
+<p>장비 9개: 챙 넓은 철 투구, 늪포자 카타나, 청록 허리띠, 남색 사슬 외투, 철판 장화, 나뭇잎 가면, 철 어깨받이, 포자꽃 도리깨, 포자 반지. 루띠로 올라가지 않아요.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 37,000</th><td>4.2587%</td><td>6.388%</td><td>8.5173%</td><td>12.591%</td></tr>
+<tr><th>밤 Lv 80,000</th><td>5.7676%</td><td>8.6513%</td><td>11.488%</td><td>16.6147%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>모두 합하면</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 37,000</th><td>38.328%</td><td>57.492%</td><td>76.6561%</td><td>1 + 14.9841%</td></tr>
+<tr><th>밤 Lv 80,000</th><td>51.9081%</td><td>77.8621%</td><td>1 + 3.8162%</td><td>1 + 55.7243%</td></tr>
+</tbody>
+</table>
+
+<h3 id="ko-twelfth_owl">열두 번째 올빼미</h3>
+<p class="meta">보스 · 낮 Lv 45,000 · 밤 Lv 140,000</p>
+<table>
+<caption>핵심 장비: 올빼미 반지 <span>낮</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1%<small>+0.5%</small></td><td>1.5%<small>+0.75%</small></td><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td></tr>
+<tr><th>1</th><td>1.2%<small>+0.6%</small></td><td>1.8%<small>+0.9%</small></td><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td></tr>
+<tr><th>2</th><td>1.4%<small>+0.7%</small></td><td>2.1%<small>+1.05%</small></td><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td></tr>
+<tr><th>3</th><td>1.6%<small>+0.8%</small></td><td>2.4%<small>+1.2%</small></td><td>3.2%<small>+1.6%</small></td><td>4.8%<small>+2.4%</small></td></tr>
+<tr><th>4</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>5</th><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td><td>4%<small>+2%</small></td><td>6%<small>+3%</small></td></tr>
+<tr><th>6</th><td>2.2%<small>+1.1%</small></td><td>3.3%<small>+1.65%</small></td><td>4.4%<small>+2.2%</small></td><td>6.6%<small>+3.3%</small></td></tr>
+<tr><th>7</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>8</th><td>2.6%<small>+1.3%</small></td><td>3.9%<small>+1.95%</small></td><td>5.2%<small>+2.6%</small></td><td>7.8%<small>+3.9%</small></td></tr>
+<tr><th>9</th><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td><td>5.6%<small>+2.8%</small></td><td>8.4%<small>+4.2%</small></td></tr>
+<tr><th>10</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>확정</th><td>199승째</td><td>133승째</td><td>99승째</td><td>66승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>핵심 장비: 올빼미 반지 <span>밤</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1.5%<small>+0.75%</small></td><td>2.25%<small>+1.125%</small></td><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td></tr>
+<tr><th>1</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>2</th><td>2.1%<small>+1.05%</small></td><td>3.15%<small>+1.575%</small></td><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td></tr>
+<tr><th>3</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>4</th><td>2.7%<small>+1.35%</small></td><td>4.05%<small>+2.025%</small></td><td>5.4%<small>+2.7%</small></td><td>8.1%<small>+4.05%</small></td></tr>
+<tr><th>5</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>6</th><td>3.3%<small>+1.65%</small></td><td>4.95%<small>+2.475%</small></td><td>6.6%<small>+3.3%</small></td><td>9.9%<small>+4.95%</small></td></tr>
+<tr><th>7</th><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td><td>7.2%<small>+3.6%</small></td><td>10.8%<small>+5.4%</small></td></tr>
+<tr><th>8</th><td>3.9%<small>+1.95%</small></td><td>5.85%<small>+2.925%</small></td><td>7.8%<small>+3.9%</small></td><td>11.7%<small>+5.85%</small></td></tr>
+<tr><th>9</th><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td><td>8.4%<small>+4.2%</small></td><td>12.6%<small>+6.3%</small></td></tr>
+<tr><th>10</th><td>4.5%<small>+2.25%</small></td><td>6.75%<small>+3.375%</small></td><td>9%<small>+4.5%</small></td><td>13.5%<small>+6.75%</small></td></tr>
+<tr><th>확정</th><td>133승째</td><td>88승째</td><td>66승째</td><td>44승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>희귀 장비: 셈 새긴 뼈 <span>낮</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>3%<small>+1%</small></td><td>4.5%<small>+1.5%</small></td><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td></tr>
+<tr><th>1</th><td>3.6%<small>+1.2%</small></td><td>5.4%<small>+1.8%</small></td><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td></tr>
+<tr><th>2</th><td>4.2%<small>+1.4%</small></td><td>6.3%<small>+2.1%</small></td><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td></tr>
+<tr><th>3</th><td>4.8%<small>+1.6%</small></td><td>7.2%<small>+2.4%</small></td><td>9.6%<small>+3.2%</small></td><td>14.4%<small>+4.8%</small></td></tr>
+<tr><th>4</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>5</th><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td><td>12%<small>+4%</small></td><td>18%<small>+6%</small></td></tr>
+<tr><th>6</th><td>6.6%<small>+2.2%</small></td><td>9.9%<small>+3.3%</small></td><td>13.2%<small>+4.4%</small></td><td>19.8%<small>+6.6%</small></td></tr>
+<tr><th>7</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>8</th><td>7.8%<small>+2.6%</small></td><td>11.7%<small>+3.9%</small></td><td>15.6%<small>+5.2%</small></td><td>23.4%<small>+7.8%</small></td></tr>
+<tr><th>9</th><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td><td>16.8%<small>+5.6%</small></td><td>25.2%<small>+8.4%</small></td></tr>
+<tr><th>10</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>확정</th><td>98승째</td><td>65승째</td><td>48승째</td><td>32승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>희귀 장비: 셈 새긴 뼈 <span>밤</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>4.5%<small>+1.5%</small></td><td>6.75%<small>+2.25%</small></td><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td></tr>
+<tr><th>1</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>2</th><td>6.3%<small>+2.1%</small></td><td>9.45%<small>+3.15%</small></td><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td></tr>
+<tr><th>3</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>4</th><td>8.1%<small>+2.7%</small></td><td>12.15%<small>+4.05%</small></td><td>16.2%<small>+5.4%</small></td><td>24.3%<small>+8.1%</small></td></tr>
+<tr><th>5</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>6</th><td>9.9%<small>+3.3%</small></td><td>14.85%<small>+4.95%</small></td><td>19.8%<small>+6.6%</small></td><td>29.7%<small>+9.9%</small></td></tr>
+<tr><th>7</th><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td><td>21.6%<small>+7.2%</small></td><td>32.4%<small>+10.8%</small></td></tr>
+<tr><th>8</th><td>11.7%<small>+3.9%</small></td><td>17.55%<small>+5.85%</small></td><td>23.4%<small>+7.8%</small></td><td>35.1%<small>+11.7%</small></td></tr>
+<tr><th>9</th><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td><td>25.2%<small>+8.4%</small></td><td>37.8%<small>+12.2%</small></td></tr>
+<tr><th>10</th><td>13.5%<small>+4.5%</small></td><td>20.25%<small>+6.75%</small></td><td>27%<small>+9%</small></td><td>40.5%<small>+9.5%</small></td></tr>
+<tr><th>확정</th><td>65승째</td><td>43승째</td><td>32승째</td><td>21승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>정령 <span>낮</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>3%<small>+1%</small></td><td>4.5%<small>+1.5%</small></td><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td></tr>
+<tr><th>1</th><td>3.6%<small>+1.2%</small></td><td>5.4%<small>+1.8%</small></td><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td></tr>
+<tr><th>2</th><td>4.2%<small>+1.4%</small></td><td>6.3%<small>+2.1%</small></td><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td></tr>
+<tr><th>3</th><td>4.8%<small>+1.6%</small></td><td>7.2%<small>+2.4%</small></td><td>9.6%<small>+3.2%</small></td><td>14.4%<small>+4.8%</small></td></tr>
+<tr><th>4</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>5</th><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td><td>12%<small>+4%</small></td><td>18%<small>+6%</small></td></tr>
+<tr><th>6</th><td>6.6%<small>+2.2%</small></td><td>9.9%<small>+3.3%</small></td><td>13.2%<small>+4.4%</small></td><td>19.8%<small>+6.6%</small></td></tr>
+<tr><th>7</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>8</th><td>7.8%<small>+2.6%</small></td><td>11.7%<small>+3.9%</small></td><td>15.6%<small>+5.2%</small></td><td>23.4%<small>+7.8%</small></td></tr>
+<tr><th>9</th><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td><td>16.8%<small>+5.6%</small></td><td>25.2%<small>+8.4%</small></td></tr>
+<tr><th>10</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>확정</th><td>98승째</td><td>65승째</td><td>48승째</td><td>32승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>정령 <span>밤</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>4.5%<small>+1.5%</small></td><td>6.75%<small>+2.25%</small></td><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td></tr>
+<tr><th>1</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>2</th><td>6.3%<small>+2.1%</small></td><td>9.45%<small>+3.15%</small></td><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td></tr>
+<tr><th>3</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>4</th><td>8.1%<small>+2.7%</small></td><td>12.15%<small>+4.05%</small></td><td>16.2%<small>+5.4%</small></td><td>24.3%<small>+8.1%</small></td></tr>
+<tr><th>5</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>6</th><td>9.9%<small>+3.3%</small></td><td>14.85%<small>+4.95%</small></td><td>19.8%<small>+6.6%</small></td><td>29.7%<small>+9.9%</small></td></tr>
+<tr><th>7</th><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td><td>21.6%<small>+7.2%</small></td><td>32.4%<small>+10.8%</small></td></tr>
+<tr><th>8</th><td>11.7%<small>+3.9%</small></td><td>17.55%<small>+5.85%</small></td><td>23.4%<small>+7.8%</small></td><td>35.1%<small>+11.7%</small></td></tr>
+<tr><th>9</th><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td><td>25.2%<small>+8.4%</small></td><td>37.8%<small>+12.2%</small></td></tr>
+<tr><th>10</th><td>13.5%<small>+4.5%</small></td><td>20.25%<small>+6.75%</small></td><td>27%<small>+9%</small></td><td>40.5%<small>+9.5%</small></td></tr>
+<tr><th>확정</th><td>65승째</td><td>43승째</td><td>32승째</td><td>21승째</td></tr>
+</tbody>
+</table>
+<p>장비 6개: 덤불 팔보호대, 잉걸불 망토, 진창 진주, 가죽 모자, 늪이빨 활, 가죽 신발. 루띠로 올라가지 않아요.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 45,000</th><td>6.2245%</td><td>9.3367%</td><td>12.4489%</td><td>18.3389%</td></tr>
+<tr><th>밤 Lv 140,000</th><td>8.0331%</td><td>12.0496%</td><td>16.0661%</td><td>22.8604%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>모두 합하면</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 45,000</th><td>37.3467%</td><td>56.0201%</td><td>74.6935%</td><td>1 + 12.0402%</td></tr>
+<tr><th>밤 Lv 140,000</th><td>48.1984%</td><td>72.2976%</td><td>96.3968%</td><td>1 + 44.5952%</td></tr>
+</tbody>
+</table>
+
+<h3 id="ko-orchard_mother">과수원의 어머니</h3>
+<p class="meta">보스 · 낮 Lv 54,000 · 밤 Lv 250,000</p>
+<table>
+<caption>핵심 장비: 과수원 뿌리 반지 <span>낮</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1%<small>+0.5%</small></td><td>1.5%<small>+0.75%</small></td><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td></tr>
+<tr><th>1</th><td>1.2%<small>+0.6%</small></td><td>1.8%<small>+0.9%</small></td><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td></tr>
+<tr><th>2</th><td>1.4%<small>+0.7%</small></td><td>2.1%<small>+1.05%</small></td><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td></tr>
+<tr><th>3</th><td>1.6%<small>+0.8%</small></td><td>2.4%<small>+1.2%</small></td><td>3.2%<small>+1.6%</small></td><td>4.8%<small>+2.4%</small></td></tr>
+<tr><th>4</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>5</th><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td><td>4%<small>+2%</small></td><td>6%<small>+3%</small></td></tr>
+<tr><th>6</th><td>2.2%<small>+1.1%</small></td><td>3.3%<small>+1.65%</small></td><td>4.4%<small>+2.2%</small></td><td>6.6%<small>+3.3%</small></td></tr>
+<tr><th>7</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>8</th><td>2.6%<small>+1.3%</small></td><td>3.9%<small>+1.95%</small></td><td>5.2%<small>+2.6%</small></td><td>7.8%<small>+3.9%</small></td></tr>
+<tr><th>9</th><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td><td>5.6%<small>+2.8%</small></td><td>8.4%<small>+4.2%</small></td></tr>
+<tr><th>10</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>확정</th><td>199승째</td><td>133승째</td><td>99승째</td><td>66승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>핵심 장비: 과수원 뿌리 반지 <span>밤</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1.5%<small>+0.75%</small></td><td>2.25%<small>+1.125%</small></td><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td></tr>
+<tr><th>1</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>2</th><td>2.1%<small>+1.05%</small></td><td>3.15%<small>+1.575%</small></td><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td></tr>
+<tr><th>3</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>4</th><td>2.7%<small>+1.35%</small></td><td>4.05%<small>+2.025%</small></td><td>5.4%<small>+2.7%</small></td><td>8.1%<small>+4.05%</small></td></tr>
+<tr><th>5</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>6</th><td>3.3%<small>+1.65%</small></td><td>4.95%<small>+2.475%</small></td><td>6.6%<small>+3.3%</small></td><td>9.9%<small>+4.95%</small></td></tr>
+<tr><th>7</th><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td><td>7.2%<small>+3.6%</small></td><td>10.8%<small>+5.4%</small></td></tr>
+<tr><th>8</th><td>3.9%<small>+1.95%</small></td><td>5.85%<small>+2.925%</small></td><td>7.8%<small>+3.9%</small></td><td>11.7%<small>+5.85%</small></td></tr>
+<tr><th>9</th><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td><td>8.4%<small>+4.2%</small></td><td>12.6%<small>+6.3%</small></td></tr>
+<tr><th>10</th><td>4.5%<small>+2.25%</small></td><td>6.75%<small>+3.375%</small></td><td>9%<small>+4.5%</small></td><td>13.5%<small>+6.75%</small></td></tr>
+<tr><th>확정</th><td>133승째</td><td>88승째</td><td>66승째</td><td>44승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>희귀 장비: 쌍둥이 씨앗 귀걸이 <span>낮</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1%<small>+0.5%</small></td><td>1.5%<small>+0.75%</small></td><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td></tr>
+<tr><th>1</th><td>1.2%<small>+0.6%</small></td><td>1.8%<small>+0.9%</small></td><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td></tr>
+<tr><th>2</th><td>1.4%<small>+0.7%</small></td><td>2.1%<small>+1.05%</small></td><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td></tr>
+<tr><th>3</th><td>1.6%<small>+0.8%</small></td><td>2.4%<small>+1.2%</small></td><td>3.2%<small>+1.6%</small></td><td>4.8%<small>+2.4%</small></td></tr>
+<tr><th>4</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>5</th><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td><td>4%<small>+2%</small></td><td>6%<small>+3%</small></td></tr>
+<tr><th>6</th><td>2.2%<small>+1.1%</small></td><td>3.3%<small>+1.65%</small></td><td>4.4%<small>+2.2%</small></td><td>6.6%<small>+3.3%</small></td></tr>
+<tr><th>7</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>8</th><td>2.6%<small>+1.3%</small></td><td>3.9%<small>+1.95%</small></td><td>5.2%<small>+2.6%</small></td><td>7.8%<small>+3.9%</small></td></tr>
+<tr><th>9</th><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td><td>5.6%<small>+2.8%</small></td><td>8.4%<small>+4.2%</small></td></tr>
+<tr><th>10</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>확정</th><td>199승째</td><td>133승째</td><td>99승째</td><td>66승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>희귀 장비: 쌍둥이 씨앗 귀걸이 <span>밤</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1.5%<small>+0.75%</small></td><td>2.25%<small>+1.125%</small></td><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td></tr>
+<tr><th>1</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>2</th><td>2.1%<small>+1.05%</small></td><td>3.15%<small>+1.575%</small></td><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td></tr>
+<tr><th>3</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>4</th><td>2.7%<small>+1.35%</small></td><td>4.05%<small>+2.025%</small></td><td>5.4%<small>+2.7%</small></td><td>8.1%<small>+4.05%</small></td></tr>
+<tr><th>5</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>6</th><td>3.3%<small>+1.65%</small></td><td>4.95%<small>+2.475%</small></td><td>6.6%<small>+3.3%</small></td><td>9.9%<small>+4.95%</small></td></tr>
+<tr><th>7</th><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td><td>7.2%<small>+3.6%</small></td><td>10.8%<small>+5.4%</small></td></tr>
+<tr><th>8</th><td>3.9%<small>+1.95%</small></td><td>5.85%<small>+2.925%</small></td><td>7.8%<small>+3.9%</small></td><td>11.7%<small>+5.85%</small></td></tr>
+<tr><th>9</th><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td><td>8.4%<small>+4.2%</small></td><td>12.6%<small>+6.3%</small></td></tr>
+<tr><th>10</th><td>4.5%<small>+2.25%</small></td><td>6.75%<small>+3.375%</small></td><td>9%<small>+4.5%</small></td><td>13.5%<small>+6.75%</small></td></tr>
+<tr><th>확정</th><td>133승째</td><td>88승째</td><td>66승째</td><td>44승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>정령 <span>낮</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>3%<small>+1%</small></td><td>4.5%<small>+1.5%</small></td><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td></tr>
+<tr><th>1</th><td>3.6%<small>+1.2%</small></td><td>5.4%<small>+1.8%</small></td><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td></tr>
+<tr><th>2</th><td>4.2%<small>+1.4%</small></td><td>6.3%<small>+2.1%</small></td><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td></tr>
+<tr><th>3</th><td>4.8%<small>+1.6%</small></td><td>7.2%<small>+2.4%</small></td><td>9.6%<small>+3.2%</small></td><td>14.4%<small>+4.8%</small></td></tr>
+<tr><th>4</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>5</th><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td><td>12%<small>+4%</small></td><td>18%<small>+6%</small></td></tr>
+<tr><th>6</th><td>6.6%<small>+2.2%</small></td><td>9.9%<small>+3.3%</small></td><td>13.2%<small>+4.4%</small></td><td>19.8%<small>+6.6%</small></td></tr>
+<tr><th>7</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>8</th><td>7.8%<small>+2.6%</small></td><td>11.7%<small>+3.9%</small></td><td>15.6%<small>+5.2%</small></td><td>23.4%<small>+7.8%</small></td></tr>
+<tr><th>9</th><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td><td>16.8%<small>+5.6%</small></td><td>25.2%<small>+8.4%</small></td></tr>
+<tr><th>10</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>확정</th><td>98승째</td><td>65승째</td><td>48승째</td><td>32승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>정령 <span>밤</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>4.5%<small>+1.5%</small></td><td>6.75%<small>+2.25%</small></td><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td></tr>
+<tr><th>1</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>2</th><td>6.3%<small>+2.1%</small></td><td>9.45%<small>+3.15%</small></td><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td></tr>
+<tr><th>3</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>4</th><td>8.1%<small>+2.7%</small></td><td>12.15%<small>+4.05%</small></td><td>16.2%<small>+5.4%</small></td><td>24.3%<small>+8.1%</small></td></tr>
+<tr><th>5</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>6</th><td>9.9%<small>+3.3%</small></td><td>14.85%<small>+4.95%</small></td><td>19.8%<small>+6.6%</small></td><td>29.7%<small>+9.9%</small></td></tr>
+<tr><th>7</th><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td><td>21.6%<small>+7.2%</small></td><td>32.4%<small>+10.8%</small></td></tr>
+<tr><th>8</th><td>11.7%<small>+3.9%</small></td><td>17.55%<small>+5.85%</small></td><td>23.4%<small>+7.8%</small></td><td>35.1%<small>+11.7%</small></td></tr>
+<tr><th>9</th><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td><td>25.2%<small>+8.4%</small></td><td>37.8%<small>+12.2%</small></td></tr>
+<tr><th>10</th><td>13.5%<small>+4.5%</small></td><td>20.25%<small>+6.75%</small></td><td>27%<small>+9%</small></td><td>40.5%<small>+9.5%</small></td></tr>
+<tr><th>확정</th><td>65승째</td><td>43승째</td><td>32승째</td><td>21승째</td></tr>
+</tbody>
+</table>
+<p>장비 6개: 가죽 조끼, 여행자 망토, 장맛비 장창, 가죽 손목 보호대, 늪이빨 단검, 가죽 벨트. 루띠로 올라가지 않아요.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 54,000</th><td>6.0759%</td><td>9.1138%</td><td>12.1518%</td><td>17.9675%</td></tr>
+<tr><th>밤 Lv 250,000</th><td>7.439%</td><td>11.1585%</td><td>14.8781%</td><td>21.3753%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>모두 합하면</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 54,000</th><td>36.4553%</td><td>54.683%</td><td>72.9107%</td><td>1 + 9.366%</td></tr>
+<tr><th>밤 Lv 250,000</th><td>44.6342%</td><td>66.9513%</td><td>89.2683%</td><td>1 + 33.9025%</td></tr>
+</tbody>
+</table>
+
+<h3 id="ko-toll_scorpion">통행료 전갈</h3>
+<p class="meta">보스 · 낮 Lv 67,000 · 밤 Lv 480,000</p>
+<table>
+<caption>핵심 장비: 전갈의 통행료 반지 <span>낮</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1%<small>+0.5%</small></td><td>1.5%<small>+0.75%</small></td><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td></tr>
+<tr><th>1</th><td>1.2%<small>+0.6%</small></td><td>1.8%<small>+0.9%</small></td><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td></tr>
+<tr><th>2</th><td>1.4%<small>+0.7%</small></td><td>2.1%<small>+1.05%</small></td><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td></tr>
+<tr><th>3</th><td>1.6%<small>+0.8%</small></td><td>2.4%<small>+1.2%</small></td><td>3.2%<small>+1.6%</small></td><td>4.8%<small>+2.4%</small></td></tr>
+<tr><th>4</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>5</th><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td><td>4%<small>+2%</small></td><td>6%<small>+3%</small></td></tr>
+<tr><th>6</th><td>2.2%<small>+1.1%</small></td><td>3.3%<small>+1.65%</small></td><td>4.4%<small>+2.2%</small></td><td>6.6%<small>+3.3%</small></td></tr>
+<tr><th>7</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>8</th><td>2.6%<small>+1.3%</small></td><td>3.9%<small>+1.95%</small></td><td>5.2%<small>+2.6%</small></td><td>7.8%<small>+3.9%</small></td></tr>
+<tr><th>9</th><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td><td>5.6%<small>+2.8%</small></td><td>8.4%<small>+4.2%</small></td></tr>
+<tr><th>10</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>확정</th><td>199승째</td><td>133승째</td><td>99승째</td><td>66승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>핵심 장비: 전갈의 통행료 반지 <span>밤</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1.5%<small>+0.75%</small></td><td>2.25%<small>+1.125%</small></td><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td></tr>
+<tr><th>1</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>2</th><td>2.1%<small>+1.05%</small></td><td>3.15%<small>+1.575%</small></td><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td></tr>
+<tr><th>3</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>4</th><td>2.7%<small>+1.35%</small></td><td>4.05%<small>+2.025%</small></td><td>5.4%<small>+2.7%</small></td><td>8.1%<small>+4.05%</small></td></tr>
+<tr><th>5</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>6</th><td>3.3%<small>+1.65%</small></td><td>4.95%<small>+2.475%</small></td><td>6.6%<small>+3.3%</small></td><td>9.9%<small>+4.95%</small></td></tr>
+<tr><th>7</th><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td><td>7.2%<small>+3.6%</small></td><td>10.8%<small>+5.4%</small></td></tr>
+<tr><th>8</th><td>3.9%<small>+1.95%</small></td><td>5.85%<small>+2.925%</small></td><td>7.8%<small>+3.9%</small></td><td>11.7%<small>+5.85%</small></td></tr>
+<tr><th>9</th><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td><td>8.4%<small>+4.2%</small></td><td>12.6%<small>+6.3%</small></td></tr>
+<tr><th>10</th><td>4.5%<small>+2.25%</small></td><td>6.75%<small>+3.375%</small></td><td>9%<small>+4.5%</small></td><td>13.5%<small>+6.75%</small></td></tr>
+<tr><th>확정</th><td>133승째</td><td>88승째</td><td>66승째</td><td>44승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>정령 <span>낮</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>3%<small>+1%</small></td><td>4.5%<small>+1.5%</small></td><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td></tr>
+<tr><th>1</th><td>3.6%<small>+1.2%</small></td><td>5.4%<small>+1.8%</small></td><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td></tr>
+<tr><th>2</th><td>4.2%<small>+1.4%</small></td><td>6.3%<small>+2.1%</small></td><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td></tr>
+<tr><th>3</th><td>4.8%<small>+1.6%</small></td><td>7.2%<small>+2.4%</small></td><td>9.6%<small>+3.2%</small></td><td>14.4%<small>+4.8%</small></td></tr>
+<tr><th>4</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>5</th><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td><td>12%<small>+4%</small></td><td>18%<small>+6%</small></td></tr>
+<tr><th>6</th><td>6.6%<small>+2.2%</small></td><td>9.9%<small>+3.3%</small></td><td>13.2%<small>+4.4%</small></td><td>19.8%<small>+6.6%</small></td></tr>
+<tr><th>7</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>8</th><td>7.8%<small>+2.6%</small></td><td>11.7%<small>+3.9%</small></td><td>15.6%<small>+5.2%</small></td><td>23.4%<small>+7.8%</small></td></tr>
+<tr><th>9</th><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td><td>16.8%<small>+5.6%</small></td><td>25.2%<small>+8.4%</small></td></tr>
+<tr><th>10</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>확정</th><td>98승째</td><td>65승째</td><td>48승째</td><td>32승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>정령 <span>밤</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>4.5%<small>+1.5%</small></td><td>6.75%<small>+2.25%</small></td><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td></tr>
+<tr><th>1</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>2</th><td>6.3%<small>+2.1%</small></td><td>9.45%<small>+3.15%</small></td><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td></tr>
+<tr><th>3</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>4</th><td>8.1%<small>+2.7%</small></td><td>12.15%<small>+4.05%</small></td><td>16.2%<small>+5.4%</small></td><td>24.3%<small>+8.1%</small></td></tr>
+<tr><th>5</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>6</th><td>9.9%<small>+3.3%</small></td><td>14.85%<small>+4.95%</small></td><td>19.8%<small>+6.6%</small></td><td>29.7%<small>+9.9%</small></td></tr>
+<tr><th>7</th><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td><td>21.6%<small>+7.2%</small></td><td>32.4%<small>+10.8%</small></td></tr>
+<tr><th>8</th><td>11.7%<small>+3.9%</small></td><td>17.55%<small>+5.85%</small></td><td>23.4%<small>+7.8%</small></td><td>35.1%<small>+11.7%</small></td></tr>
+<tr><th>9</th><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td><td>25.2%<small>+8.4%</small></td><td>37.8%<small>+12.2%</small></td></tr>
+<tr><th>10</th><td>13.5%<small>+4.5%</small></td><td>20.25%<small>+6.75%</small></td><td>27%<small>+9%</small></td><td>40.5%<small>+9.5%</small></td></tr>
+<tr><th>확정</th><td>65승째</td><td>43승째</td><td>32승째</td><td>21승째</td></tr>
+</tbody>
+</table>
+<p>장비 6개: 거미줄 화살통, 독거미줄 단검, 실잣기 귀걸이, 수렁수호 두건, 열두 시의 대검, 푸른나무 도끼. 루띠로 올라가지 않아요.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 67,000</th><td>5.9047%</td><td>8.857%</td><td>11.8094%</td><td>17.5395%</td></tr>
+<tr><th>밤 Lv 480,000</th><td>6.8231%</td><td>10.2346%</td><td>13.6461%</td><td>19.8354%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>모두 합하면</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 67,000</th><td>35.4281%</td><td>53.1422%</td><td>70.8563%</td><td>1 + 6.2844%</td></tr>
+<tr><th>밤 Lv 480,000</th><td>40.9383%</td><td>61.4075%</td><td>81.8766%</td><td>1 + 22.815%</td></tr>
+</tbody>
+</table>
+
+<h3 id="ko-hollow_king">텅 빈 왕</h3>
+<p class="meta">보스 · 낮 Lv 79,000 · 밤 Lv 790,000</p>
+<table>
+<caption>핵심 장비: 텅 빈 왕의 인장 <span>낮</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1%<small>+0.5%</small></td><td>1.5%<small>+0.75%</small></td><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td></tr>
+<tr><th>1</th><td>1.2%<small>+0.6%</small></td><td>1.8%<small>+0.9%</small></td><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td></tr>
+<tr><th>2</th><td>1.4%<small>+0.7%</small></td><td>2.1%<small>+1.05%</small></td><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td></tr>
+<tr><th>3</th><td>1.6%<small>+0.8%</small></td><td>2.4%<small>+1.2%</small></td><td>3.2%<small>+1.6%</small></td><td>4.8%<small>+2.4%</small></td></tr>
+<tr><th>4</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>5</th><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td><td>4%<small>+2%</small></td><td>6%<small>+3%</small></td></tr>
+<tr><th>6</th><td>2.2%<small>+1.1%</small></td><td>3.3%<small>+1.65%</small></td><td>4.4%<small>+2.2%</small></td><td>6.6%<small>+3.3%</small></td></tr>
+<tr><th>7</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>8</th><td>2.6%<small>+1.3%</small></td><td>3.9%<small>+1.95%</small></td><td>5.2%<small>+2.6%</small></td><td>7.8%<small>+3.9%</small></td></tr>
+<tr><th>9</th><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td><td>5.6%<small>+2.8%</small></td><td>8.4%<small>+4.2%</small></td></tr>
+<tr><th>10</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>확정</th><td>199승째</td><td>133승째</td><td>99승째</td><td>66승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>핵심 장비: 텅 빈 왕의 인장 <span>밤</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1.5%<small>+0.75%</small></td><td>2.25%<small>+1.125%</small></td><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td></tr>
+<tr><th>1</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>2</th><td>2.1%<small>+1.05%</small></td><td>3.15%<small>+1.575%</small></td><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td></tr>
+<tr><th>3</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>4</th><td>2.7%<small>+1.35%</small></td><td>4.05%<small>+2.025%</small></td><td>5.4%<small>+2.7%</small></td><td>8.1%<small>+4.05%</small></td></tr>
+<tr><th>5</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>6</th><td>3.3%<small>+1.65%</small></td><td>4.95%<small>+2.475%</small></td><td>6.6%<small>+3.3%</small></td><td>9.9%<small>+4.95%</small></td></tr>
+<tr><th>7</th><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td><td>7.2%<small>+3.6%</small></td><td>10.8%<small>+5.4%</small></td></tr>
+<tr><th>8</th><td>3.9%<small>+1.95%</small></td><td>5.85%<small>+2.925%</small></td><td>7.8%<small>+3.9%</small></td><td>11.7%<small>+5.85%</small></td></tr>
+<tr><th>9</th><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td><td>8.4%<small>+4.2%</small></td><td>12.6%<small>+6.3%</small></td></tr>
+<tr><th>10</th><td>4.5%<small>+2.25%</small></td><td>6.75%<small>+3.375%</small></td><td>9%<small>+4.5%</small></td><td>13.5%<small>+6.75%</small></td></tr>
+<tr><th>확정</th><td>133승째</td><td>88승째</td><td>66승째</td><td>44승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>희귀 장비: 텅 빈 왕의 심장 <span>낮</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1%<small>+0.5%</small></td><td>1.5%<small>+0.75%</small></td><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td></tr>
+<tr><th>1</th><td>1.2%<small>+0.6%</small></td><td>1.8%<small>+0.9%</small></td><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td></tr>
+<tr><th>2</th><td>1.4%<small>+0.7%</small></td><td>2.1%<small>+1.05%</small></td><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td></tr>
+<tr><th>3</th><td>1.6%<small>+0.8%</small></td><td>2.4%<small>+1.2%</small></td><td>3.2%<small>+1.6%</small></td><td>4.8%<small>+2.4%</small></td></tr>
+<tr><th>4</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>5</th><td>2%<small>+1%</small></td><td>3%<small>+1.5%</small></td><td>4%<small>+2%</small></td><td>6%<small>+3%</small></td></tr>
+<tr><th>6</th><td>2.2%<small>+1.1%</small></td><td>3.3%<small>+1.65%</small></td><td>4.4%<small>+2.2%</small></td><td>6.6%<small>+3.3%</small></td></tr>
+<tr><th>7</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>8</th><td>2.6%<small>+1.3%</small></td><td>3.9%<small>+1.95%</small></td><td>5.2%<small>+2.6%</small></td><td>7.8%<small>+3.9%</small></td></tr>
+<tr><th>9</th><td>2.8%<small>+1.4%</small></td><td>4.2%<small>+2.1%</small></td><td>5.6%<small>+2.8%</small></td><td>8.4%<small>+4.2%</small></td></tr>
+<tr><th>10</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>확정</th><td>199승째</td><td>133승째</td><td>99승째</td><td>66승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>희귀 장비: 텅 빈 왕의 심장 <span>밤</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>1.5%<small>+0.75%</small></td><td>2.25%<small>+1.125%</small></td><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td></tr>
+<tr><th>1</th><td>1.8%<small>+0.9%</small></td><td>2.7%<small>+1.35%</small></td><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td></tr>
+<tr><th>2</th><td>2.1%<small>+1.05%</small></td><td>3.15%<small>+1.575%</small></td><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td></tr>
+<tr><th>3</th><td>2.4%<small>+1.2%</small></td><td>3.6%<small>+1.8%</small></td><td>4.8%<small>+2.4%</small></td><td>7.2%<small>+3.6%</small></td></tr>
+<tr><th>4</th><td>2.7%<small>+1.35%</small></td><td>4.05%<small>+2.025%</small></td><td>5.4%<small>+2.7%</small></td><td>8.1%<small>+4.05%</small></td></tr>
+<tr><th>5</th><td>3%<small>+1.5%</small></td><td>4.5%<small>+2.25%</small></td><td>6%<small>+3%</small></td><td>9%<small>+4.5%</small></td></tr>
+<tr><th>6</th><td>3.3%<small>+1.65%</small></td><td>4.95%<small>+2.475%</small></td><td>6.6%<small>+3.3%</small></td><td>9.9%<small>+4.95%</small></td></tr>
+<tr><th>7</th><td>3.6%<small>+1.8%</small></td><td>5.4%<small>+2.7%</small></td><td>7.2%<small>+3.6%</small></td><td>10.8%<small>+5.4%</small></td></tr>
+<tr><th>8</th><td>3.9%<small>+1.95%</small></td><td>5.85%<small>+2.925%</small></td><td>7.8%<small>+3.9%</small></td><td>11.7%<small>+5.85%</small></td></tr>
+<tr><th>9</th><td>4.2%<small>+2.1%</small></td><td>6.3%<small>+3.15%</small></td><td>8.4%<small>+4.2%</small></td><td>12.6%<small>+6.3%</small></td></tr>
+<tr><th>10</th><td>4.5%<small>+2.25%</small></td><td>6.75%<small>+3.375%</small></td><td>9%<small>+4.5%</small></td><td>13.5%<small>+6.75%</small></td></tr>
+<tr><th>확정</th><td>133승째</td><td>88승째</td><td>66승째</td><td>44승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>정령 <span>낮</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>3%<small>+1%</small></td><td>4.5%<small>+1.5%</small></td><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td></tr>
+<tr><th>1</th><td>3.6%<small>+1.2%</small></td><td>5.4%<small>+1.8%</small></td><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td></tr>
+<tr><th>2</th><td>4.2%<small>+1.4%</small></td><td>6.3%<small>+2.1%</small></td><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td></tr>
+<tr><th>3</th><td>4.8%<small>+1.6%</small></td><td>7.2%<small>+2.4%</small></td><td>9.6%<small>+3.2%</small></td><td>14.4%<small>+4.8%</small></td></tr>
+<tr><th>4</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>5</th><td>6%<small>+2%</small></td><td>9%<small>+3%</small></td><td>12%<small>+4%</small></td><td>18%<small>+6%</small></td></tr>
+<tr><th>6</th><td>6.6%<small>+2.2%</small></td><td>9.9%<small>+3.3%</small></td><td>13.2%<small>+4.4%</small></td><td>19.8%<small>+6.6%</small></td></tr>
+<tr><th>7</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>8</th><td>7.8%<small>+2.6%</small></td><td>11.7%<small>+3.9%</small></td><td>15.6%<small>+5.2%</small></td><td>23.4%<small>+7.8%</small></td></tr>
+<tr><th>9</th><td>8.4%<small>+2.8%</small></td><td>12.6%<small>+4.2%</small></td><td>16.8%<small>+5.6%</small></td><td>25.2%<small>+8.4%</small></td></tr>
+<tr><th>10</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>확정</th><td>98승째</td><td>65승째</td><td>48승째</td><td>32승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>정령 <span>밤</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>4.5%<small>+1.5%</small></td><td>6.75%<small>+2.25%</small></td><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td></tr>
+<tr><th>1</th><td>5.4%<small>+1.8%</small></td><td>8.1%<small>+2.7%</small></td><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td></tr>
+<tr><th>2</th><td>6.3%<small>+2.1%</small></td><td>9.45%<small>+3.15%</small></td><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td></tr>
+<tr><th>3</th><td>7.2%<small>+2.4%</small></td><td>10.8%<small>+3.6%</small></td><td>14.4%<small>+4.8%</small></td><td>21.6%<small>+7.2%</small></td></tr>
+<tr><th>4</th><td>8.1%<small>+2.7%</small></td><td>12.15%<small>+4.05%</small></td><td>16.2%<small>+5.4%</small></td><td>24.3%<small>+8.1%</small></td></tr>
+<tr><th>5</th><td>9%<small>+3%</small></td><td>13.5%<small>+4.5%</small></td><td>18%<small>+6%</small></td><td>27%<small>+9%</small></td></tr>
+<tr><th>6</th><td>9.9%<small>+3.3%</small></td><td>14.85%<small>+4.95%</small></td><td>19.8%<small>+6.6%</small></td><td>29.7%<small>+9.9%</small></td></tr>
+<tr><th>7</th><td>10.8%<small>+3.6%</small></td><td>16.2%<small>+5.4%</small></td><td>21.6%<small>+7.2%</small></td><td>32.4%<small>+10.8%</small></td></tr>
+<tr><th>8</th><td>11.7%<small>+3.9%</small></td><td>17.55%<small>+5.85%</small></td><td>23.4%<small>+7.8%</small></td><td>35.1%<small>+11.7%</small></td></tr>
+<tr><th>9</th><td>12.6%<small>+4.2%</small></td><td>18.9%<small>+6.3%</small></td><td>25.2%<small>+8.4%</small></td><td>37.8%<small>+12.2%</small></td></tr>
+<tr><th>10</th><td>13.5%<small>+4.5%</small></td><td>20.25%<small>+6.75%</small></td><td>27%<small>+9%</small></td><td>40.5%<small>+9.5%</small></td></tr>
+<tr><th>확정</th><td>65승째</td><td>43승째</td><td>32승째</td><td>21승째</td></tr>
+</tbody>
+</table>
+<table>
+<caption>밤 장비: 도깨비불 장화 <span>밤</span></caption>
+<thead><tr><th>단계</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>0</th><td>10%<small>+5%</small></td><td>15%<small>+7.5%</small></td><td>20%<small>+10%</small></td><td>30%<small>+15%</small></td></tr>
+<tr><th>1</th><td>12%<small>+6%</small></td><td>18%<small>+9%</small></td><td>24%<small>+12%</small></td><td>36%<small>+14%</small></td></tr>
+<tr><th>2</th><td>14%<small>+7%</small></td><td>21%<small>+10.5%</small></td><td>28%<small>+14%</small></td><td>42%<small>+8%</small></td></tr>
+<tr><th>3</th><td>16%<small>+8%</small></td><td>24%<small>+12%</small></td><td>32%<small>+16%</small></td><td>48%<small>+2%</small></td></tr>
+<tr><th>4</th><td>18%<small>+9%</small></td><td>27%<small>+13.5%</small></td><td>36%<small>+14%</small></td><td>50%</td></tr>
+<tr><th>5</th><td>20%<small>+10%</small></td><td>30%<small>+15%</small></td><td>40%<small>+10%</small></td><td>50%</td></tr>
+<tr><th>6</th><td>22%<small>+11%</small></td><td>33%<small>+16.5%</small></td><td>44%<small>+6%</small></td><td>50%</td></tr>
+<tr><th>7</th><td>24%<small>+12%</small></td><td>36%<small>+14%</small></td><td>48%<small>+2%</small></td><td>50%</td></tr>
+<tr><th>8</th><td>26%<small>+13%</small></td><td>39%<small>+11%</small></td><td>50%</td><td>50%</td></tr>
+<tr><th>9</th><td>28%<small>+14%</small></td><td>42%<small>+8%</small></td><td>50%</td><td>50%</td></tr>
+<tr><th>10</th><td>30%<small>+15%</small></td><td>45%<small>+5%</small></td><td>50%</td><td>50%</td></tr>
+<tr><th>확정</th><td>19승째</td><td>13승째</td><td>9승째</td><td>6승째</td></tr>
+</tbody>
+</table>
+<p>장비 9개: 포자꽃 지팡이, 수렁수호 장갑, 수렁수호 벨트, 포자갓 반지, 수렁수호 망토, 덤불 마도서, 수렁수호 늪외투, 수렁수호 장화, 수의 망토. 루띠로 올라가지 않아요.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 79,000</th><td>3.8515%</td><td>5.7772%</td><td>7.7029%</td><td>11.5051%</td></tr>
+<tr><th>밤 Lv 790,000</th><td>4.2581%</td><td>6.3872%</td><td>8.5162%</td><td>12.5895%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>모두 합하면</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 79,000</th><td>34.6631%</td><td>51.9947%</td><td>69.3262%</td><td>1 + 3.9894%</td></tr>
+<tr><th>밤 Lv 790,000</th><td>38.3229%</td><td>57.4844%</td><td>76.6459%</td><td>1 + 14.9688%</td></tr>
+</tbody>
+</table>
+
+<h2 id="ko-monsters">몬스터</h2>
+<p>루띠로 바뀌지 않아요. 확률은 몬스터의 레벨에 따라 달라요. Lv 55,555에서는 두 배예요 (같은 몬스터는 밤에도). 밤에는 몬스터의 레벨이 더 높아요. Lv 5,000을 넘으면 보스가 나눠 주는 장비도 레벨이 높을수록 드물어져요. 그다음 모든 확률이 x1.5가 돼요. 표에 모두 들어 있어요.</p>
+
+<h3>진흙 개구리인간</h3>
+<p>장비 3개: 챙 넓은 철 투구, 늪포자 카타나, 청록 허리띠.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 33,300</th><td>3.1114%</td><td>4.667%</td><td>6.2227%</td><td>9.3341%</td></tr>
+<tr><th>낮 Lv 35,500</th><td>3.0851%</td><td>4.6276%</td><td>6.1702%</td><td>9.2553%</td></tr>
+<tr><th>낮 Lv 35,900</th><td>3.0805%</td><td>4.6208%</td><td>6.161%</td><td>9.2415%</td></tr>
+<tr><th>낮 Lv 38,400</th><td>3.0532%</td><td>4.5797%</td><td>6.1063%</td><td>9.1595%</td></tr>
+<tr><th>낮 Lv 40,000</th><td>3.0367%</td><td>4.555%</td><td>6.0734%</td><td>9.1101%</td></tr>
+<tr><th>밤 Lv 57,400</th><td>4.3422%</td><td>6.5133%</td><td>8.6844%</td><td>13.0266%</td></tr>
+<tr><th>밤 Lv 69,700</th><td>4.2319%</td><td>6.3479%</td><td>8.4638%</td><td>12.6957%</td></tr>
+<tr><th>밤 Lv 72,100</th><td>4.213%</td><td>6.3195%</td><td>8.4259%</td><td>12.6389%</td></tr>
+<tr><th>밤 Lv 88,400</th><td>4.1007%</td><td>6.1511%</td><td>8.2014%</td><td>12.3022%</td></tr>
+<tr><th>밤 Lv 100,000</th><td>4.0343%</td><td>6.0514%</td><td>8.0685%</td><td>12.1028%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>정령</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 33,300 · 35,500 · 35,900 · 38,400 · 40,000</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>밤 Lv 57,400 · 69,700 · 72,100 · 88,400 · 100,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>지각 순례자</h3>
+<p>장비 3개: 덤불 팔보호대, 잉걸불 망토, 진창 진주.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 33,700</th><td>3.1064%</td><td>4.6597%</td><td>6.2129%</td><td>9.3193%</td></tr>
+<tr><th>낮 Lv 34,000</th><td>3.1028%</td><td>4.6542%</td><td>6.2056%</td><td>9.3084%</td></tr>
+<tr><th>낮 Lv 34,400</th><td>3.098%</td><td>4.647%</td><td>6.196%</td><td>9.294%</td></tr>
+<tr><th>낮 Lv 36,800</th><td>3.0704%</td><td>4.6056%</td><td>6.1409%</td><td>9.2113%</td></tr>
+<tr><th>낮 Lv 40,000</th><td>3.0367%</td><td>4.555%</td><td>6.0734%</td><td>9.1101%</td></tr>
+<tr><th>낮 Lv 40,500</th><td>3.0317%</td><td>4.5475%</td><td>6.0634%</td><td>9.0951%</td></tr>
+<tr><th>낮 Lv 42,000</th><td>3.0171%</td><td>4.5257%</td><td>6.0342%</td><td>9.0514%</td></tr>
+<tr><th>낮 Lv 42,500</th><td>3.0124%</td><td>4.5186%</td><td>6.0248%</td><td>9.0372%</td></tr>
+<tr><th>낮 Lv 47,000</th><td>2.9725%</td><td>4.4587%</td><td>5.945%</td><td>8.9175%</td></tr>
+<tr><th>낮 Lv 49,500</th><td>2.9521%</td><td>4.4282%</td><td>5.9043%</td><td>8.8564%</td></tr>
+<tr><th>낮 Lv 50,800</th><td>2.942%</td><td>4.413%</td><td>5.8841%</td><td>8.8261%</td></tr>
+<tr><th>밤 Lv 59,500</th><td>4.3216%</td><td>6.4824%</td><td>8.6431%</td><td>12.9647%</td></tr>
+<tr><th>밤 Lv 61,100</th><td>4.3064%</td><td>6.4596%</td><td>8.6128%</td><td>12.9192%</td></tr>
+<tr><th>밤 Lv 63,300</th><td>4.2863%</td><td>6.4294%</td><td>8.5725%</td><td>12.8588%</td></tr>
+<tr><th>밤 Lv 77,700</th><td>4.1714%</td><td>6.2571%</td><td>8.3428%</td><td>12.5143%</td></tr>
+<tr><th>밤 Lv 100,000</th><td>4.0343%</td><td>6.0514%</td><td>8.0685%</td><td>12.1028%</td></tr>
+<tr><th>밤 Lv 104,000</th><td>4.0134%</td><td>6.02%</td><td>8.0267%</td><td>12.0401%</td></tr>
+<tr><th>밤 Lv 116,000</th><td>3.9557%</td><td>5.9336%</td><td>7.9114%</td><td>11.8671%</td></tr>
+<tr><th>밤 Lv 120,000</th><td>3.938%</td><td>5.907%</td><td>7.876%</td><td>11.8139%</td></tr>
+<tr><th>밤 Lv 163,000</th><td>3.7814%</td><td>5.6721%</td><td>7.5628%</td><td>11.3441%</td></tr>
+<tr><th>밤 Lv 191,000</th><td>3.7028%</td><td>5.5542%</td><td>7.4056%</td><td>11.1083%</td></tr>
+<tr><th>밤 Lv 207,000</th><td>3.6635%</td><td>5.4953%</td><td>7.327%</td><td>10.9906%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>정령</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 33,700 · 34,000 · 34,400 · 36,800 · 40,000 · 40,500 · 42,000 · 42,500 · 47,000 · 49,500 · 50,800</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>밤 Lv 59,500 · 61,100 · 63,300 · 77,700 · 100,000 · 104,000 · 116,000 · 120,000 · 163,000 · 191,000 · 207,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>썩은 슬라임</h3>
+<p>장비 3개: 남색 사슬 외투, 철판 장화, 나뭇잎 가면.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 34,800</th><td>3.0932%</td><td>4.6399%</td><td>6.1865%</td><td>9.2797%</td></tr>
+<tr><th>낮 Lv 36,900</th><td>3.0693%</td><td>4.604%</td><td>6.1386%</td><td>9.208%</td></tr>
+<tr><th>낮 Lv 39,500</th><td>3.0418%</td><td>4.5626%</td><td>6.0835%</td><td>9.1253%</td></tr>
+<tr><th>낮 Lv 43,000</th><td>3.0077%</td><td>4.5116%</td><td>6.0155%</td><td>9.0232%</td></tr>
+<tr><th>밤 Lv 65,600</th><td>4.266%</td><td>6.3991%</td><td>8.5321%</td><td>12.7981%</td></tr>
+<tr><th>밤 Lv 78,400</th><td>4.1665%</td><td>6.2497%</td><td>8.3329%</td><td>12.4994%</td></tr>
+<tr><th>밤 Lv 96,300</th><td>4.0545%</td><td>6.0817%</td><td>8.1089%</td><td>12.1634%</td></tr>
+<tr><th>밤 Lv 125,000</th><td>3.9167%</td><td>5.8751%</td><td>7.8335%</td><td>11.7502%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>정령</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 34,800 · 36,900 · 39,500 · 43,000</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>밤 Lv 65,600 · 78,400 · 96,300 · 125,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>거대 지렁이</h3>
+<p>장비 3개: 철 어깨받이, 포자꽃 도리깨, 포자 반지.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 35,100</th><td>3.0897%</td><td>4.6346%</td><td>6.1795%</td><td>9.2692%</td></tr>
+<tr><th>낮 Lv 36,200</th><td>3.0771%</td><td>4.6157%</td><td>6.1542%</td><td>9.2314%</td></tr>
+<tr><th>낮 Lv 36,500</th><td>3.0738%</td><td>4.6106%</td><td>6.1475%</td><td>9.2213%</td></tr>
+<tr><th>낮 Lv 39,000</th><td>3.0469%</td><td>4.5703%</td><td>6.0938%</td><td>9.1407%</td></tr>
+<tr><th>낮 Lv 41,000</th><td>3.0268%</td><td>4.5402%</td><td>6.0535%</td><td>9.0803%</td></tr>
+<tr><th>낮 Lv 41,500</th><td>3.0219%</td><td>4.5329%</td><td>6.0438%</td><td>9.0657%</td></tr>
+<tr><th>낮 Lv 48,900</th><td>2.9569%</td><td>4.4354%</td><td>5.9138%</td><td>8.8708%</td></tr>
+<tr><th>낮 Lv 50,100</th><td>2.9474%</td><td>4.4212%</td><td>5.8949%</td><td>8.8423%</td></tr>
+<tr><th>낮 Lv 51,400</th><td>2.9375%</td><td>4.4062%</td><td>5.8749%</td><td>8.8124%</td></tr>
+<tr><th>낮 Lv 55,555</th><td>5.8147%</td><td>8.7221%</td><td>11.6294%</td><td>17.4441%</td></tr>
+<tr><th>밤 Lv 67,300</th><td>4.2516%</td><td>6.3774%</td><td>8.5032%</td><td>12.7548%</td></tr>
+<tr><th>밤 Lv 73,900</th><td>4.1992%</td><td>6.2988%</td><td>8.3985%</td><td>12.5977%</td></tr>
+<tr><th>밤 Lv 75,800</th><td>4.1851%</td><td>6.2777%</td><td>8.3703%</td><td>12.5554%</td></tr>
+<tr><th>밤 Lv 92,700</th><td>4.075%</td><td>6.1125%</td><td>8.15%</td><td>12.225%</td></tr>
+<tr><th>밤 Lv 108,000</th><td>3.9933%</td><td>5.99%</td><td>7.9867%</td><td>11.98%</td></tr>
+<tr><th>밤 Lv 112,000</th><td>3.9741%</td><td>5.9612%</td><td>7.9483%</td><td>11.9224%</td></tr>
+<tr><th>밤 Lv 184,000</th><td>3.7211%</td><td>5.5817%</td><td>7.4423%</td><td>11.1634%</td></tr>
+<tr><th>밤 Lv 198,000</th><td>3.6852%</td><td>5.5277%</td><td>7.3703%</td><td>11.0555%</td></tr>
+<tr><th>밤 Lv 214,000</th><td>3.6474%</td><td>5.4711%</td><td>7.2948%</td><td>10.9422%</td></tr>
+<tr><th>밤 Lv 271,000</th><td>7.0701%</td><td>10.6052%</td><td>14.1402%</td><td>21.2103%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>정령</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 35,100 · 36,200 · 36,500 · 39,000 · 41,000 · 41,500 · 48,900 · 50,100 · 51,400 · 55,555</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>밤 Lv 67,300 · 73,900 · 75,800 · 92,700 · 108,000 · 112,000 · 184,000 · 198,000 · 214,000 · 271,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>진흙 좀비</h3>
+<p>장비 3개: 가죽 모자, 늪이빨 활, 가죽 신발.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 35,800</th><td>3.0817%</td><td>4.6225%</td><td>6.1633%</td><td>9.245%</td></tr>
+<tr><th>낮 Lv 38,200</th><td>3.0553%</td><td>4.5829%</td><td>6.1105%</td><td>9.1658%</td></tr>
+<tr><th>낮 Lv 39,100</th><td>3.0459%</td><td>4.5688%</td><td>6.0917%</td><td>9.1376%</td></tr>
+<tr><th>낮 Lv 42,200</th><td>3.0152%</td><td>4.5228%</td><td>6.0304%</td><td>9.0457%</td></tr>
+<tr><th>낮 Lv 43,300</th><td>3.005%</td><td>4.5074%</td><td>6.0099%</td><td>9.0149%</td></tr>
+<tr><th>낮 Lv 47,600</th><td>2.9675%</td><td>4.4512%</td><td>5.935%</td><td>8.9025%</td></tr>
+<tr><th>낮 Lv 52,000</th><td>2.9329%</td><td>4.3994%</td><td>5.8659%</td><td>8.7988%</td></tr>
+<tr><th>낮 Lv 61,500</th><td>2.8685%</td><td>4.3027%</td><td>5.7369%</td><td>8.6054%</td></tr>
+<tr><th>낮 Lv 63,000</th><td>2.8593%</td><td>4.289%</td><td>5.7186%</td><td>8.5779%</td></tr>
+<tr><th>낮 Lv 64,500</th><td>2.8504%</td><td>4.2756%</td><td>5.7008%</td><td>8.5512%</td></tr>
+<tr><th>낮 Lv 201,000</th><td>2.4519%</td><td>3.6778%</td><td>4.9038%</td><td>7.3557%</td></tr>
+<tr><th>밤 Lv 71,500</th><td>4.2176%</td><td>6.3265%</td><td>8.4353%</td><td>12.6529%</td></tr>
+<tr><th>밤 Lv 87,000</th><td>4.1094%</td><td>6.1641%</td><td>8.2188%</td><td>12.3282%</td></tr>
+<tr><th>밤 Lv 93,400</th><td>4.0709%</td><td>6.1064%</td><td>8.1419%</td><td>12.2128%</td></tr>
+<tr><th>밤 Lv 118,000</th><td>3.9468%</td><td>5.9201%</td><td>7.8935%</td><td>11.8403%</td></tr>
+<tr><th>밤 Lv 127,000</th><td>3.9085%</td><td>5.8628%</td><td>7.817%</td><td>11.7255%</td></tr>
+<tr><th>밤 Lv 170,000</th><td>3.7604%</td><td>5.6406%</td><td>7.5207%</td><td>11.2811%</td></tr>
+<tr><th>밤 Lv 222,000</th><td>3.6297%</td><td>5.4446%</td><td>7.2594%</td><td>10.8892%</td></tr>
+<tr><th>밤 Lv 369,000</th><td>3.3934%</td><td>5.0901%</td><td>6.7868%</td><td>10.1802%</td></tr>
+<tr><th>밤 Lv 397,000</th><td>3.3607%</td><td>5.041%</td><td>6.7213%</td><td>10.082%</td></tr>
+<tr><th>밤 Lv 427,000</th><td>3.3284%</td><td>4.9926%</td><td>6.6568%</td><td>9.9851%</td></tr>
+<tr><th>밤 Lv 2,010,000</th><td>2.7108%</td><td>4.0661%</td><td>5.4215%</td><td>8.1323%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>정령</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 35,800 · 38,200 · 39,100 · 42,200 · 43,300 · 47,600 · 52,000 · 61,500 · 63,000 · 64,500 · 201,000</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>밤 Lv 71,500 · 87,000 · 93,400 · 118,000 · 127,000 · 170,000 · 222,000 · 369,000 · 397,000 · 427,000 · 2,010,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>황혼나방</h3>
+<p>장비 3개: 가죽 손목 보호대, 늪이빨 단검, 가죽 벨트.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 36,300</th><td>3.076%</td><td>4.614%</td><td>6.152%</td><td>9.228%</td></tr>
+<tr><th>낮 Lv 37,200</th><td>3.066%</td><td>4.599%</td><td>6.1321%</td><td>9.1981%</td></tr>
+<tr><th>낮 Lv 41,600</th><td>3.021%</td><td>4.5314%</td><td>6.0419%</td><td>9.0629%</td></tr>
+<tr><th>낮 Lv 43,800</th><td>3.0004%</td><td>4.5006%</td><td>6.0008%</td><td>9.0012%</td></tr>
+<tr><th>낮 Lv 45,000</th><td>2.9897%</td><td>4.4845%</td><td>5.9793%</td><td>8.969%</td></tr>
+<tr><th>낮 Lv 46,400</th><td>2.9776%</td><td>4.4663%</td><td>5.9551%</td><td>8.9327%</td></tr>
+<tr><th>낮 Lv 48,300</th><td>2.9618%</td><td>4.4426%</td><td>5.9235%</td><td>8.8853%</td></tr>
+<tr><th>낮 Lv 53,900</th><td>2.919%</td><td>4.3785%</td><td>5.8381%</td><td>8.7571%</td></tr>
+<tr><th>낮 Lv 59,100</th><td>2.8836%</td><td>4.3254%</td><td>5.7672%</td><td>8.6509%</td></tr>
+<tr><th>낮 Lv 63,800</th><td>2.8545%</td><td>4.2818%</td><td>5.7091%</td><td>8.5636%</td></tr>
+<tr><th>낮 Lv 74,500</th><td>2.7965%</td><td>4.1947%</td><td>5.593%</td><td>8.3895%</td></tr>
+<tr><th>낮 Lv 75,500</th><td>2.7916%</td><td>4.1873%</td><td>5.5831%</td><td>8.3747%</td></tr>
+<tr><th>낮 Lv 77,200</th><td>2.7833%</td><td>4.175%</td><td>5.5667%</td><td>8.35%</td></tr>
+<tr><th>낮 Lv 190,000</th><td>2.4702%</td><td>3.7054%</td><td>4.9405%</td><td>7.4107%</td></tr>
+<tr><th>밤 Lv 74,500</th><td>4.1947%</td><td>6.2921%</td><td>8.3895%</td><td>12.5842%</td></tr>
+<tr><th>밤 Lv 80,300</th><td>4.1533%</td><td>6.2299%</td><td>8.3065%</td><td>12.4598%</td></tr>
+<tr><th>밤 Lv 113,000</th><td>3.9695%</td><td>5.9542%</td><td>7.9389%</td><td>11.9084%</td></tr>
+<tr><th>밤 Lv 132,000</th><td>3.8886%</td><td>5.8328%</td><td>7.7771%</td><td>11.6657%</td></tr>
+<tr><th>밤 Lv 140,000</th><td>3.8584%</td><td>5.7875%</td><td>7.7167%</td><td>11.5751%</td></tr>
+<tr><th>밤 Lv 157,000</th><td>3.8002%</td><td>5.7003%</td><td>7.6004%</td><td>11.4006%</td></tr>
+<tr><th>밤 Lv 177,000</th><td>3.7403%</td><td>5.6105%</td><td>7.4806%</td><td>11.2209%</td></tr>
+<tr><th>밤 Lv 248,000</th><td>3.5768%</td><td>5.3653%</td><td>7.1537%</td><td>10.7305%</td></tr>
+<tr><th>밤 Lv 327,000</th><td>3.4482%</td><td>5.1722%</td><td>6.8963%</td><td>10.3445%</td></tr>
+<tr><th>밤 Lv 413,000</th><td>3.3431%</td><td>5.0147%</td><td>6.6862%</td><td>10.0293%</td></tr>
+<tr><th>밤 Lv 661,000</th><td>3.1411%</td><td>4.7117%</td><td>6.2823%</td><td>9.4234%</td></tr>
+<tr><th>밤 Lv 688,000</th><td>3.1245%</td><td>4.6868%</td><td>6.2491%</td><td>9.3736%</td></tr>
+<tr><th>밤 Lv 737,000</th><td>3.0962%</td><td>4.6443%</td><td>6.1923%</td><td>9.2885%</td></tr>
+<tr><th>밤 Lv 1,900,000</th><td>2.7311%</td><td>4.0966%</td><td>5.4621%</td><td>8.1932%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>정령</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 36,300 · 37,200 · 41,600 · 43,800 · 45,000 · 46,400 · 48,300 · 53,900 · 59,100 · 63,800 · 74,500 · 75,500 · 77,200 · 190,000</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>밤 Lv 74,500 · 80,300 · 113,000 · 132,000 · 140,000 · 157,000 · 177,000 · 248,000 · 327,000 · 413,000 · 661,000 · 688,000 · 737,000 · 1,900,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>묘목 엔트</h3>
+<p>장비 3개: 가죽 조끼, 여행자 망토, 장맛비 장창.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 37,700</th><td>3.0606%</td><td>4.5909%</td><td>6.1212%</td><td>9.1818%</td></tr>
+<tr><th>낮 Lv 38,700</th><td>3.05%</td><td>4.575%</td><td>6.1%</td><td>9.15%</td></tr>
+<tr><th>낮 Lv 39,600</th><td>3.0407%</td><td>4.5611%</td><td>6.0815%</td><td>9.1222%</td></tr>
+<tr><th>낮 Lv 42,700</th><td>3.0105%</td><td>4.5158%</td><td>6.021%</td><td>9.0316%</td></tr>
+<tr><th>낮 Lv 46,000</th><td>2.981%</td><td>4.4715%</td><td>5.9619%</td><td>8.9429%</td></tr>
+<tr><th>낮 Lv 57,200</th><td>2.8961%</td><td>4.3442%</td><td>5.7923%</td><td>8.6884%</td></tr>
+<tr><th>낮 Lv 58,500</th><td>2.8875%</td><td>4.3313%</td><td>5.775%</td><td>8.6626%</td></tr>
+<tr><th>낮 Lv 60,700</th><td>2.8734%</td><td>4.3101%</td><td>5.7469%</td><td>8.6203%</td></tr>
+<tr><th>낮 Lv 62,200</th><td>2.8642%</td><td>4.2962%</td><td>5.7283%</td><td>8.5925%</td></tr>
+<tr><th>낮 Lv 64,000</th><td>2.8533%</td><td>4.28%</td><td>5.7067%</td><td>8.56%</td></tr>
+<tr><th>낮 Lv 66,500</th><td>2.8389%</td><td>4.2583%</td><td>5.6778%</td><td>8.5167%</td></tr>
+<tr><th>낮 Lv 196,000</th><td>2.4601%</td><td>3.6901%</td><td>4.9202%</td><td>7.3802%</td></tr>
+<tr><th>밤 Lv 83,600</th><td>4.1312%</td><td>6.1967%</td><td>8.2623%</td><td>12.3935%</td></tr>
+<tr><th>밤 Lv 90,500</th><td>4.088%</td><td>6.132%</td><td>8.176%</td><td>12.2639%</td></tr>
+<tr><th>밤 Lv 97,100</th><td>4.05%</td><td>6.075%</td><td>8.1001%</td><td>12.1501%</td></tr>
+<tr><th>밤 Lv 122,000</th><td>3.9294%</td><td>5.894%</td><td>7.8587%</td><td>11.7881%</td></tr>
+<tr><th>밤 Lv 153,000</th><td>3.8132%</td><td>5.7198%</td><td>7.6265%</td><td>11.4397%</td></tr>
+<tr><th>밤 Lv 296,000</th><td>3.494%</td><td>5.2409%</td><td>6.9879%</td><td>10.4819%</td></tr>
+<tr><th>밤 Lv 317,000</th><td>3.4624%</td><td>5.1936%</td><td>6.9248%</td><td>10.3871%</td></tr>
+<tr><th>밤 Lv 355,000</th><td>3.4108%</td><td>5.1162%</td><td>6.8217%</td><td>10.2325%</td></tr>
+<tr><th>밤 Lv 382,000</th><td>3.3779%</td><td>5.0668%</td><td>6.7557%</td><td>10.1336%</td></tr>
+<tr><th>밤 Lv 417,000</th><td>3.3388%</td><td>5.0083%</td><td>6.6777%</td><td>10.0165%</td></tr>
+<tr><th>밤 Lv 468,000</th><td>3.2882%</td><td>4.9323%</td><td>6.5764%</td><td>9.8646%</td></tr>
+<tr><th>밤 Lv 1,960,000</th><td>2.7198%</td><td>4.0797%</td><td>5.4396%</td><td>8.1595%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>정령</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 37,700 · 38,700 · 39,600 · 42,700 · 46,000 · 57,200 · 58,500 · 60,700 · 62,200 · 64,000 · 66,500 · 196,000</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>밤 Lv 83,600 · 90,500 · 97,100 · 122,000 · 153,000 · 296,000 · 317,000 · 355,000 · 382,000 · 417,000 · 468,000 · 1,960,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>실잣기 거미</h3>
+<p>장비 3개: 거미줄 화살통, 독거미줄 단검, 실잣기 귀걸이.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 44,400</th><td>2.995%</td><td>4.4925%</td><td>5.99%</td><td>8.985%</td></tr>
+<tr><th>낮 Lv 45,500</th><td>2.9853%</td><td>4.4779%</td><td>5.9706%</td><td>8.9559%</td></tr>
+<tr><th>낮 Lv 46,500</th><td>2.9767%</td><td>4.4651%</td><td>5.9534%</td><td>8.9301%</td></tr>
+<tr><th>낮 Lv 52,500</th><td>2.9292%</td><td>4.3938%</td><td>5.8584%</td><td>8.7877%</td></tr>
+<tr><th>낮 Lv 57,300</th><td>2.8955%</td><td>4.3432%</td><td>5.7909%</td><td>8.6864%</td></tr>
+<tr><th>낮 Lv 57,600</th><td>2.8935%</td><td>4.3402%</td><td>5.7869%</td><td>8.6804%</td></tr>
+<tr><th>낮 Lv 59,000</th><td>2.8843%</td><td>4.3264%</td><td>5.7685%</td><td>8.6528%</td></tr>
+<tr><th>낮 Lv 60,000</th><td>2.8779%</td><td>4.3168%</td><td>5.7557%</td><td>8.6336%</td></tr>
+<tr><th>낮 Lv 72,500</th><td>2.8066%</td><td>4.2099%</td><td>5.6132%</td><td>8.4198%</td></tr>
+<tr><th>낮 Lv 73,300</th><td>2.8025%</td><td>4.2038%</td><td>5.605%</td><td>8.4075%</td></tr>
+<tr><th>낮 Lv 74,800</th><td>2.795%</td><td>4.1925%</td><td>5.59%</td><td>8.385%</td></tr>
+<tr><th>낮 Lv 75,000</th><td>2.794%</td><td>4.191%</td><td>5.588%</td><td>8.382%</td></tr>
+<tr><th>낮 Lv 76,000</th><td>2.7891%</td><td>4.1837%</td><td>5.5782%</td><td>8.3673%</td></tr>
+<tr><th>낮 Lv 207,000</th><td>2.4423%</td><td>3.6635%</td><td>4.8847%</td><td>7.327%</td></tr>
+<tr><th>밤 Lv 137,000</th><td>3.8695%</td><td>5.8042%</td><td>7.7389%</td><td>11.6084%</td></tr>
+<tr><th>밤 Lv 148,000</th><td>3.8301%</td><td>5.7451%</td><td>7.6601%</td><td>11.4902%</td></tr>
+<tr><th>밤 Lv 158,000</th><td>3.797%</td><td>5.6955%</td><td>7.594%</td><td>11.3911%</td></tr>
+<tr><th>밤 Lv 229,000</th><td>3.6148%</td><td>5.4222%</td><td>7.2296%</td><td>10.8445%</td></tr>
+<tr><th>밤 Lv 298,000</th><td>3.4908%</td><td>5.2363%</td><td>6.9817%</td><td>10.4725%</td></tr>
+<tr><th>밤 Lv 303,000</th><td>3.4832%</td><td>5.2247%</td><td>6.9663%</td><td>10.4495%</td></tr>
+<tr><th>밤 Lv 326,000</th><td>3.4496%</td><td>5.1743%</td><td>6.8991%</td><td>10.3487%</td></tr>
+<tr><th>밤 Lv 343,000</th><td>3.4264%</td><td>5.1396%</td><td>6.8528%</td><td>10.2792%</td></tr>
+<tr><th>밤 Lv 609,000</th><td>3.1754%</td><td>4.7631%</td><td>6.3509%</td><td>9.5263%</td></tr>
+<tr><th>밤 Lv 629,000</th><td>3.1619%</td><td>4.7428%</td><td>6.3237%</td><td>9.4856%</td></tr>
+<tr><th>밤 Lv 669,000</th><td>3.1361%</td><td>4.7042%</td><td>6.2723%</td><td>9.4084%</td></tr>
+<tr><th>밤 Lv 675,000</th><td>3.1324%</td><td>4.6987%</td><td>6.2649%</td><td>9.3973%</td></tr>
+<tr><th>밤 Lv 702,000</th><td>3.1162%</td><td>4.6743%</td><td>6.2324%</td><td>9.3486%</td></tr>
+<tr><th>밤 Lv 2,070,000</th><td>2.7002%</td><td>4.0503%</td><td>5.4004%</td><td>8.1007%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>정령</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 44,400 · 45,500 · 46,500 · 52,500 · 57,300 · 57,600 · 59,000 · 60,000 · 72,500 · 73,300 · 74,800 · 75,000 · 76,000 · 207,000</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>밤 Lv 137,000 · 148,000 · 158,000 · 229,000 · 298,000 · 303,000 · 326,000 · 343,000 · 609,000 · 629,000 · 669,000 · 675,000 · 702,000 · 2,070,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>썩은 박쥐</h3>
+<p>장비 3개: 수렁수호 두건, 열두 시의 대검, 푸른나무 도끼.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 51,200</th><td>2.939%</td><td>4.4085%</td><td>5.8779%</td><td>8.8169%</td></tr>
+<tr><th>낮 Lv 54,000</th><td>2.9183%</td><td>4.3775%</td><td>5.8366%</td><td>8.7549%</td></tr>
+<tr><th>낮 Lv 55,300</th><td>2.9091%</td><td>4.3637%</td><td>5.8183%</td><td>8.7274%</td></tr>
+<tr><th>낮 Lv 68,300</th><td>2.8289%</td><td>4.2433%</td><td>5.6577%</td><td>8.4866%</td></tr>
+<tr><th>낮 Lv 70,000</th><td>2.8197%</td><td>4.2295%</td><td>5.6393%</td><td>8.459%</td></tr>
+<tr><th>낮 Lv 71,700</th><td>2.8107%</td><td>4.2161%</td><td>5.6214%</td><td>8.4322%</td></tr>
+<tr><th>낮 Lv 73,200</th><td>2.803%</td><td>4.2045%</td><td>5.606%</td><td>8.4091%</td></tr>
+<tr><th>낮 Lv 75,000</th><td>2.794%</td><td>4.191%</td><td>5.588%</td><td>8.382%</td></tr>
+<tr><th>낮 Lv 76,700</th><td>2.7857%</td><td>4.1786%</td><td>5.5714%</td><td>8.3572%</td></tr>
+<tr><th>밤 Lv 212,000</th><td>3.652%</td><td>5.4779%</td><td>7.3039%</td><td>10.9559%</td></tr>
+<tr><th>밤 Lv 250,000</th><td>3.573%</td><td>5.3596%</td><td>7.1461%</td><td>10.7191%</td></tr>
+<tr><th>밤 Lv 268,000</th><td>3.5403%</td><td>5.3104%</td><td>7.0805%</td><td>10.6208%</td></tr>
+<tr><th>밤 Lv 508,000</th><td>3.2527%</td><td>4.879%</td><td>6.5053%</td><td>9.758%</td></tr>
+<tr><th>밤 Lv 547,000</th><td>3.2209%</td><td>4.8314%</td><td>6.4419%</td><td>9.6628%</td></tr>
+<tr><th>밤 Lv 589,000</th><td>3.1895%</td><td>4.7843%</td><td>6.379%</td><td>9.5685%</td></tr>
+<tr><th>밤 Lv 627,000</th><td>3.1632%</td><td>4.7448%</td><td>6.3264%</td><td>9.4896%</td></tr>
+<tr><th>밤 Lv 675,000</th><td>3.1324%</td><td>4.6987%</td><td>6.2649%</td><td>9.3973%</td></tr>
+<tr><th>밤 Lv 722,000</th><td>3.1046%</td><td>4.6569%</td><td>6.2092%</td><td>9.3139%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>정령</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 51,200 · 54,000 · 55,300 · 68,300 · 70,000 · 71,700 · 73,200 · 75,000 · 76,700</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>밤 Lv 212,000 · 250,000 · 268,000 · 508,000 · 547,000 · 589,000 · 627,000 · 675,000 · 722,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>빨간 갓버섯</h3>
+<p>장비 3개: 포자갓 반지, 수렁수호 망토, 덤불 마도서.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 51,900</th><td>2.9337%</td><td>4.4005%</td><td>5.8674%</td><td>8.8011%</td></tr>
+<tr><th>낮 Lv 53,200</th><td>2.9241%</td><td>4.3861%</td><td>5.8482%</td><td>8.7723%</td></tr>
+<tr><th>낮 Lv 65,700</th><td>2.8435%</td><td>4.2652%</td><td>5.6869%</td><td>8.5304%</td></tr>
+<tr><th>낮 Lv 70,800</th><td>2.8154%</td><td>4.2231%</td><td>5.6309%</td><td>8.4463%</td></tr>
+<tr><th>낮 Lv 72,000</th><td>2.8092%</td><td>4.2137%</td><td>5.6183%</td><td>8.4275%</td></tr>
+<tr><th>낮 Lv 73,000</th><td>2.804%</td><td>4.2061%</td><td>5.6081%</td><td>8.4121%</td></tr>
+<tr><th>낮 Lv 73,800</th><td>2.8%</td><td>4.2%</td><td>5.6%</td><td>8.4%</td></tr>
+<tr><th>낮 Lv 74,000</th><td>2.799%</td><td>4.1985%</td><td>5.598%</td><td>8.397%</td></tr>
+<tr><th>낮 Lv 76,000</th><td>2.7891%</td><td>4.1837%</td><td>5.5782%</td><td>8.3673%</td></tr>
+<tr><th>낮 Lv 78,900</th><td>2.7753%</td><td>4.163%</td><td>5.5506%</td><td>8.3259%</td></tr>
+<tr><th>밤 Lv 221,000</th><td>3.6319%</td><td>5.4478%</td><td>7.2638%</td><td>10.8957%</td></tr>
+<tr><th>밤 Lv 238,000</th><td>3.5964%</td><td>5.3946%</td><td>7.1928%</td><td>10.7892%</td></tr>
+<tr><th>밤 Lv 451,000</th><td>3.3044%</td><td>4.9565%</td><td>6.6087%</td><td>9.9131%</td></tr>
+<tr><th>밤 Lv 566,000</th><td>3.2064%</td><td>4.8096%</td><td>6.4128%</td><td>9.6192%</td></tr>
+<tr><th>밤 Lv 596,000</th><td>3.1845%</td><td>4.7768%</td><td>6.369%</td><td>9.5536%</td></tr>
+<tr><th>밤 Lv 622,000</th><td>3.1666%</td><td>4.7498%</td><td>6.3331%</td><td>9.4997%</td></tr>
+<tr><th>밤 Lv 642,000</th><td>3.1533%</td><td>4.73%</td><td>6.3066%</td><td>9.4599%</td></tr>
+<tr><th>밤 Lv 648,000</th><td>3.1494%</td><td>4.7241%</td><td>6.2988%</td><td>9.4483%</td></tr>
+<tr><th>밤 Lv 702,000</th><td>3.1162%</td><td>4.6743%</td><td>6.2324%</td><td>9.3486%</td></tr>
+<tr><th>밤 Lv 787,000</th><td>3.0694%</td><td>4.604%</td><td>6.1387%</td><td>9.2081%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>정령</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 51,900 · 53,200 · 65,700 · 70,800 · 72,000 · 73,000 · 73,800 · 74,000 · 76,000 · 78,900</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>밤 Lv 221,000 · 238,000 · 451,000 · 566,000 · 596,000 · 622,000 · 642,000 · 648,000 · 702,000 · 787,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>포자 뭉치</h3>
+<p>장비 3개: 포자꽃 지팡이, 수렁수호 장갑, 수렁수호 벨트.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 54,500</th><td>2.9147%</td><td>4.3721%</td><td>5.8295%</td><td>8.7442%</td></tr>
+<tr><th>낮 Lv 56,000</th><td>2.9043%</td><td>4.3564%</td><td>5.8086%</td><td>8.7128%</td></tr>
+<tr><th>낮 Lv 56,600</th><td>2.9002%</td><td>4.3503%</td><td>5.8004%</td><td>8.7005%</td></tr>
+<tr><th>낮 Lv 65,000</th><td>2.8475%</td><td>4.2712%</td><td>5.695%</td><td>8.5425%</td></tr>
+<tr><th>낮 Lv 66,000</th><td>2.8417%</td><td>4.2626%</td><td>5.6835%</td><td>8.5252%</td></tr>
+<tr><th>낮 Lv 67,500</th><td>2.8333%</td><td>4.2499%</td><td>5.6666%</td><td>8.4999%</td></tr>
+<tr><th>낮 Lv 69,000</th><td>2.825%</td><td>4.2376%</td><td>5.6501%</td><td>8.4751%</td></tr>
+<tr><th>낮 Lv 72,600</th><td>2.8061%</td><td>4.2091%</td><td>5.6122%</td><td>8.4182%</td></tr>
+<tr><th>낮 Lv 76,200</th><td>2.7881%</td><td>4.1822%</td><td>5.5763%</td><td>8.3644%</td></tr>
+<tr><th>낮 Lv 77,500</th><td>2.7819%</td><td>4.1728%</td><td>5.5638%</td><td>8.3457%</td></tr>
+<tr><th>밤 Lv 256,000</th><td>3.5618%</td><td>5.3427%</td><td>7.1237%</td><td>10.6855%</td></tr>
+<tr><th>밤 Lv 278,000</th><td>3.5231%</td><td>5.2847%</td><td>7.0463%</td><td>10.5694%</td></tr>
+<tr><th>밤 Lv 287,000</th><td>3.5083%</td><td>5.2624%</td><td>7.0166%</td><td>10.5249%</td></tr>
+<tr><th>밤 Lv 437,000</th><td>3.3182%</td><td>4.9773%</td><td>6.6364%</td><td>9.9546%</td></tr>
+<tr><th>밤 Lv 458,000</th><td>3.2976%</td><td>4.9464%</td><td>6.5952%</td><td>9.8928%</td></tr>
+<tr><th>밤 Lv 490,000</th><td>3.2682%</td><td>4.9024%</td><td>6.5365%</td><td>9.8047%</td></tr>
+<tr><th>밤 Lv 524,000</th><td>3.2393%</td><td>4.859%</td><td>6.4786%</td><td>9.7179%</td></tr>
+<tr><th>밤 Lv 611,000</th><td>3.1741%</td><td>4.7611%</td><td>6.3481%</td><td>9.5222%</td></tr>
+<tr><th>밤 Lv 708,000</th><td>3.1127%</td><td>4.669%</td><td>6.2254%</td><td>9.3381%</td></tr>
+<tr><th>밤 Lv 745,000</th><td>3.0917%</td><td>4.6376%</td><td>6.1835%</td><td>9.2752%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>정령</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 54,500 · 56,000 · 56,600 · 65,000 · 66,000 · 67,500 · 69,000 · 72,600 · 76,200 · 77,500</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>밤 Lv 256,000 · 278,000 · 287,000 · 437,000 · 458,000 · 490,000 · 524,000 · 611,000 · 708,000 · 745,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+
+<h3>독버섯 거미</h3>
+<p>장비 3개: 수렁수호 늪외투, 수렁수호 장화, 수의 망토.</p>
+<table class="lv">
+<caption>각 장비마다</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 71,000</th><td>2.8144%</td><td>4.2216%</td><td>5.6287%</td><td>8.4431%</td></tr>
+<tr><th>낮 Lv 75,500</th><td>2.7916%</td><td>4.1873%</td><td>5.5831%</td><td>8.3747%</td></tr>
+<tr><th>낮 Lv 77,000</th><td>2.7843%</td><td>4.1764%</td><td>5.5686%</td><td>8.3529%</td></tr>
+<tr><th>낮 Lv 78,000</th><td>2.7795%</td><td>4.1693%</td><td>5.5591%</td><td>8.3386%</td></tr>
+<tr><th>낮 Lv 78,500</th><td>2.7772%</td><td>4.1658%</td><td>5.5544%</td><td>8.3315%</td></tr>
+<tr><th>밤 Lv 571,000</th><td>3.2027%</td><td>4.804%</td><td>6.4053%</td><td>9.608%</td></tr>
+<tr><th>밤 Lv 688,000</th><td>3.1245%</td><td>4.6868%</td><td>6.2491%</td><td>9.3736%</td></tr>
+<tr><th>밤 Lv 731,000</th><td>3.0995%</td><td>4.6493%</td><td>6.1991%</td><td>9.2986%</td></tr>
+<tr><th>밤 Lv 760,000</th><td>3.0836%</td><td>4.6254%</td><td>6.1672%</td><td>9.2508%</td></tr>
+<tr><th>밤 Lv 775,000</th><td>3.0756%</td><td>4.6134%</td><td>6.1512%</td><td>9.2269%</td></tr>
+</tbody>
+</table>
+<table class="lv">
+<caption>정령</caption>
+<thead><tr><th>레벨</th><th>없음</th><th>x1.5</th><th>x2</th><th>둘 다</th></tr></thead>
+<tbody>
+<tr><th>낮 Lv 71,000 · 75,500 · 77,000 · 78,000 · 78,500</th><td>0.3%</td><td>0.45%</td><td>0.6%</td><td>0.9%</td></tr>
+<tr><th>밤 Lv 571,000 · 688,000 · 731,000 · 760,000 · 775,000</th><td>0.45%</td><td>0.675%</td><td>0.9%</td><td>1.35%</td></tr>
+</tbody>
+</table>
+</section>
+</main>
+</body>
+</html>
